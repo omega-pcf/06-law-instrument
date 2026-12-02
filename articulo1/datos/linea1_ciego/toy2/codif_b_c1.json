@@ -1,0 +1,402 @@
+[
+ {
+  "id": "W2002994422",
+  "titulo": "Quantum cube: A toy model of a qubit",
+  "clase": "U",
+  "motivo": "Construye un modelo de juguete de un qubit; sin resumen, por título y palabras clave.",
+  "solo_titulo": true,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W4324005000",
+  "titulo": "Littérature et politesse: l'invention de l'honnête homme (1580–1750) par Emmanuel Bury",
+  "clase": "T",
+  "motivo": "Reseña de libro sobre literatura y cortesía en la Francia moderna; tema ajeno.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W2151360247",
+  "titulo": "Introduction to the Special Issue Epistemic Aspects of Many-Valued Logics",
+  "clase": "T",
+  "motivo": "Editorial sobre lógicas multivaluadas; no trata modelos simplificados.",
+  "solo_titulo": true,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W2541284621",
+  "titulo": "It's a Matter of Principle: Scientific Explanation in Information-Theoretic Reconstructions of Quantum Theory",
+  "clase": "P",
+  "motivo": "Evalúa la contribución explicativa de los modelos de juguete de Popescu-Rohrlich como casos de estudio del estatus epistémico.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W7166661005",
+  "titulo": "Mental Workload Classification Using a Hybrid Model Based on EEG Brain Connectivity and Graph Convolutional Attention Networks",
+  "clase": "T",
+  "motivo": "'Probe' como verbo para examinar una red neuronal de clasificación EEG.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W1876117392",
+  "titulo": "Complexity in biology",
+  "clase": "T",
+  "motivo": "Ensayo sobre complejidad y reduccionismo en biología; sin resumen y sin referencia a modelos simplificados.",
+  "solo_titulo": true,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W7155064740",
+  "titulo": "Ulul Albab–Based Lesson Study in Madrasah Aliyah: A School Action Research on Science and Mathematics Teachers' Pedagogical Transformation",
+  "clase": "T",
+  "motivo": "'Lesson Study' pedagógico; tema ajeno.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W4308158040",
+  "titulo": "Understanding in synthetic chemistry: the case of periplanone B",
+  "clase": "P",
+  "motivo": "Analiza cómo modelos altamente idealizados y representacionalmente inexactos aportan comprensión (factivismo vs no factivismo).",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W7203823404",
+  "titulo": "When uncertainty becomes permission: evidentiary standards for aquatic animal sentience and the structural bias toward policy inaction",
+  "clase": "T",
+  "motivo": "Estándares probatorios sobre sintiencia de peces; tema ajeno.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W4414734675",
+  "titulo": "Dealing with the Vocabulary Difficulties of BSED English Students in Reading Literary Texts",
+  "clase": "T",
+  "motivo": "Dificultades de vocabulario en estudiantes; tema ajeno.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W2800112291",
+  "titulo": "A mathematical model of modelling – epistemology and natural sciences",
+  "clase": "P",
+  "motivo": "Formaliza el proceso de modelización y discute la adecuación de modelos, incluyendo los modelos mínimos y su optimalidad.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W4404423830",
+  "titulo": "",
+  "clase": "P",
+  "motivo": "Defiende el uso de modelos de juguete altamente idealizados en neurociencia situándolos en la filosofía de la modelización.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W3083362930",
+  "titulo": "The Kac Ring or the Art of Making Idealisations",
+  "clase": "P",
+  "motivo": "Argumenta el papel representacional activo de las idealizaciones en el modelo de juguete del anillo de Kac.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W2973614593",
+  "titulo": "Inconsistent recognition of uncertainty in studies of climate change impacts on forests",
+  "clase": "T",
+  "motivo": "Revisión de tipos de incertidumbre en estudios de impacto climático en bosques.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W2811342429",
+  "titulo": "How could models possibly provide how-possibly explanations?",
+  "clase": "P",
+  "motivo": "Por título y palabras clave (modelos idealizados): reflexiona sobre cómo los modelos dan explicaciones de posibilidad.",
+  "solo_titulo": true,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W3116204970",
+  "titulo": "A Unifying Approach for Nonmonotonic S4F, (Reflexive) Autoepistemic Logic, and Answer Set Programming",
+  "clase": "T",
+  "motivo": "'Minimal model reasoning' en sentido de semántica lógica no monótona.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W7161157127",
+  "titulo": "Responsibly Navigating Social Practices",
+  "clase": "T",
+  "motivo": "Modelos filosóficos de prácticas sociales y responsabilidad moral; las idealizaciones son incidentales y el tema es ético.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W4413269776",
+  "titulo": "Idealization in Epistemology: A Modest Modeling Approach Non-Ideal Epistemology",
+  "clase": "P",
+  "motivo": "Reseña que discute la reflexión metaepistemológica sobre la idealización y el modelado modesto.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W4409517367",
+  "titulo": "Intercultural Capacity Building in Virtual STEM Communities",
+  "clase": "T",
+  "motivo": "Análisis de redes epistémicas en colaboración intercultural; tema ajeno.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W4385241536",
+  "titulo": "Models in Pancreatic Neuroendocrine Neoplasms: Current Perspectives and Future Directions",
+  "clase": "T",
+  "motivo": "Modelos biológicos (líneas celulares, animales) de tumores, no modelos deliberadamente simplificados en el sentido buscado.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W4282942136",
+  "titulo": "What Composition of High-Energy Physics Collaborations is Epistemically Optimal?",
+  "clase": "U",
+  "motivo": "Construye y simula un modelo de juguete de colaboraciones de física de altas energías sin discutirlo como tal.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W7162247037",
+  "titulo": "Ontic and Epistemic States in the Theory of Spacetime-Local Beables",
+  "clase": "U",
+  "motivo": "Desarrolla un marco para modelos de juguete estocásticos locales retrocausales y discute un ejemplo.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W2471156731",
+  "titulo": "Effects of Modeling-Based Science Inquiry Instruction on Elementary Students' Learning in the Unit of Seasonal Changes",
+  "clase": "T",
+  "motivo": "Pedagogía basada en modelización escolar; no modelos de juguete.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W2381012781",
+  "titulo": "On the Role and Significance of Relationship Construction Between Subject and Object in Marxist Philosophy",
+  "clase": "T",
+  "motivo": "'Study model' como esquema tradicional de estudio de la filosofía marxista.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W4411068736",
+  "titulo": "THINNING THE JUNGLE OF \"UNCONCEIVED ALTERNATIVES.\" STANFORD'S ANTIREALISM MEETS EXPECTED UNIFICATIONS AND AVOIDABLE INCONSISTENCIES",
+  "clase": "U",
+  "motivo": "Emplea un modelo mínimo de unificación interteórica como herramienta argumentativa contra el antirrealismo.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W4413185274",
+  "titulo": "Unexplored Issues in the Ethics of Nudges",
+  "clase": "T",
+  "motivo": "Editorial sobre ética de los nudges; el modelo idealizado del agente racional es mención incidental.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W4401463519",
+  "titulo": "Highly idealized models of scientific inquiry as conceptual systems",
+  "clase": "P",
+  "motivo": "Discute el estatus epistémico de las simulaciones basadas en agentes altamente idealizadas como herramientas conceptuales.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W2973086298",
+  "titulo": "Joint Inversion of Coseismic and Early Postseismic Slip to Optimize the Information Content in Geodetic Data: Application to the 2009 M w 6.3 L'Aquila Earthquake, Central Italy",
+  "clase": "U",
+  "motivo": "Valida el método de inversión con un modelo de juguete sin discutirlo.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W2174920776",
+  "titulo": "How Accurate Is the Standard Second?",
+  "clase": "P",
+  "motivo": "Argumenta el papel semántico de los modelos idealizados en la metrología y cómo las idealizaciones permiten evaluar la exactitud.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W3213211754",
+  "titulo": "WHAT IS THE DIFFERENCE BETWEEN THEORY AND PRACTICE OF PHYSICAL EXPERIMENT?",
+  "clase": "T",
+  "motivo": "Relación teoría-experimento; los modelos idealizados aparecen solo de pasada.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W4410398266",
+  "titulo": "Methods for Assessing the Ecosystem Service of Honey Provisioning by the European Honey Bee (Apis mellifera L.): A Systematic Review",
+  "clase": "T",
+  "motivo": "Revisión de métodos de modelización de provisión de miel; no modelos de juguete.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W2108232869",
+  "titulo": "Perspective—Quasi-Natural Organization Science",
+  "clase": "P",
+  "motivo": "Revisa el papel histórico de los modelos idealizados en la concepción semántica y aboga por su uso en ciencia organizacional.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W2215381162",
+  "titulo": "Studi Agama Model Islamologi Terapan Mohammed Arkoun",
+  "clase": "T",
+  "motivo": "'Study model' como método de estudios islámicos de Arkoun.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W7131208620",
+  "titulo": "Judge Hercules And Laplace's Demon: Philosophical and Practical Limits of Predictive Artificial Intelligence in Judicial Decision-Making",
+  "clase": "T",
+  "motivo": "'Modelos idealizados' de determinación jurídica como figuras ideales, no modelos simplificados.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W7163753167",
+  "titulo": "The Tolerance Based on Rainer Forst in the Perspective of Islamic Religious Education",
+  "clase": "T",
+  "motivo": "El resumen es una lista de referencias; por título, tolerancia en educación islámica.",
+  "solo_titulo": true,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W2783195617",
+  "titulo": "Constructing reality with models",
+  "clase": "P",
+  "motivo": "Por título y palabras clave (idealización, epistemología de modelos): reflexión sobre qué construyen/representan los modelos.",
+  "solo_titulo": true,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W2174487373",
+  "titulo": "Factive scientific understanding without accurate representation",
+  "clase": "P",
+  "motivo": "Por título y palabras clave (modelos idealizados, representación): comprensión factiva con modelos inexactos.",
+  "solo_titulo": true,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W3028522468",
+  "titulo": "Puzzled by Idealizations and Understanding Their Functions",
+  "clase": "P",
+  "motivo": "Propone conceptos para el contenido y funciones de las idealizaciones (modelado mínimo, de referencia, how-possibly).",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W4296211149",
+  "titulo": "African-Asian Affinities: Indian Oceanic Expressions and Aesthetics",
+  "clase": "T",
+  "motivo": "Introducción a estudios del océano Índico; tema ajeno.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W2496341313",
+  "titulo": "Understanding (with) Toy Models",
+  "clase": "P",
+  "motivo": "Analiza el objetivo epistémico de los modelos de juguete y el tipo de comprensión que proporcionan.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W7169867416",
+  "titulo": "Economic loss estimation from earthquake scenarios in the Mediterranean: insights from downtown Blida (Algeria), and Orihuela (Spain)",
+  "clase": "T",
+  "motivo": "Estimación de pérdidas sísmicas; sin resumen, tema ajeno.",
+  "solo_titulo": true,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W2789148099",
+  "titulo": "Minimal approximations and Norton's dome",
+  "clase": "P",
+  "motivo": "Por título y palabras clave (idealización, modelos mínimos, justificación epistémica): reflexión sobre aproximaciones mínimas.",
+  "solo_titulo": true,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W4411179588",
+  "titulo": "Introduction to the Special Issue: Civic Studies: The University as Civic Catalyst",
+  "clase": "T",
+  "motivo": "Editorial sobre estudios cívicos; 'case-study model' en otro sentido.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W2802384717",
+  "titulo": "Turing Patterns and Biological Explanation",
+  "clase": "P",
+  "motivo": "Análisis filosófico de los usos epistémicos de los modelos matemáticos mínimos (patrones de Turing).",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W7135100806",
+  "titulo": "Uncertainties about link uncertainty: ML models as phenomenological models",
+  "clase": "P",
+  "motivo": "Discute la analogía entre modelos de juguete y modelos de ML y su capacidad explicativa how-possibly.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W2548840980",
+  "titulo": "A Bayesian modeling approach of human interactions with shading and electric lighting systems in private offices",
+  "clase": "T",
+  "motivo": "Modelo bayesiano de comportamiento de ocupantes; sin resumen, tema ajeno.",
+  "solo_titulo": true,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W4402983961",
+  "titulo": "There's plenty of room in the middle: The unsung revolution of the renormalization group",
+  "clase": "P",
+  "motivo": "Busca aclarar el uso científico de los modelos mínimos y sus límites en relación con el grupo de renormalización.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W4319778276",
+  "titulo": "Book Forum",
+  "clase": "T",
+  "motivo": "Foro de libros sin resumen; palabras clave sobre inferencia causal y microbiota.",
+  "solo_titulo": true,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W2595661191",
+  "titulo": "Эмпирическое сопоставление избранных взаимосвязей скорости продольных волн песчаников с их пористостью, глинистостью и давлением",
+  "clase": "U",
+  "motivo": "Usa relaciones petrofísicas basadas en un modelo idealizado de la roca sin discutirlo como tal.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-b"
+ },
+ {
+  "id": "W1991468089",
+  "titulo": "Possible world semantics and autoepistemic reasoning",
+  "clase": "T",
+  "motivo": "'Minimal models' de semántica lógica autoepistémica; sin resumen.",
+  "solo_titulo": true,
+  "codificador": "agente-toy2-b"
+ }
+]

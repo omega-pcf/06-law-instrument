@@ -1,0 +1,6 @@
+{"fecha":"2026-11-03","estrato":"S∧\"toy model\", revista","N":247,"muestra":50,
+ "codificador1":{"P":1,"U":36,"T":13,"N":0,"solo_titulo_en_T":9,"P_ids":["W1978753211"]},
+ "estimacion":{"P":{"puntual":5,"wilson95":[1,26]},"U":{"puntual":178,"wilson95":[144,204]}},
+ "fiabilidad":{"submuestra":10,"acuerdo":"9/10","alfa_krippendorff":0.0,"nota":"alfa no informativo: casi toda la submuestra es U (paradoja de prevalencia); se informa el acuerdo simple"},
+ "expansion":"menos de 3 registros P: no hay candidatos; satura en la ronda 0",
+ "nota_sesgo":"9 de 13 T se codificaron solo por título: U tiende a subestimarse"}

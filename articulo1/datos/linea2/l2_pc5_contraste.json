@@ -1,0 +1,57 @@
+{
+ "fecha": "2026-10-30",
+ "metodo": "PC5 por resumen (mismo procedimiento que las relaciones de teoría de números: lectura por contenido), sobre los R de las muestras de 20 del censo MSC. Sin resumen en OpenAlex: se codifica por título como física.",
+ "contraste": {
+  "14": {
+   "n": 8,
+   "dos": 4,
+   "fisica": 4,
+   "matematica": 0,
+   "pct_dos": 50
+  },
+  "17": {
+   "n": 11,
+   "dos": 6,
+   "fisica": 4,
+   "matematica": 1,
+   "pct_dos": 55
+  },
+  "55": {
+   "n": 14,
+   "dos": 9,
+   "fisica": 4,
+   "matematica": 1,
+   "pct_dos": 64
+  },
+  "57": {
+   "n": 10,
+   "dos": 5,
+   "fisica": 5,
+   "matematica": 0,
+   "pct_dos": 50
+  },
+  "60": {
+   "n": 8,
+   "dos": 1,
+   "fisica": 3,
+   "matematica": 4,
+   "pct_dos": 12
+  },
+  "94": {
+   "n": 7,
+   "dos": 5,
+   "fisica": 2,
+   "matematica": 0,
+   "pct_dos": 71
+  }
+ },
+ "teoria_de_numeros_y_vecinas": {
+  "primos": 33.3,
+  "automorfas": 27.4,
+  "amplitudes": 25.7,
+  "zeta": 16.7,
+  "matrices": 10.9,
+  "categorias": 9.4,
+  "gnc_F1": 7.8
+ }
+}

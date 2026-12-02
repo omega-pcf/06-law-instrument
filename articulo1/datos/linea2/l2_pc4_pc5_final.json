@@ -1,0 +1,83 @@
+{
+ "categorias_topos": {
+  "R_unicos": 32,
+  "fisica": 27,
+  "matematica": 2,
+  "dos": 3,
+  "pct_dos": 9.4,
+  "tecnica": 0,
+  "estructura": 32
+ },
+ "zeta_L": {
+  "R_unicos": 36,
+  "fisica": 28,
+  "matematica": 2,
+  "dos": 6,
+  "pct_dos": 16.7,
+  "tecnica": 20,
+  "estructura": 16
+ },
+ "razon_aurea": {
+  "R_unicos": 2,
+  "fisica": 2,
+  "matematica": 0,
+  "dos": 0,
+  "pct_dos": 0.0,
+  "tecnica": 0,
+  "estructura": 2
+ },
+ "gnc_F1": {
+  "R_unicos": 51,
+  "fisica": 45,
+  "matematica": 2,
+  "dos": 4,
+  "pct_dos": 7.8,
+  "tecnica": 10,
+  "estructura": 41
+ },
+ "primos": {
+  "R_unicos": 15,
+  "fisica": 5,
+  "matematica": 5,
+  "dos": 5,
+  "pct_dos": 33.3,
+  "tecnica": 0,
+  "estructura": 15
+ },
+ "automorfas_langlands": {
+  "R_unicos": 117,
+  "fisica": 78,
+  "matematica": 7,
+  "dos": 32,
+  "pct_dos": 27.4,
+  "tecnica": 0,
+  "estructura": 117
+ },
+ "matrices_aleatorias": {
+  "R_unicos": 55,
+  "fisica": 48,
+  "matematica": 1,
+  "dos": 6,
+  "pct_dos": 10.9,
+  "tecnica": 5,
+  "estructura": 50
+ },
+ "separaciones": {
+  "R_unicos": 1,
+  "fisica": 1,
+  "matematica": 0,
+  "dos": 0,
+  "pct_dos": 0.0,
+  "tecnica": 0,
+  "estructura": 1
+ },
+ "amplitudes_periodos": {
+  "R_unicos": 35,
+  "fisica": 20,
+  "matematica": 6,
+  "dos": 9,
+  "pct_dos": 25.7,
+  "tecnica": 1,
+  "estructura": 34
+ }
+}

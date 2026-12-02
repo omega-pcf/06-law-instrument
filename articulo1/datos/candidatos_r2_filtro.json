@@ -1,0 +1,270 @@
+{
+ "regla": "Protocolo 3.4. Candidato retenido si aparece en >=2 documentos distintos (registros P + fuentes intensivas, deduplicados por título), no es técnico de la física o la matemática, no es genérico (aparece en varias dimensiones o es fragmento/nombre de editorial) y no queda cubierto por una semilla (búsqueda con lematización).",
+ "fecha": "2026-10-30",
+ "decisiones": {
+  "seleccion_vacio": [
+   [
+    "eternal inflation",
+    "retener",
+    "mecanismo del multiverso discutido como problema en los P"
+   ],
+   [
+    "string theory landscape",
+    "retener",
+    "forma del paisaje no cubierta por la frase semilla \"string landscape\""
+   ],
+   [
+    "multiverse hypothesis",
+    "cubierto",
+    "contiene la semilla multiverse"
+   ],
+   [
+    "de sitter / ds vacua / cosmological constant / moduli space / type iib / no-go theorems / vacuum energy / chaotic inflation / extra dimensions",
+    "técnico",
+    "términos de la física"
+   ],
+   [
+    "testability",
+    "otra dimensión",
+    "objeto de la metodológica; se prueba allí"
+   ],
+   [
+    "string theory / quantum gravity / quantum mechanics / field theory / cosmology",
+    "genérico",
+    "del corpus base o de toda la física"
+   ],
+   [
+    "resto",
+    "fragmento",
+    "sintagma sin valor de término"
+   ]
+  ],
+  "metodologica": [
+   [
+    "empirical confirmation",
+    "retener",
+    "evaluación de teorías"
+   ],
+   [
+    "non-empirical confirmation",
+    "retener",
+    "evaluación no empírica (Dawid)"
+   ],
+   [
+    "empirically unconfirmed",
+    "retener",
+    "estatus empírico de la teoría"
+   ],
+   [
+    "scientific integrity",
+    "retener",
+    "defensa del método (Ellis y Silk)"
+   ],
+   [
+    "testability",
+    "retener",
+    "contrastabilidad; aparece en P de vacío y epistemológica"
+   ],
+   [
+    "underdetermination of theory by evidence",
+    "cubierto",
+    "semilla underdetermination (epistemológica)"
+   ],
+   [
+    "richard dawid / cambridge university press / university press",
+    "nombre o editorial",
+    "no es término"
+   ],
+   [
+    "string theory / philosophy of physics / philosophy of science / theoretical physics",
+    "genérico",
+    "aparece en todas las dimensiones"
+   ],
+   [
+    "resto",
+    "fragmento",
+    ""
+   ]
+  ],
+  "ontologica": [
+   [
+    "emergence of spacetime",
+    "retener",
+    "ontología del espacio-tiempo"
+   ],
+   [
+    "emergent spacetime",
+    "retener",
+    "variante"
+   ],
+   [
+    "spacetime emergence",
+    "retener",
+    "variante"
+   ],
+   [
+    "loop quantum gravity / canonical quantum gravity / general relativity / quantum field theory",
+    "técnico",
+    ""
+   ],
+   [
+    "w thrich / oxford university press",
+    "nombre o editorial",
+    ""
+   ],
+   [
+    "quantum gravity / spacetime / emergence / philosophy of physics",
+    "genérico",
+    "corpus base o término aislado polisémico"
+   ],
+   [
+    "resto",
+    "fragmento",
+    ""
+   ]
+  ],
+  "metafisica": [
+   [
+    "philosophy of cosmology",
+    "retener",
+    "metafísica de la cosmología cuántica"
+   ],
+   [
+    "Cassirer",
+    "retener",
+    "neokantismo aplicado a la física (fuente intensiva LQG kantiana)"
+   ],
+   [
+    "representing time",
+    "retener",
+    "condiciones de la representación del tiempo"
+   ],
+   [
+    "immanuel kant",
+    "cubierto",
+    "semilla Kant"
+   ],
+   [
+    "quantum cosmology / relativity / quantum mechanics",
+    "técnico",
+    ""
+   ],
+   [
+    "history and philosophy / philosophy of physics",
+    "genérico",
+    ""
+   ],
+   [
+    "resto",
+    "fragmento",
+    ""
+   ]
+  ],
+  "epistemologica": [
+   [
+    "scientific underdetermination",
+    "cubierto",
+    "semilla underdetermination"
+   ],
+   [
+    "scientific realism scientific",
+    "cubierto",
+    "semilla scientific realism"
+   ],
+   [
+    "duality",
+    "técnico",
+    "dualidad de cuerdas; las dualidades se tratan en la línea 2"
+   ],
+   [
+    "confirmation scientific / testability",
+    "otra dimensión",
+    "metodológica"
+   ],
+   [
+    "string theory / quantum gravity / philosophy of physics / philosophy of science",
+    "genérico",
+    ""
+   ],
+   [
+    "resto",
+    "fragmento o técnico",
+    ""
+   ]
+  ],
+  "formativa": [
+   [
+    "scientific practice",
+    "retener",
+    "práctica de la disciplina"
+   ],
+   [
+    "intellectual virtues",
+    "retener",
+    "virtudes epistémicas de la comunidad (Camilleri y Ritson)"
+   ],
+   [
+    "string theorists",
+    "retener",
+    "la comunidad como tema"
+   ],
+   [
+    "scientific revolution",
+    "retener",
+    "historia de la disciplina"
+   ],
+   [
+    "historians have / content of science / social sciences",
+    "genérico o fragmento",
+    ""
+   ],
+   [
+    "albert einstein / alan sokal / social text / new york university",
+    "nombre o editorial",
+    ""
+   ],
+   [
+    "physics / quantum gravity / string theory",
+    "genérico",
+    ""
+   ],
+   [
+    "resto",
+    "fragmento",
+    ""
+   ]
+  ],
+  "representacional": [
+   [
+    "mathematical structures",
+    "cubierto",
+    "semilla mathematical structure"
+   ],
+   [
+    "representation",
+    "genérico",
+    "polisémico: representación de grupos en física"
+   ],
+   [
+    "gauge theory / spin / field theory / quantum mechanics / relativity",
+    "técnico",
+    ""
+   ],
+   [
+    "realism",
+    "otra dimensión",
+    "epistemológica"
+   ],
+   [
+    "relationship between",
+    "fragmento",
+    ""
+   ],
+   [
+    "NINGUNO",
+    "ausencia",
+    "ningún candidato retenido; se reporta la ausencia con su alcance (P=4/50 en la muestra n=50)"
+   ]
+  ]
+ }
+}

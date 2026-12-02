@@ -1,0 +1,2921 @@
+[
+ {
+  "origen": "muestras",
+  "pos": 663,
+  "item": "sec:45",
+  "estrato": "S",
+  "id": "W2015988432"
+ },
+ {
+  "origen": "muestras",
+  "pos": 308,
+  "item": "sec:53",
+  "estrato": "S",
+  "id": "W73402253"
+ },
+ {
+  "origen": "muestras",
+  "pos": 808,
+  "item": "rel:gnc_F1",
+  "estrato": "BH",
+  "id": "W2751965132"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1333,
+  "item": "sec:28",
+  "estrato": "S",
+  "id": "W2302142544"
+ },
+ {
+  "origen": "muestras",
+  "pos": 98,
+  "item": "sec:15",
+  "estrato": "S",
+  "id": "W2085079566"
+ },
+ {
+  "origen": "muestras",
+  "pos": 148,
+  "item": "sec:17",
+  "estrato": "BH",
+  "id": "W3117345050"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1097,
+  "item": "sec:52",
+  "estrato": "S",
+  "id": "W2071533162"
+ },
+ {
+  "origen": "muestras",
+  "pos": 192,
+  "item": "sec:30",
+  "estrato": "BH",
+  "id": "W2743581318"
+ },
+ {
+  "origen": "muestras",
+  "pos": 748,
+  "item": "sec:60",
+  "estrato": "S",
+  "id": "W2112045441"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1193,
+  "item": "rel:matrices_aleatorias",
+  "estrato": "BH",
+  "id": "W4311876200"
+ },
+ {
+  "origen": "muestras",
+  "pos": 118,
+  "item": "sec:16",
+  "estrato": "BH",
+  "id": "W3169146463"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1039,
+  "item": "sec:42",
+  "estrato": "BH",
+  "id": "W2945197900"
+ },
+ {
+  "origen": "muestras",
+  "pos": 439,
+  "item": "rel:categorias_topos",
+  "estrato": "BH",
+  "id": "W2166315809"
+ },
+ {
+  "origen": "muestras",
+  "pos": 76,
+  "item": "sec:11",
+  "estrato": "BH",
+  "id": "W3045131200"
+ },
+ {
+  "origen": "muestras",
+  "pos": 176,
+  "item": "sec:30",
+  "estrato": "BH",
+  "id": "W2058351527"
+ },
+ {
+  "origen": "muestras",
+  "pos": 888,
+  "item": "sec:13",
+  "estrato": "S",
+  "id": "W1995341795"
+ },
+ {
+  "origen": "muestras",
+  "pos": 856,
+  "item": "sec:08",
+  "estrato": "BH",
+  "id": "W3091330148"
+ },
+ {
+  "origen": "muestras",
+  "pos": 143,
+  "item": "sec:17",
+  "estrato": "BH",
+  "id": "W2995560533"
+ },
+ {
+  "origen": "muestras",
+  "pos": 492,
+  "item": "sec:12",
+  "estrato": "S",
+  "id": "W2117336117"
+ },
+ {
+  "origen": "muestras",
+  "pos": 185,
+  "item": "sec:30",
+  "estrato": "BH",
+  "id": "W2963848536"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1128,
+  "item": "sec:54",
+  "estrato": "S",
+  "id": "W4406400895"
+ },
+ {
+  "origen": "muestras",
+  "pos": 869,
+  "item": "sec:08",
+  "estrato": "BH",
+  "id": "W2063116399"
+ },
+ {
+  "origen": "muestras",
+  "pos": 121,
+  "item": "sec:16",
+  "estrato": "BH",
+  "id": "W180607422"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1158,
+  "item": "sec:65",
+  "estrato": "BH",
+  "id": "W4406218910"
+ },
+ {
+  "origen": "muestras",
+  "pos": 253,
+  "item": "sec:44",
+  "estrato": "S",
+  "id": "W1990369108"
+ },
+ {
+  "origen": "muestras",
+  "pos": 457,
+  "item": "rel:amplitudes_periodos",
+  "estrato": "BH",
+  "id": "W7128369076"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1291,
+  "item": "sec:17",
+  "estrato": "S",
+  "id": "W2036644868"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1284,
+  "item": "sec:17",
+  "estrato": "S",
+  "id": "W4297584784"
+ },
+ {
+  "origen": "muestras",
+  "pos": 126,
+  "item": "sec:16",
+  "estrato": "BH",
+  "id": "W2952466164"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1181,
+  "item": "sec:94",
+  "estrato": "BH",
+  "id": "W4416565011"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1199,
+  "item": "rel:matrices_aleatorias",
+  "estrato": "BH",
+  "id": "W3127720137"
+ },
+ {
+  "origen": "muestras",
+  "pos": 812,
+  "item": "rel:gnc_F1",
+  "estrato": "BH",
+  "id": "W4286995173"
+ },
+ {
+  "origen": "muestras",
+  "pos": 101,
+  "item": "sec:15",
+  "estrato": "S",
+  "id": "W2150133569"
+ },
+ {
+  "origen": "muestras",
+  "pos": 452,
+  "item": "rel:amplitudes_periodos",
+  "estrato": "BH",
+  "id": "W1506904505"
+ },
+ {
+  "origen": "muestras",
+  "pos": 95,
+  "item": "sec:14",
+  "estrato": "BH",
+  "id": "W3172713805"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1140,
+  "item": "sec:60",
+  "estrato": "BH",
+  "id": "W3016785321"
+ },
+ {
+  "origen": "muestras",
+  "pos": 272,
+  "item": "sec:46",
+  "estrato": "BH",
+  "id": "W2889906299"
+ },
+ {
+  "origen": "muestras",
+  "pos": 593,
+  "item": "sec:32",
+  "estrato": "S",
+  "id": "W2084824561"
+ },
+ {
+  "origen": "muestras",
+  "pos": 858,
+  "item": "sec:08",
+  "estrato": "BH",
+  "id": "W2801191381"
+ },
+ {
+  "origen": "muestras",
+  "pos": 295,
+  "item": "sec:53",
+  "estrato": "S",
+  "id": "W1854534464"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1107,
+  "item": "sec:52",
+  "estrato": "S",
+  "id": "W2075271174"
+ },
+ {
+  "origen": "muestras",
+  "pos": 241,
+  "item": "sec:37",
+  "estrato": "S",
+  "id": "W4415271653"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1169,
+  "item": "sec:65",
+  "estrato": "BH",
+  "id": "W3008175673"
+ },
+ {
+  "origen": "muestras",
+  "pos": 631,
+  "item": "sec:37",
+  "estrato": "BH",
+  "id": "W7168240952"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1147,
+  "item": "sec:60",
+  "estrato": "BH",
+  "id": "W4393970577"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1396,
+  "item": "sec:39",
+  "estrato": "BH",
+  "id": "W2115347257"
+ },
+ {
+  "origen": "muestras",
+  "pos": 370,
+  "item": "sec:62",
+  "estrato": "BH",
+  "id": "W3176839846"
+ },
+ {
+  "origen": "muestras",
+  "pos": 211,
+  "item": "sec:34",
+  "estrato": "S",
+  "id": "W4214922683"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1191,
+  "item": "rel:matrices_aleatorias",
+  "estrato": "BH",
+  "id": "W3095333555"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1308,
+  "item": "sec:20",
+  "estrato": "S",
+  "id": "W4388038619"
+ },
+ {
+  "origen": "muestras",
+  "pos": 384,
+  "item": "sec:68",
+  "estrato": "BH",
+  "id": "W3122732063"
+ },
+ {
+  "origen": "muestras",
+  "pos": 762,
+  "item": "sec:65",
+  "estrato": "S",
+  "id": "W2322134276"
+ },
+ {
+  "origen": "muestras",
+  "pos": 199,
+  "item": "sec:32",
+  "estrato": "BH",
+  "id": "W2953031932"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1121,
+  "item": "sec:54",
+  "estrato": "S",
+  "id": "W2055818334"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1458,
+  "item": "sec:49",
+  "estrato": "BH",
+  "id": "W2028986857"
+ },
+ {
+  "origen": "muestras",
+  "pos": 128,
+  "item": "sec:16",
+  "estrato": "BH",
+  "id": "W4410218602"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1155,
+  "item": "sec:65",
+  "estrato": "BH",
+  "id": "W2127568759"
+ },
+ {
+  "origen": "muestras",
+  "pos": 122,
+  "item": "sec:16",
+  "estrato": "BH",
+  "id": "W2133397841"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1267,
+  "item": "sec:14",
+  "estrato": "S",
+  "id": "W7223178230"
+ },
+ {
+  "origen": "muestras",
+  "pos": 421,
+  "item": "rel:automorfas_langlands",
+  "estrato": "BH",
+  "id": "W2124507646"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1016,
+  "item": "sec:35",
+  "estrato": "S",
+  "id": "W3090230126"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1393,
+  "item": "sec:35",
+  "estrato": "BH",
+  "id": "W4214630012"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1088,
+  "item": "sec:49",
+  "estrato": "S",
+  "id": "W3195831343"
+ },
+ {
+  "origen": "muestras",
+  "pos": 875,
+  "item": "sec:13",
+  "estrato": "S",
+  "id": "W2140243744"
+ },
+ {
+  "origen": "muestras",
+  "pos": 643,
+  "item": "sec:37",
+  "estrato": "BH",
+  "id": "W2568585712"
+ },
+ {
+  "origen": "muestras",
+  "pos": 953,
+  "item": "sec:22",
+  "estrato": "BH",
+  "id": "W2953726172"
+ },
+ {
+  "origen": "muestras",
+  "pos": 928,
+  "item": "sec:19",
+  "estrato": "S",
+  "id": "W2140243744"
+ },
+ {
+  "origen": "muestras",
+  "pos": 740,
+  "item": "sec:60",
+  "estrato": "S",
+  "id": "W4403624654"
+ },
+ {
+  "origen": "muestras",
+  "pos": 613,
+  "item": "sec:34",
+  "estrato": "BH",
+  "id": "W7164546310"
+ },
+ {
+  "origen": "muestras",
+  "pos": 508,
+  "item": "sec:15",
+  "estrato": "BH",
+  "id": "W2573438521"
+ },
+ {
+  "origen": "muestras",
+  "pos": 368,
+  "item": "sec:62",
+  "estrato": "BH",
+  "id": "W2791465640"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1431,
+  "item": "sec:42",
+  "estrato": "S",
+  "id": "W1968657877"
+ },
+ {
+  "origen": "muestras",
+  "pos": 499,
+  "item": "sec:12",
+  "estrato": "S",
+  "id": "W4387706084"
+ },
+ {
+  "origen": "muestras",
+  "pos": 167,
+  "item": "sec:20",
+  "estrato": "BH",
+  "id": "W3038860280"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1176,
+  "item": "sec:94",
+  "estrato": "BH",
+  "id": "W7154094593"
+ },
+ {
+  "origen": "muestras",
+  "pos": 614,
+  "item": "sec:34",
+  "estrato": "BH",
+  "id": "W4404280864"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1075,
+  "item": "sec:49",
+  "estrato": "S",
+  "id": "W2133527744"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1013,
+  "item": "sec:35",
+  "estrato": "S",
+  "id": "W2004359835"
+ },
+ {
+  "origen": "muestras",
+  "pos": 703,
+  "item": "sec:51",
+  "estrato": "S",
+  "id": "W1996634829"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1493,
+  "item": "sec:54",
+  "estrato": "BH",
+  "id": "W2062271767"
+ },
+ {
+  "origen": "muestras",
+  "pos": 919,
+  "item": "sec:18",
+  "estrato": "BH",
+  "id": "W7165141341"
+ },
+ {
+  "origen": "muestras",
+  "pos": 589,
+  "item": "sec:32",
+  "estrato": "S",
+  "id": "W2280697341"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1247,
+  "item": "sec:11",
+  "estrato": "S",
+  "id": "W2124469449"
+ },
+ {
+  "origen": "muestras",
+  "pos": 149,
+  "item": "sec:17",
+  "estrato": "BH",
+  "id": "W3206909303"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1048,
+  "item": "sec:42",
+  "estrato": "BH",
+  "id": "W3109177508"
+ },
+ {
+  "origen": "muestras",
+  "pos": 337,
+  "item": "sec:58",
+  "estrato": "BH",
+  "id": "W2157323580"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1550,
+  "item": "sec:62",
+  "estrato": "S",
+  "id": "W3082994482"
+ },
+ {
+  "origen": "muestras",
+  "pos": 700,
+  "item": "sec:51",
+  "estrato": "S",
+  "id": "W4239520794"
+ },
+ {
+  "origen": "muestras",
+  "pos": 311,
+  "item": "sec:57",
+  "estrato": "BH",
+  "id": "W3172713805"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1001,
+  "item": "sec:35",
+  "estrato": "S",
+  "id": "W4236269881"
+ },
+ {
+  "origen": "muestras",
+  "pos": 863,
+  "item": "sec:08",
+  "estrato": "BH",
+  "id": "W4313890662"
+ },
+ {
+  "origen": "muestras",
+  "pos": 80,
+  "item": "sec:11",
+  "estrato": "BH",
+  "id": "W2038722992"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1368,
+  "item": "sec:33",
+  "estrato": "BH",
+  "id": "W2049542317"
+ },
+ {
+  "origen": "muestras",
+  "pos": 158,
+  "item": "sec:20",
+  "estrato": "BH",
+  "id": "W2109245346"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1565,
+  "item": "sec:62",
+  "estrato": "S",
+  "id": "W4249262396"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1142,
+  "item": "sec:60",
+  "estrato": "BH",
+  "id": "W4417280423"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1173,
+  "item": "sec:94",
+  "estrato": "BH",
+  "id": "W2056956328"
+ },
+ {
+  "origen": "muestras",
+  "pos": 642,
+  "item": "sec:37",
+  "estrato": "BH",
+  "id": "W2072345977"
+ },
+ {
+  "origen": "muestras",
+  "pos": 696,
+  "item": "sec:51",
+  "estrato": "S",
+  "id": "W2012511006"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1423,
+  "item": "sec:42",
+  "estrato": "S",
+  "id": "W3133857718"
+ },
+ {
+  "origen": "muestras",
+  "pos": 717,
+  "item": "sec:53",
+  "estrato": "BH",
+  "id": "W3089435550"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1217,
+  "item": "rel:razon_aurea",
+  "estrato": "BH",
+  "id": "W4393381768"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1017,
+  "item": "sec:35",
+  "estrato": "S",
+  "id": "W4398761858"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1187,
+  "item": "sec:94",
+  "estrato": "BH",
+  "id": "W2053016379"
+ },
+ {
+  "origen": "muestras",
+  "pos": 934,
+  "item": "sec:19",
+  "estrato": "S",
+  "id": "W4396656215"
+ },
+ {
+  "origen": "muestras",
+  "pos": 140,
+  "item": "sec:17",
+  "estrato": "BH",
+  "id": "W3159173503"
+ },
+ {
+  "origen": "muestras",
+  "pos": 191,
+  "item": "sec:30",
+  "estrato": "BH",
+  "id": "W1988051008"
+ },
+ {
+  "origen": "muestras",
+  "pos": 552,
+  "item": "sec:22",
+  "estrato": "S",
+  "id": "W3037507539"
+ },
+ {
+  "origen": "muestras",
+  "pos": 970,
+  "item": "sec:26",
+  "estrato": "S",
+  "id": "W2082853173"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1427,
+  "item": "sec:42",
+  "estrato": "S",
+  "id": "W2794247807"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1360,
+  "item": "sec:33",
+  "estrato": "BH",
+  "id": "W2039523213"
+ },
+ {
+  "origen": "muestras",
+  "pos": 133,
+  "item": "sec:16",
+  "estrato": "BH",
+  "id": "W4319316287"
+ },
+ {
+  "origen": "muestras",
+  "pos": 124,
+  "item": "sec:16",
+  "estrato": "BH",
+  "id": "W3209330268"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1497,
+  "item": "sec:55",
+  "estrato": "S",
+  "id": "W4393232449"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1436,
+  "item": "sec:46",
+  "estrato": "S",
+  "id": "W2078381478"
+ },
+ {
+  "origen": "muestras",
+  "pos": 634,
+  "item": "sec:37",
+  "estrato": "BH",
+  "id": "W1971325648"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1325,
+  "item": "sec:26",
+  "estrato": "BH",
+  "id": "W4253187272"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1183,
+  "item": "sec:94",
+  "estrato": "BH",
+  "id": "W2133397841"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1395,
+  "item": "sec:39",
+  "estrato": "BH",
+  "id": "W7127072810"
+ },
+ {
+  "origen": "muestras",
+  "pos": 912,
+  "item": "sec:16",
+  "estrato": "S",
+  "id": "W2964352363"
+ },
+ {
+  "origen": "muestras",
+  "pos": 582,
+  "item": "sec:31",
+  "estrato": "BH",
+  "id": "W4404906293"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1467,
+  "item": "sec:49",
+  "estrato": "BH",
+  "id": "W2028515355"
+ },
+ {
+  "origen": "muestras",
+  "pos": 790,
+  "item": "sec:94",
+  "estrato": "S",
+  "id": "W2098838878"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1369,
+  "item": "sec:33",
+  "estrato": "BH",
+  "id": "W3216338473"
+ },
+ {
+  "origen": "muestras",
+  "pos": 710,
+  "item": "sec:51",
+  "estrato": "S",
+  "id": "W2011303649"
+ },
+ {
+  "origen": "muestras",
+  "pos": 46,
+  "item": "sec:05",
+  "estrato": "S",
+  "id": "W4248143896"
+ },
+ {
+  "origen": "muestras",
+  "pos": 945,
+  "item": "sec:19",
+  "estrato": "BH",
+  "id": "W2095481060"
+ },
+ {
+  "origen": "muestras",
+  "pos": 727,
+  "item": "sec:53",
+  "estrato": "BH",
+  "id": "W2483416356"
+ },
+ {
+  "origen": "muestras",
+  "pos": 344,
+  "item": "sec:58",
+  "estrato": "BH",
+  "id": "W4408122538"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1251,
+  "item": "sec:11",
+  "estrato": "S",
+  "id": "W2051171653"
+ },
+ {
+  "origen": "muestras",
+  "pos": 239,
+  "item": "sec:37",
+  "estrato": "S",
+  "id": "W1977630640"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1011,
+  "item": "sec:35",
+  "estrato": "S",
+  "id": "W2119584029"
+ },
+ {
+  "origen": "muestras",
+  "pos": 120,
+  "item": "sec:16",
+  "estrato": "BH",
+  "id": "W3159173503"
+ },
+ {
+  "origen": "muestras",
+  "pos": 446,
+  "item": "rel:amplitudes_periodos",
+  "estrato": "BH",
+  "id": "W2083771601"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1573,
+  "item": "sec:68",
+  "estrato": "S",
+  "id": "W3122438346"
+ },
+ {
+  "origen": "muestras",
+  "pos": 588,
+  "item": "sec:32",
+  "estrato": "S",
+  "id": "W2144994173"
+ },
+ {
+  "origen": "muestras",
+  "pos": 264,
+  "item": "sec:46",
+  "estrato": "BH",
+  "id": "W4399131383"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1512,
+  "item": "sec:55",
+  "estrato": "S",
+  "id": "W2059682784"
+ },
+ {
+  "origen": "muestras",
+  "pos": 507,
+  "item": "sec:15",
+  "estrato": "BH",
+  "id": "W2081176120"
+ },
+ {
+  "origen": "muestras",
+  "pos": 814,
+  "item": "sec:03",
+  "estrato": "S",
+  "id": "W2072518662"
+ },
+ {
+  "origen": "muestras",
+  "pos": 800,
+  "item": "rel:gnc_F1",
+  "estrato": "BH",
+  "id": "W7160694141"
+ },
+ {
+  "origen": "muestras",
+  "pos": 165,
+  "item": "sec:20",
+  "estrato": "BH",
+  "id": "W4377941710"
+ },
+ {
+  "origen": "muestras",
+  "pos": 340,
+  "item": "sec:58",
+  "estrato": "BH",
+  "id": "W2029312321"
+ },
+ {
+  "origen": "muestras",
+  "pos": 822,
+  "item": "sec:03",
+  "estrato": "S",
+  "id": "W2054238060"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1125,
+  "item": "sec:54",
+  "estrato": "S",
+  "id": "W2069559801"
+ },
+ {
+  "origen": "muestras",
+  "pos": 569,
+  "item": "sec:31",
+  "estrato": "S",
+  "id": "W4402111550"
+ },
+ {
+  "origen": "muestras",
+  "pos": 280,
+  "item": "sec:46",
+  "estrato": "BH",
+  "id": "W1999119248"
+ },
+ {
+  "origen": "muestras",
+  "pos": 881,
+  "item": "sec:13",
+  "estrato": "S",
+  "id": "W2340018651"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1126,
+  "item": "sec:54",
+  "estrato": "S",
+  "id": "W2017897024"
+ },
+ {
+  "origen": "muestras",
+  "pos": 570,
+  "item": "sec:31",
+  "estrato": "S",
+  "id": "W3101819850"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1446,
+  "item": "sec:46",
+  "estrato": "S",
+  "id": "W2189909057"
+ },
+ {
+  "origen": "muestras",
+  "pos": 850,
+  "item": "sec:06",
+  "estrato": "S",
+  "id": "W1929185288"
+ },
+ {
+  "origen": "muestras",
+  "pos": 734,
+  "item": "sec:60",
+  "estrato": "S",
+  "id": "W1963639666"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1398,
+  "item": "sec:39",
+  "estrato": "BH",
+  "id": "W2054018182"
+ },
+ {
+  "origen": "muestras",
+  "pos": 779,
+  "item": "sec:94",
+  "estrato": "S",
+  "id": "W2767333487"
+ },
+ {
+  "origen": "muestras",
+  "pos": 472,
+  "item": "sec:08",
+  "estrato": "S",
+  "id": "W2071226284"
+ },
+ {
+  "origen": "muestras",
+  "pos": 309,
+  "item": "sec:53",
+  "estrato": "S",
+  "id": "W1537629300"
+ },
+ {
+  "origen": "muestras",
+  "pos": 169,
+  "item": "sec:20",
+  "estrato": "BH",
+  "id": "W1991110657"
+ },
+ {
+  "origen": "muestras",
+  "pos": 360,
+  "item": "sec:62",
+  "estrato": "BH",
+  "id": "W1491800596"
+ },
+ {
+  "origen": "muestras",
+  "pos": 475,
+  "item": "sec:08",
+  "estrato": "S",
+  "id": "W1963634399"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1348,
+  "item": "sec:30",
+  "estrato": "S",
+  "id": "W1972403535"
+ },
+ {
+  "origen": "muestras",
+  "pos": 477,
+  "item": "sec:08",
+  "estrato": "S",
+  "id": "W4415052350"
+ },
+ {
+  "origen": "muestras",
+  "pos": 24,
+  "item": "rel:separaciones",
+  "estrato": "BH",
+  "id": "W1670922585"
+ },
+ {
+  "origen": "muestras",
+  "pos": 993,
+  "item": "sec:33",
+  "estrato": "S",
+  "id": "W2904953747"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1206,
+  "item": "rel:matrices_aleatorias",
+  "estrato": "BH",
+  "id": "W2017936582"
+ },
+ {
+  "origen": "muestras",
+  "pos": 373,
+  "item": "sec:62",
+  "estrato": "BH",
+  "id": "W4415650216"
+ },
+ {
+  "origen": "muestras",
+  "pos": 538,
+  "item": "sec:18",
+  "estrato": "S",
+  "id": "W2004878768"
+ },
+ {
+  "origen": "muestras",
+  "pos": 577,
+  "item": "sec:31",
+  "estrato": "BH",
+  "id": "W4403165410"
+ },
+ {
+  "origen": "muestras",
+  "pos": 8,
+  "item": "rel:zeta_L",
+  "estrato": "BH",
+  "id": "W4392203808"
+ },
+ {
+  "origen": "muestras",
+  "pos": 298,
+  "item": "sec:53",
+  "estrato": "S",
+  "id": "W2013282997"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1094,
+  "item": "sec:52",
+  "estrato": "S",
+  "id": "W4411138850"
+ },
+ {
+  "origen": "muestras",
+  "pos": 756,
+  "item": "sec:65",
+  "estrato": "S",
+  "id": "W3133142998"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1248,
+  "item": "sec:11",
+  "estrato": "S",
+  "id": "W1488502956"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1159,
+  "item": "sec:65",
+  "estrato": "BH",
+  "id": "W2001475011"
+ },
+ {
+  "origen": "muestras",
+  "pos": 652,
+  "item": "sec:47",
+  "estrato": "BH",
+  "id": "W2890781008"
+ },
+ {
+  "origen": "muestras",
+  "pos": 257,
+  "item": "sec:44",
+  "estrato": "S",
+  "id": "W3195996634"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1414,
+  "item": "sec:42",
+  "estrato": "S",
+  "id": "W2137534756"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1055,
+  "item": "sec:45",
+  "estrato": "BH",
+  "id": "W4250302338"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1264,
+  "item": "sec:14",
+  "estrato": "S",
+  "id": "W2030216469"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1341,
+  "item": "sec:30",
+  "estrato": "S",
+  "id": "W2114130557"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1384,
+  "item": "sec:35",
+  "estrato": "BH",
+  "id": "W2963375057"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1515,
+  "item": "sec:55",
+  "estrato": "BH",
+  "id": "W1481516152"
+ },
+ {
+  "origen": "muestras",
+  "pos": 110,
+  "item": "sec:15",
+  "estrato": "S",
+  "id": "W2115180769"
+ },
+ {
+  "origen": "muestras",
+  "pos": 935,
+  "item": "sec:19",
+  "estrato": "S",
+  "id": "W2094273922"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1145,
+  "item": "sec:60",
+  "estrato": "BH",
+  "id": "W2157177270"
+ },
+ {
+  "origen": "muestras",
+  "pos": 803,
+  "item": "rel:gnc_F1",
+  "estrato": "BH",
+  "id": "W2471881830"
+ },
+ {
+  "origen": "muestras",
+  "pos": 815,
+  "item": "sec:03",
+  "estrato": "S",
+  "id": "W1888951261"
+ },
+ {
+  "origen": "muestras",
+  "pos": 817,
+  "item": "sec:03",
+  "estrato": "S",
+  "id": "W3007968059"
+ },
+ {
+  "origen": "muestras",
+  "pos": 807,
+  "item": "rel:gnc_F1",
+  "estrato": "BH",
+  "id": "W2044119088"
+ },
+ {
+  "origen": "muestras",
+  "pos": 212,
+  "item": "sec:34",
+  "estrato": "S",
+  "id": "W4382775376"
+ },
+ {
+  "origen": "muestras",
+  "pos": 986,
+  "item": "sec:33",
+  "estrato": "S",
+  "id": "W4251090089"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1299,
+  "item": "sec:20",
+  "estrato": "S",
+  "id": "W2009416353"
+ },
+ {
+  "origen": "muestras",
+  "pos": 820,
+  "item": "sec:03",
+  "estrato": "S",
+  "id": "W4400416429"
+ },
+ {
+  "origen": "muestras",
+  "pos": 127,
+  "item": "sec:16",
+  "estrato": "BH",
+  "id": "W2076173335"
+ },
+ {
+  "origen": "muestras",
+  "pos": 390,
+  "item": "sec:68",
+  "estrato": "BH",
+  "id": "W3134145318"
+ },
+ {
+  "origen": "muestras",
+  "pos": 137,
+  "item": "sec:17",
+  "estrato": "BH",
+  "id": "W4403277949"
+ },
+ {
+  "origen": "muestras",
+  "pos": 427,
+  "item": "rel:automorfas_langlands",
+  "estrato": "BH",
+  "id": "W2107404122"
+ },
+ {
+  "origen": "muestras",
+  "pos": 902,
+  "item": "sec:16",
+  "estrato": "S",
+  "id": "W4415314979"
+ },
+ {
+  "origen": "muestras",
+  "pos": 332,
+  "item": "sec:58",
+  "estrato": "S",
+  "id": "W1571804723"
+ },
+ {
+  "origen": "muestras",
+  "pos": 225,
+  "item": "sec:37",
+  "estrato": "S",
+  "id": "W4238888921"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1230,
+  "item": "sec:03",
+  "estrato": "BH",
+  "id": "W2725512993"
+ },
+ {
+  "origen": "muestras",
+  "pos": 107,
+  "item": "sec:15",
+  "estrato": "S",
+  "id": "W1609743921"
+ },
+ {
+  "origen": "muestras",
+  "pos": 209,
+  "item": "sec:34",
+  "estrato": "S",
+  "id": "W1977021294"
+ },
+ {
+  "origen": "muestras",
+  "pos": 0,
+  "item": "rel:zeta_L",
+  "estrato": "BH",
+  "id": "W3037553564"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1160,
+  "item": "sec:65",
+  "estrato": "BH",
+  "id": "W2040805941"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1098,
+  "item": "sec:52",
+  "estrato": "S",
+  "id": "W2278480317"
+ },
+ {
+  "origen": "muestras",
+  "pos": 207,
+  "item": "sec:34",
+  "estrato": "S",
+  "id": "W7213921487"
+ },
+ {
+  "origen": "muestras",
+  "pos": 744,
+  "item": "sec:60",
+  "estrato": "S",
+  "id": "W1986939843"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1256,
+  "item": "sec:11",
+  "estrato": "S",
+  "id": "W2024563740"
+ },
+ {
+  "origen": "muestras",
+  "pos": 52,
+  "item": "sec:05",
+  "estrato": "S",
+  "id": "W1558271034"
+ },
+ {
+  "origen": "muestras",
+  "pos": 144,
+  "item": "sec:17",
+  "estrato": "BH",
+  "id": "W1628527330"
+ },
+ {
+  "origen": "muestras",
+  "pos": 425,
+  "item": "rel:automorfas_langlands",
+  "estrato": "BH",
+  "id": "W2069178782"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1257,
+  "item": "sec:11",
+  "estrato": "S",
+  "id": "W1998284926"
+ },
+ {
+  "origen": "muestras",
+  "pos": 770,
+  "item": "sec:65",
+  "estrato": "S",
+  "id": "W2014413900"
+ },
+ {
+  "origen": "muestras",
+  "pos": 304,
+  "item": "sec:53",
+  "estrato": "S",
+  "id": "W2053948892"
+ },
+ {
+  "origen": "muestras",
+  "pos": 516,
+  "item": "sec:15",
+  "estrato": "BH",
+  "id": "W4386887924"
+ },
+ {
+  "origen": "muestras",
+  "pos": 711,
+  "item": "sec:51",
+  "estrato": "S",
+  "id": "W4230116378"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1233,
+  "item": "sec:03",
+  "estrato": "BH",
+  "id": "W4402138715"
+ },
+ {
+  "origen": "muestras",
+  "pos": 745,
+  "item": "sec:60",
+  "estrato": "S",
+  "id": "W2073025890"
+ },
+ {
+  "origen": "muestras",
+  "pos": 971,
+  "item": "sec:26",
+  "estrato": "S",
+  "id": "W4321502049"
+ },
+ {
+  "origen": "muestras",
+  "pos": 251,
+  "item": "sec:44",
+  "estrato": "S",
+  "id": "W1983822187"
+ },
+ {
+  "origen": "muestras",
+  "pos": 236,
+  "item": "sec:37",
+  "estrato": "S",
+  "id": "W3034350889"
+ },
+ {
+  "origen": "muestras",
+  "pos": 999,
+  "item": "sec:35",
+  "estrato": "S",
+  "id": "W7171530409"
+ },
+ {
+  "origen": "muestras",
+  "pos": 954,
+  "item": "sec:22",
+  "estrato": "BH",
+  "id": "W2171074266"
+ },
+ {
+  "origen": "muestras",
+  "pos": 983,
+  "item": "sec:33",
+  "estrato": "S",
+  "id": "W4242809442"
+ },
+ {
+  "origen": "muestras",
+  "pos": 990,
+  "item": "sec:33",
+  "estrato": "S",
+  "id": "W3138299527"
+ },
+ {
+  "origen": "muestras",
+  "pos": 638,
+  "item": "sec:37",
+  "estrato": "BH",
+  "id": "W2150017876"
+ },
+ {
+  "origen": "muestras",
+  "pos": 175,
+  "item": "sec:30",
+  "estrato": "BH",
+  "id": "W4403364917"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1535,
+  "item": "sec:57",
+  "estrato": "S",
+  "id": "W2013893617"
+ },
+ {
+  "origen": "muestras",
+  "pos": 701,
+  "item": "sec:51",
+  "estrato": "S",
+  "id": "W7167102083"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1516,
+  "item": "sec:55",
+  "estrato": "BH",
+  "id": "W2089742573"
+ },
+ {
+  "origen": "muestras",
+  "pos": 542,
+  "item": "sec:18",
+  "estrato": "S",
+  "id": "W1980881560"
+ },
+ {
+  "origen": "muestras",
+  "pos": 980,
+  "item": "sec:33",
+  "estrato": "S",
+  "id": "W4249365289"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1417,
+  "item": "sec:42",
+  "estrato": "S",
+  "id": "W2763428064"
+ },
+ {
+  "origen": "muestras",
+  "pos": 330,
+  "item": "sec:58",
+  "estrato": "S",
+  "id": "W3132997067"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1057,
+  "item": "sec:45",
+  "estrato": "BH",
+  "id": "W4378225942"
+ },
+ {
+  "origen": "muestras",
+  "pos": 47,
+  "item": "sec:05",
+  "estrato": "S",
+  "id": "W3097358474"
+ },
+ {
+  "origen": "muestras",
+  "pos": 420,
+  "item": "rel:automorfas_langlands",
+  "estrato": "BH",
+  "id": "W2616901936"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1081,
+  "item": "sec:49",
+  "estrato": "S",
+  "id": "W4214716959"
+ },
+ {
+  "origen": "muestras",
+  "pos": 300,
+  "item": "sec:53",
+  "estrato": "S",
+  "id": "W1967280724"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1413,
+  "item": "sec:42",
+  "estrato": "S",
+  "id": "W1843007452"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1112,
+  "item": "sec:54",
+  "estrato": "S",
+  "id": "W1999746431"
+ },
+ {
+  "origen": "muestras",
+  "pos": 55,
+  "item": "sec:05",
+  "estrato": "S",
+  "id": "W4246389909"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1552,
+  "item": "sec:62",
+  "estrato": "S",
+  "id": "W4313649927"
+ },
+ {
+  "origen": "muestras",
+  "pos": 610,
+  "item": "sec:34",
+  "estrato": "BH",
+  "id": "W4409489646"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1316,
+  "item": "sec:20",
+  "estrato": "S",
+  "id": "W2131311531"
+ },
+ {
+  "origen": "muestras",
+  "pos": 186,
+  "item": "sec:30",
+  "estrato": "BH",
+  "id": "W2046740200"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1425,
+  "item": "sec:42",
+  "estrato": "S",
+  "id": "W2054007822"
+ },
+ {
+  "origen": "muestras",
+  "pos": 534,
+  "item": "sec:18",
+  "estrato": "S",
+  "id": "W2079662435"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1061,
+  "item": "sec:45",
+  "estrato": "BH",
+  "id": "W1801433762"
+ },
+ {
+  "origen": "muestras",
+  "pos": 751,
+  "item": "sec:60",
+  "estrato": "S",
+  "id": "W4416712403"
+ },
+ {
+  "origen": "muestras",
+  "pos": 342,
+  "item": "sec:58",
+  "estrato": "BH",
+  "id": "W2151486704"
+ },
+ {
+  "origen": "muestras",
+  "pos": 728,
+  "item": "sec:53",
+  "estrato": "BH",
+  "id": "W2422868009"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1580,
+  "item": "sec:68",
+  "estrato": "S",
+  "id": "W1819707495"
+ },
+ {
+  "origen": "muestras",
+  "pos": 456,
+  "item": "rel:amplitudes_periodos",
+  "estrato": "BH",
+  "id": "W4415965434"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1090,
+  "item": "sec:52",
+  "estrato": "S",
+  "id": "W2016100862"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1109,
+  "item": "sec:52",
+  "estrato": "S",
+  "id": "W1971386705"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1029,
+  "item": "sec:39",
+  "estrato": "S",
+  "id": "W2115531563"
+ },
+ {
+  "origen": "muestras",
+  "pos": 675,
+  "item": "sec:45",
+  "estrato": "S",
+  "id": "W4255991118"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1303,
+  "item": "sec:20",
+  "estrato": "S",
+  "id": "W2988377223"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1255,
+  "item": "sec:11",
+  "estrato": "S",
+  "id": "W3182450034"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1553,
+  "item": "sec:62",
+  "estrato": "S",
+  "id": "W2070358226"
+ },
+ {
+  "origen": "muestras",
+  "pos": 399,
+  "item": "rel:primos",
+  "estrato": "BH",
+  "id": "W3154790494"
+ },
+ {
+  "origen": "muestras",
+  "pos": 490,
+  "item": "sec:12",
+  "estrato": "S",
+  "id": "W1522494417"
+ },
+ {
+  "origen": "muestras",
+  "pos": 464,
+  "item": "sec:08",
+  "estrato": "S",
+  "id": "W2082767552"
+ },
+ {
+  "origen": "muestras",
+  "pos": 409,
+  "item": "rel:primos",
+  "estrato": "BH",
+  "id": "W2081787460"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1060,
+  "item": "sec:45",
+  "estrato": "BH",
+  "id": "W2591554196"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1009,
+  "item": "sec:35",
+  "estrato": "S",
+  "id": "W4251286223"
+ },
+ {
+  "origen": "muestras",
+  "pos": 59,
+  "item": "sec:05",
+  "estrato": "S",
+  "id": "W2156923669"
+ },
+ {
+  "origen": "muestras",
+  "pos": 57,
+  "item": "sec:05",
+  "estrato": "S",
+  "id": "W4408151292"
+ },
+ {
+  "origen": "muestras",
+  "pos": 572,
+  "item": "sec:31",
+  "estrato": "S",
+  "id": "W2547986912"
+ },
+ {
+  "origen": "muestras",
+  "pos": 967,
+  "item": "sec:22",
+  "estrato": "BH",
+  "id": "W4381382111"
+ },
+ {
+  "origen": "muestras",
+  "pos": 530,
+  "item": "sec:18",
+  "estrato": "S",
+  "id": "W2014550276"
+ },
+ {
+  "origen": "muestras",
+  "pos": 396,
+  "item": "sec:68",
+  "estrato": "BH",
+  "id": "W3185213110"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1418,
+  "item": "sec:42",
+  "estrato": "S",
+  "id": "W2167676450"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1239,
+  "item": "sec:11",
+  "estrato": "S",
+  "id": "W2580678683"
+ },
+ {
+  "origen": "muestras",
+  "pos": 705,
+  "item": "sec:51",
+  "estrato": "S",
+  "id": "W2967279235"
+ },
+ {
+  "origen": "muestras",
+  "pos": 915,
+  "item": "sec:18",
+  "estrato": "BH",
+  "id": "W3023165073"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1480,
+  "item": "sec:52",
+  "estrato": "BH",
+  "id": "W4402199556"
+ },
+ {
+  "origen": "muestras",
+  "pos": 715,
+  "item": "sec:53",
+  "estrato": "BH",
+  "id": "W7171984913"
+ },
+ {
+  "origen": "muestras",
+  "pos": 746,
+  "item": "sec:60",
+  "estrato": "S",
+  "id": "W2019834382"
+ },
+ {
+  "origen": "muestras",
+  "pos": 164,
+  "item": "sec:20",
+  "estrato": "BH",
+  "id": "W1970393227"
+ },
+ {
+  "origen": "muestras",
+  "pos": 451,
+  "item": "rel:amplitudes_periodos",
+  "estrato": "BH",
+  "id": "W2038722992"
+ },
+ {
+  "origen": "muestras",
+  "pos": 962,
+  "item": "sec:22",
+  "estrato": "BH",
+  "id": "W2508254442"
+ },
+ {
+  "origen": "muestras",
+  "pos": 402,
+  "item": "rel:primos",
+  "estrato": "BH",
+  "id": "W4390491025"
+ },
+ {
+  "origen": "muestras",
+  "pos": 691,
+  "item": "sec:47",
+  "estrato": "S",
+  "id": "W1536092588"
+ },
+ {
+  "origen": "muestras",
+  "pos": 418,
+  "item": "rel:automorfas_langlands",
+  "estrato": "BH",
+  "id": "W2037894873"
+ },
+ {
+  "origen": "muestras",
+  "pos": 988,
+  "item": "sec:33",
+  "estrato": "S",
+  "id": "W3199622110"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1278,
+  "item": "sec:14",
+  "estrato": "S",
+  "id": "W7163827098"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1249,
+  "item": "sec:11",
+  "estrato": "S",
+  "id": "W1973164855"
+ },
+ {
+  "origen": "muestras",
+  "pos": 3,
+  "item": "rel:zeta_L",
+  "estrato": "BH",
+  "id": "W7162460292"
+ },
+ {
+  "origen": "muestras",
+  "pos": 981,
+  "item": "sec:33",
+  "estrato": "S",
+  "id": "W2799598087"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1337,
+  "item": "sec:30",
+  "estrato": "S",
+  "id": "W2158894180"
+ },
+ {
+  "origen": "muestras",
+  "pos": 704,
+  "item": "sec:51",
+  "estrato": "S",
+  "id": "W4387332483"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1317,
+  "item": "sec:20",
+  "estrato": "S",
+  "id": "W2155226871"
+ },
+ {
+  "origen": "muestras",
+  "pos": 173,
+  "item": "sec:20",
+  "estrato": "BH",
+  "id": "W2809369354"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1352,
+  "item": "sec:30",
+  "estrato": "S",
+  "id": "W3094276776"
+ },
+ {
+  "origen": "muestras",
+  "pos": 245,
+  "item": "sec:44",
+  "estrato": "S",
+  "id": "W3109207414"
+ },
+ {
+  "origen": "muestras",
+  "pos": 795,
+  "item": "rel:gnc_F1",
+  "estrato": "BH",
+  "id": "W1695662602"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1457,
+  "item": "sec:49",
+  "estrato": "BH",
+  "id": "W4323042045"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1536,
+  "item": "sec:57",
+  "estrato": "S",
+  "id": "W4394578822"
+ },
+ {
+  "origen": "muestras",
+  "pos": 408,
+  "item": "rel:primos",
+  "estrato": "BH",
+  "id": "W3173880806"
+ },
+ {
+  "origen": "muestras",
+  "pos": 979,
+  "item": "sec:33",
+  "estrato": "S",
+  "id": "W2058167555"
+ },
+ {
+  "origen": "muestras",
+  "pos": 365,
+  "item": "sec:62",
+  "estrato": "BH",
+  "id": "W2032590926"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1302,
+  "item": "sec:20",
+  "estrato": "S",
+  "id": "W2594428196"
+ },
+ {
+  "origen": "muestras",
+  "pos": 680,
+  "item": "sec:47",
+  "estrato": "S",
+  "id": "W4236795320"
+ },
+ {
+  "origen": "muestras",
+  "pos": 177,
+  "item": "sec:30",
+  "estrato": "BH",
+  "id": "W3047867697"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1478,
+  "item": "sec:52",
+  "estrato": "BH",
+  "id": "W4382021607"
+ },
+ {
+  "origen": "muestras",
+  "pos": 810,
+  "item": "rel:gnc_F1",
+  "estrato": "BH",
+  "id": "W7128922111"
+ },
+ {
+  "origen": "muestras",
+  "pos": 948,
+  "item": "sec:19",
+  "estrato": "BH",
+  "id": "W1976766923"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1522,
+  "item": "sec:55",
+  "estrato": "BH",
+  "id": "W2937987806"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1484,
+  "item": "sec:52",
+  "estrato": "BH",
+  "id": "W2521011399"
+ },
+ {
+  "origen": "muestras",
+  "pos": 325,
+  "item": "sec:58",
+  "estrato": "S",
+  "id": "W2029854628"
+ },
+ {
+  "origen": "muestras",
+  "pos": 348,
+  "item": "sec:58",
+  "estrato": "BH",
+  "id": "W1610282302"
+ },
+ {
+  "origen": "muestras",
+  "pos": 260,
+  "item": "sec:44",
+  "estrato": "S",
+  "id": "W2015008019"
+ },
+ {
+  "origen": "muestras",
+  "pos": 56,
+  "item": "sec:05",
+  "estrato": "S",
+  "id": "W3130194554"
+ },
+ {
+  "origen": "muestras",
+  "pos": 1209,
+  "item": "rel:matrices_aleatorias",
+  "estrato": "BH",
+  "id": "W4391282164"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 463,
+  "item": "rel:amplitudes_periodos",
+  "estrato": "S",
+  "id": "W2091377467"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 238,
+  "item": "rel:categorias_topos",
+  "estrato": "S",
+  "id": "W4389866359"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 412,
+  "item": "rel:gnc_F1",
+  "estrato": "S",
+  "id": "W2712076303"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 335,
+  "item": "rel:separaciones",
+  "estrato": "S",
+  "id": "W2787905907"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 74,
+  "item": "rel:primos",
+  "estrato": "S",
+  "id": "W7169790920"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 313,
+  "item": "rel:separaciones",
+  "estrato": "S",
+  "id": "W4254099568"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 423,
+  "item": "rel:categorias_topos",
+  "estrato": "S",
+  "id": "W2921681613"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 305,
+  "item": "rel:separaciones",
+  "estrato": "S",
+  "id": "W2091195202"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 242,
+  "item": "rel:categorias_topos",
+  "estrato": "S",
+  "id": "W3212098666"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 336,
+  "item": "rel:separaciones",
+  "estrato": "S",
+  "id": "W4389797364"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 479,
+  "item": "rel:amplitudes_periodos",
+  "estrato": "S",
+  "id": "W1963760567"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 179,
+  "item": "rel:gnc_F1",
+  "estrato": "S",
+  "id": "W1985103456"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 79,
+  "item": "rel:primos",
+  "estrato": "S",
+  "id": "W4213115236"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 280,
+  "item": "rel:matrices_aleatorias",
+  "estrato": "S",
+  "id": "W4236181469"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 486,
+  "item": "rel:amplitudes_periodos",
+  "estrato": "S",
+  "id": "W1867893745"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 67,
+  "item": "rel:primos",
+  "estrato": "S",
+  "id": "W7220608674"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 10,
+  "item": "rel:zeta_L",
+  "estrato": "S",
+  "id": "W2134147206"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 7,
+  "item": "rel:zeta_L",
+  "estrato": "S",
+  "id": "W2034914060"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 409,
+  "item": "rel:gnc_F1",
+  "estrato": "S",
+  "id": "W2949357603"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 371,
+  "item": "rel:automorfas_langlands",
+  "estrato": "S",
+  "id": "W2539912511"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 332,
+  "item": "rel:separaciones",
+  "estrato": "S",
+  "id": "W4401006492"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 52,
+  "item": "rel:primos",
+  "estrato": "S",
+  "id": "W2004072582"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 269,
+  "item": "rel:matrices_aleatorias",
+  "estrato": "S",
+  "id": "W4246389909"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 383,
+  "item": "rel:automorfas_langlands",
+  "estrato": "S",
+  "id": "W2049925853"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 71,
+  "item": "rel:primos",
+  "estrato": "S",
+  "id": "W2810423251"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 222,
+  "item": "rel:categorias_topos",
+  "estrato": "S",
+  "id": "W607161918"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 446,
+  "item": "rel:matrices_aleatorias",
+  "estrato": "S",
+  "id": "W1966540389"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 99,
+  "item": "rel:primos",
+  "estrato": "S",
+  "id": "W2794665760"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 422,
+  "item": "rel:categorias_topos",
+  "estrato": "S",
+  "id": "W4413891914"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 447,
+  "item": "rel:matrices_aleatorias",
+  "estrato": "S",
+  "id": "W1927480760"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 108,
+  "item": "rel:automorfas_langlands",
+  "estrato": "S",
+  "id": "W2614780503"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 14,
+  "item": "rel:zeta_L",
+  "estrato": "S",
+  "id": "W1998284926"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 128,
+  "item": "rel:automorfas_langlands",
+  "estrato": "S",
+  "id": "W4240283891"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 469,
+  "item": "rel:amplitudes_periodos",
+  "estrato": "S",
+  "id": "W4367665522"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 149,
+  "item": "rel:automorfas_langlands",
+  "estrato": "S",
+  "id": "W2888129355"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 256,
+  "item": "rel:matrices_aleatorias",
+  "estrato": "S",
+  "id": "W4251090089"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 123,
+  "item": "rel:automorfas_langlands",
+  "estrato": "S",
+  "id": "W2067721005"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 391,
+  "item": "rel:automorfas_langlands",
+  "estrato": "S",
+  "id": "W2892993528"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 300,
+  "item": "rel:separaciones",
+  "estrato": "S",
+  "id": "W4392910182"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 166,
+  "item": "rel:gnc_F1",
+  "estrato": "S",
+  "id": "W2591552941"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 132,
+  "item": "rel:automorfas_langlands",
+  "estrato": "S",
+  "id": "W2030345269"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 278,
+  "item": "rel:matrices_aleatorias",
+  "estrato": "S",
+  "id": "W2068848098"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 214,
+  "item": "rel:categorias_topos",
+  "estrato": "S",
+  "id": "W7163827098"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 427,
+  "item": "rel:matrices_aleatorias",
+  "estrato": "S",
+  "id": "W2032746353"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 484,
+  "item": "rel:amplitudes_periodos",
+  "estrato": "S",
+  "id": "W4392469512"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 31,
+  "item": "rel:zeta_L",
+  "estrato": "S",
+  "id": "W2067065798"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 378,
+  "item": "rel:automorfas_langlands",
+  "estrato": "S",
+  "id": "W2030026171"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 181,
+  "item": "rel:gnc_F1",
+  "estrato": "S",
+  "id": "W2738935898"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 234,
+  "item": "rel:categorias_topos",
+  "estrato": "S",
+  "id": "W4412854576"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 339,
+  "item": "rel:separaciones",
+  "estrato": "S",
+  "id": "W2409159377"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 298,
+  "item": "rel:razon_aurea",
+  "estrato": "S",
+  "id": "W4249804487"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 417,
+  "item": "rel:gnc_F1",
+  "estrato": "S",
+  "id": "W7167102083"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 264,
+  "item": "rel:matrices_aleatorias",
+  "estrato": "S",
+  "id": "W4248013956"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 215,
+  "item": "rel:categorias_topos",
+  "estrato": "S",
+  "id": "W2415633712"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 493,
+  "item": "rel:amplitudes_periodos",
+  "estrato": "S",
+  "id": "W2145126042"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 464,
+  "item": "rel:amplitudes_periodos",
+  "estrato": "S",
+  "id": "W7220502422"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 66,
+  "item": "rel:primos",
+  "estrato": "S",
+  "id": "W4214922683"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 272,
+  "item": "rel:matrices_aleatorias",
+  "estrato": "S",
+  "id": "W2074441959"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 77,
+  "item": "rel:primos",
+  "estrato": "S",
+  "id": "W948003069"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 268,
+  "item": "rel:matrices_aleatorias",
+  "estrato": "S",
+  "id": "W2164592950"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 261,
+  "item": "rel:matrices_aleatorias",
+  "estrato": "S",
+  "id": "W2921753206"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 9,
+  "item": "rel:zeta_L",
+  "estrato": "S",
+  "id": "W2057960641"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 225,
+  "item": "rel:categorias_topos",
+  "estrato": "S",
+  "id": "W2065325269"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 397,
+  "item": "rel:automorfas_langlands",
+  "estrato": "S",
+  "id": "W2093984408"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 93,
+  "item": "rel:primos",
+  "estrato": "S",
+  "id": "W4410263719"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 311,
+  "item": "rel:separaciones",
+  "estrato": "S",
+  "id": "W2753400490"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 2,
+  "item": "rel:zeta_L",
+  "estrato": "S",
+  "id": "W2027832287"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 436,
+  "item": "rel:matrices_aleatorias",
+  "estrato": "S",
+  "id": "W1972483241"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 481,
+  "item": "rel:amplitudes_periodos",
+  "estrato": "S",
+  "id": "W2972087174"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 76,
+  "item": "rel:primos",
+  "estrato": "S",
+  "id": "W4410249727"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 88,
+  "item": "rel:primos",
+  "estrato": "S",
+  "id": "W7171834823"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 72,
+  "item": "rel:primos",
+  "estrato": "S",
+  "id": "W4250781400"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 491,
+  "item": "rel:amplitudes_periodos",
+  "estrato": "S",
+  "id": "W4391631717"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 316,
+  "item": "rel:separaciones",
+  "estrato": "S",
+  "id": "W2023566085"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 480,
+  "item": "rel:amplitudes_periodos",
+  "estrato": "S",
+  "id": "W3138299527"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 61,
+  "item": "rel:primos",
+  "estrato": "S",
+  "id": "W2024563740"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 284,
+  "item": "rel:matrices_aleatorias",
+  "estrato": "S",
+  "id": "W2075032828"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 454,
+  "item": "rel:amplitudes_periodos",
+  "estrato": "S",
+  "id": "W2920621519"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 460,
+  "item": "rel:amplitudes_periodos",
+  "estrato": "S",
+  "id": "W7220486342"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 349,
+  "item": "rel:automorfas_langlands",
+  "estrato": "S",
+  "id": "W2165749177"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 265,
+  "item": "rel:matrices_aleatorias",
+  "estrato": "S",
+  "id": "W3016014486"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 271,
+  "item": "rel:matrices_aleatorias",
+  "estrato": "S",
+  "id": "W2088680200"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 445,
+  "item": "rel:matrices_aleatorias",
+  "estrato": "S",
+  "id": "W2006771757"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 247,
+  "item": "rel:matrices_aleatorias",
+  "estrato": "S",
+  "id": "W2054448481"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 401,
+  "item": "rel:automorfas_langlands",
+  "estrato": "S",
+  "id": "W2092262653"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 432,
+  "item": "rel:matrices_aleatorias",
+  "estrato": "S",
+  "id": "W3098182728"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 54,
+  "item": "rel:primos",
+  "estrato": "S",
+  "id": "W4387568232"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 286,
+  "item": "rel:matrices_aleatorias",
+  "estrato": "S",
+  "id": "W7165516312"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 29,
+  "item": "rel:zeta_L",
+  "estrato": "S",
+  "id": "W1599281511"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 127,
+  "item": "rel:automorfas_langlands",
+  "estrato": "S",
+  "id": "W4405096411"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 97,
+  "item": "rel:primos",
+  "estrato": "S",
+  "id": "W4240521049"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 141,
+  "item": "rel:automorfas_langlands",
+  "estrato": "S",
+  "id": "W4387160384"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 21,
+  "item": "rel:zeta_L",
+  "estrato": "S",
+  "id": "W1975543125"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 395,
+  "item": "rel:automorfas_langlands",
+  "estrato": "S",
+  "id": "W1980937129"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 50,
+  "item": "rel:primos",
+  "estrato": "S",
+  "id": "W2580678683"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 259,
+  "item": "rel:matrices_aleatorias",
+  "estrato": "S",
+  "id": "W4297822210"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 231,
+  "item": "rel:categorias_topos",
+  "estrato": "S",
+  "id": "W4413150262"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 287,
+  "item": "rel:matrices_aleatorias",
+  "estrato": "S",
+  "id": "W4411579582"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 468,
+  "item": "rel:amplitudes_periodos",
+  "estrato": "S",
+  "id": "W2066226858"
+ },
+ {
+  "origen": "recod_S",
+  "pos": 389,
+  "item": "rel:automorfas_langlands",
+  "estrato": "S",
+  "id": "W2001428029"
+ }
+]

@@ -1,0 +1,226 @@
+[
+ {
+  "indice": 0,
+  "dimension": "ontologica",
+  "termino": "\"spacetime functionalism\"",
+  "cadena": "(\"string theory\" OR \"quantum gravity\") AND \"spacetime functionalism\"",
+  "total_revista": 14,
+  "n_muestra": 14
+ },
+ {
+  "indice": 1,
+  "dimension": "ontologica",
+  "termino": "\"background independence\"",
+  "cadena": "(\"string theory\" OR \"quantum gravity\") AND \"background independence\"",
+  "total_revista": 69,
+  "n_muestra": 20
+ },
+ {
+  "indice": 2,
+  "dimension": "ontologica",
+  "termino": "ontology",
+  "cadena": "(\"string theory\" OR \"quantum gravity\") AND ontology",
+  "total_revista": 106,
+  "n_muestra": 20
+ },
+ {
+  "indice": 3,
+  "dimension": "ontologica",
+  "termino": "\"wave function realism\"",
+  "cadena": "(\"string theory\" OR \"quantum gravity\") AND \"wave function realism\"",
+  "total_revista": 2,
+  "n_muestra": 2
+ },
+ {
+  "indice": 4,
+  "dimension": "ontologica",
+  "termino": "\"ontological status\"",
+  "cadena": "(\"string theory\" OR \"quantum gravity\") AND \"ontological status\"",
+  "total_revista": 4,
+  "n_muestra": 4
+ },
+ {
+  "indice": 5,
+  "dimension": "ontologica",
+  "termino": "\"hole argument\"",
+  "cadena": "(\"string theory\" OR \"quantum gravity\") AND \"hole argument\"",
+  "total_revista": 13,
+  "n_muestra": 13
+ },
+ {
+  "indice": 6,
+  "dimension": "ontologica",
+  "termino": "ontic",
+  "cadena": "(\"string theory\" OR \"quantum gravity\") AND ontic",
+  "total_revista": 3,
+  "n_muestra": 3
+ },
+ {
+  "indice": 7,
+  "dimension": "ontologica",
+  "termino": "\"background structure\"",
+  "cadena": "(\"string theory\" OR \"quantum gravity\") AND \"background structure\"",
+  "total_revista": 10,
+  "n_muestra": 10
+ },
+ {
+  "indice": 8,
+  "dimension": "ontologica",
+  "termino": "\"many worlds\"",
+  "cadena": "(\"string theory\" OR \"quantum gravity\") AND \"many worlds\"",
+  "total_revista": 17,
+  "n_muestra": 17
+ },
+ {
+  "indice": 9,
+  "dimension": "ontologica",
+  "termino": "\"measurement problem\"",
+  "cadena": "(\"string theory\" OR \"quantum gravity\") AND \"measurement problem\"",
+  "total_revista": 36,
+  "n_muestra": 20
+ },
+ {
+  "indice": 10,
+  "dimension": "ontologica",
+  "termino": "substantivalism",
+  "cadena": "(\"string theory\" OR \"quantum gravity\") AND substantivalism",
+  "total_revista": 5,
+  "n_muestra": 5
+ },
+ {
+  "indice": 11,
+  "dimension": "ontologica",
+  "termino": "\"spacetime ontology\"",
+  "cadena": "(\"string theory\" OR \"quantum gravity\") AND \"spacetime ontology\"",
+  "total_revista": 3,
+  "n_muestra": 3
+ },
+ {
+  "indice": 12,
+  "dimension": "ontologica",
+  "termino": "\"physical reality\"",
+  "cadena": "(\"string theory\" OR \"quantum gravity\") AND \"physical reality\"",
+  "total_revista": 53,
+  "n_muestra": 20
+ },
+ {
+  "indice": 13,
+  "dimension": "ontologica",
+  "termino": "\"spacetime emergence\"",
+  "cadena": "(\"string theory\" OR \"quantum gravity\") AND \"spacetime emergence\"",
+  "total_revista": 31,
+  "n_muestra": 20
+ },
+ {
+  "indice": 14,
+  "dimension": "ontologica",
+  "termino": "\"emergent spacetime\"",
+  "cadena": "(\"string theory\" OR \"quantum gravity\") AND \"emergent spacetime\"",
+  "total_revista": 41,
+  "n_muestra": 20
+ },
+ {
+  "indice": 15,
+  "dimension": "ontologica",
+  "termino": "\"emergence of spacetime\"",
+  "cadena": "(\"string theory\" OR \"quantum gravity\") AND \"emergence of spacetime\"",
+  "total_revista": 38,
+  "n_muestra": 20
+ },
+ {
+  "indice": 16,
+  "dimension": "ontologica",
+  "termino": "\"problem of time\"",
+  "cadena": "(\"string theory\" OR \"quantum gravity\") AND \"problem of time\"",
+  "total_revista": 139,
+  "n_muestra": 20
+ },
+ {
+  "indice": 17,
+  "dimension": "ontologica",
+  "termino": "\"interpretation of quantum mechanics\"",
+  "cadena": "(\"string theory\" OR \"quantum gravity\") AND \"interpretation of quantum mechanics\"",
+  "total_revista": 40,
+  "n_muestra": 20
+ },
+ {
+  "indice": 18,
+  "dimension": "metafisica",
+  "termino": "metaphysics",
+  "cadena": "(\"string theory\" OR \"quantum gravity\") AND metaphysics",
+  "total_revista": 88,
+  "n_muestra": 20
+ },
+ {
+  "indice": 19,
+  "dimension": "metafisica",
+  "termino": "undecidable",
+  "cadena": "(\"string theory\" OR \"quantum gravity\") AND undecidable",
+  "total_revista": 13,
+  "n_muestra": 13
+ },
+ {
+  "indice": 20,
+  "dimension": "metafisica",
+  "termino": "Kant",
+  "cadena": "(\"string theory\" OR \"quantum gravity\") AND Kant",
+  "total_revista": 11,
+  "n_muestra": 11
+ },
+ {
+  "indice": 21,
+  "dimension": "metafisica",
+  "termino": "\"self-reference\"",
+  "cadena": "(\"string theory\" OR \"quantum gravity\") AND \"self-reference\"",
+  "total_revista": 1,
+  "n_muestra": 1
+ },
+ {
+  "indice": 22,
+  "dimension": "metafisica",
+  "termino": "\"symmetry principle\"",
+  "cadena": "(\"string theory\" OR \"quantum gravity\") AND \"symmetry principle\"",
+  "total_revista": 10,
+  "n_muestra": 10
+ },
+ {
+  "indice": 23,
+  "dimension": "metafisica",
+  "termino": "Kantian",
+  "cadena": "(\"string theory\" OR \"quantum gravity\") AND Kantian",
+  "total_revista": 6,
+  "n_muestra": 6
+ },
+ {
+  "indice": 24,
+  "dimension": "metafisica",
+  "termino": "\"logical consistency\"",
+  "cadena": "(\"string theory\" OR \"quantum gravity\") AND \"logical consistency\"",
+  "total_revista": 2,
+  "n_muestra": 2
+ },
+ {
+  "indice": 25,
+  "dimension": "metafisica",
+  "termino": "transcendental",
+  "cadena": "(\"string theory\" OR \"quantum gravity\") AND transcendental",
+  "total_revista": 31,
+  "n_muestra": 20
+ },
+ {
+  "indice": 26,
+  "dimension": "metafisica",
+  "termino": "\"a priori\"",
+  "cadena": "(\"string theory\" OR \"quantum gravity\") AND \"a priori\"",
+  "total_revista": 90,
+  "n_muestra": 20
+ },
+ {
+  "indice": 27,
+  "dimension": "metafisica",
+  "termino": "\"philosophy of cosmology\"",
+  "cadena": "(\"string theory\" OR \"quantum gravity\") AND \"philosophy of cosmology\"",
+  "total_revista": 4,
+  "n_muestra": 4
+ }
+]

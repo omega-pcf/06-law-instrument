@@ -1,0 +1,84 @@
+{
+ "relacion": "amplitudes_periodos",
+ "fecha": "2026-10-30",
+ "nota_metodo": "Incrementos netos: NOT unión previa de la relación NOT términos de zeta_L y automorfas_langlands (evita doble conteo entre relaciones). meta.count con sample= devuelve el tamaño de muestra; conteos tomados sin sample.",
+ "neto_r1": {
+  "union_sin_zeta_automorfas": 222,
+  "R_est": 120
+ },
+ "r2": {
+  "Borcherds": [
+   19,
+   "10/12 R"
+  ],
+  "mock modular": [
+   9,
+   "10/12 R"
+  ],
+  "Bruhat-Tits": [
+   2,
+   "2/2"
+  ],
+  "Kloosterman": [
+   1,
+   "1/1"
+  ],
+  "single-valued": [
+   10,
+   "0/10 R, se descarta"
+  ],
+  "Ramanujan summation / -1/12 / zeta(-1)": [
+   16,
+   "0/12 R: la búsqueda tokeniza -1/12 y devuelve ruido; se descarta"
+  ],
+  "R_inc": 26,
+  "incremento_pct": 22
+ },
+ "r3": {
+  "Siegel modular": [
+   1,
+   "R"
+  ],
+  "Jacobi forms": [
+   15,
+   "6/10"
+  ],
+  "elliptic genus": [
+   40,
+   "3/10"
+  ],
+  "class number": [
+   1,
+   "1/1"
+  ],
+  "R_inc": 23,
+  "incremento_pct": 16
+ },
+ "r4": {
+  "Eisenstein series": [
+   29,
+   "8/10"
+  ],
+  "theta functions": [
+   31,
+   "3/10"
+  ],
+  "q-series": [
+   5,
+   "4/5"
+  ],
+  "paramodular": [
+   1,
+   "1/1"
+  ],
+  "Rankin-Selberg": [
+   1,
+   "1/1"
+  ],
+  "R_inc": 38,
+  "incremento_pct": 22
+ },
+ "cierre": "No satura en 4 rondas (máximo del protocolo). La expansión converge hacia objetos automorfos (Eisenstein, theta, Jacobi, Siegel) no cubiertos por los 4 términos de automorfas_langlands: indica subcobertura de esa relación.",
+ "R_est_neto_total": 207,
+ "zeta_menos_1": "ζ(-1)=-1/12 entra por \"zeta regularization\" en zeta_L (20 revista/66 todos); no hay término textual recuperable para -1/12 en OpenAlex."
+}

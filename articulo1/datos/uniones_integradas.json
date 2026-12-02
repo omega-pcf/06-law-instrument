@@ -1,0 +1,42 @@
+{
+ "fecha": "2026-10-30",
+ "via": "conector OpenAlex search_works (title_and_abstract, journal, include_retracted)",
+ "revista": {
+  "seleccion_vacio": 1754,
+  "metodologica": 1865,
+  "ontologica": 497,
+  "metafisica": 235,
+  "epistemologica": 92,
+  "representacional": 368,
+  "formativa": 212
+ },
+ "comparacion": {
+  "semillas_externas_solas": {
+   "seleccion_vacio": 470,
+   "metodologica": 70,
+   "ontologica": 337,
+   "metafisica": 183,
+   "epistemologica": 82,
+   "representacional": 111,
+   "formativa": 20
+  },
+  "final_previo_30oct": {
+   "seleccion_vacio": 1534,
+   "metodologica": 1876,
+   "ontologica": 571,
+   "metafisica": 208,
+   "epistemologica": 82,
+   "representacional": 166,
+   "formativa": 164
+  }
+ },
+ "consultas": {
+  "seleccion_vacio": "(\"string theory\" OR \"quantum gravity\") AND (\"string landscape\" OR \"anthropic principle\" OR multiverse OR \"fine-tuning\" OR naturalness OR \"anthropic explanation\" OR landscape OR anthropic OR \"vacuum selection\" OR swampland OR vacua OR \"flux compactification\" OR \"eternal inflation\" OR \"string theory landscape\")",
+  "metodologica": "(\"string theory\" OR \"quantum gravity\") AND (falsification OR falsificationism OR \"theory evaluation\" OR \"no-alternatives argument\" OR \"uniqueness claim\" OR \"evidential weight\" OR \"old evidence\" OR \"scientific merit\" OR \"postmodern physics\" OR \"empirical tension\" OR Popper OR \"hypothesis testing\" OR \"meta-methodology\" OR \"scientific method\" OR falsifiability OR falsifiable OR testability OR \"non-empirical\" OR Kuhn OR Lakatos OR \"theory choice\" OR naturalness OR beauty OR elegance OR \"lost in math\" OR \"empirical adequacy\" OR \"predictive power\" OR \"theory appraisal\" OR verificationism OR \"non-empirical confirmation\" OR \"no alternatives argument\" OR \"empirical confirmation\")",
+  "ontologica": "(\"string theory\" OR \"quantum gravity\") AND (ontology OR ontological OR \"problem of time\" OR \"background independence\" OR \"background structure\" OR \"necessity of quantization\" OR \"hole argument\" OR substantivalism OR \"spacetime functionalism\" OR \"physical reality\" OR ontic OR \"many worlds\" OR \"measurement problem\" OR \"emergent spacetime\" OR \"emergence of spacetime\" OR \"ontological status\" OR \"spacetime ontology\" OR \"wave function realism\" OR \"spacetime emergence\")",
+  "metafisica": "(\"string theory\" OR \"quantum gravity\") AND (metaphysics OR metaphysical OR Kant OR Kantian OR \"a priori\" OR \"transcendental idealism\" OR \"things in themselves\" OR noumena OR \"metaphysical foundations\" OR \"symmetry principle\" OR \"self-reference\" OR undecidable OR \"logical consistency\" OR transcendental OR \"conditions of possibility\" OR \"philosophy of cosmology\")",
+  "epistemologica": "(\"string theory\" OR \"quantum gravity\") AND (epistemology OR epistemological OR epistemic OR \"scientific realism\" OR \"miracle argument\" OR underdetermination OR \"inference to the best explanation\" OR \"pessimistic induction\" OR \"approximate truth\" OR \"structural realism\" OR \"Ramsey sentence\" OR \"theory assessment\" OR \"theoretical virtues\" OR \"physical equivalence\" OR \"theoretical equivalence\")",
+  "representacional": "(\"string theory\" OR \"quantum gravity\") AND (\"scientific representation\" OR \"representation-as\" OR \"inferential conception\" OR \"mathematical explanation\" OR \"explanatory indispensability\" OR \"mathematical models\" OR idealization OR \"mathematical structure\" OR \"applicability of mathematics\" OR \"unreasonable effectiveness\" OR \"mathematical representation\" OR \"physical mathematics\" OR \"role of mathematics\" OR \"mathematics and physics\" OR \"language of physics\" OR Wigner OR \"mathematical formalism\" OR \"physical interpretation\" OR \"mathematical description\" OR \"formal structure\")",
+  "formativa": "(\"string theory\" OR \"quantum gravity\") AND (\"big science\" OR \"division of cognitive labor\" OR \"social constructivism\" OR \"science education\" OR \"history of physics\" OR \"sociology of science\" OR \"physics education\" OR curriculum OR textbook OR \"scientific community\" OR \"peer review\" OR \"history of science\" OR \"philosophy of science\" OR \"physics community\" OR \"scientific practice\" OR \"string theorists\")"
+ }
+}

@@ -1,0 +1,9 @@
+{"fecha":"2026-11-03",
+ "corpus_a_gravedad_cuantica":{
+   "toy_model":{"N":247,"muestra":50,"P":"≈5 (1–26)","U":"≈178 (144–204)","fuente":"../toy/resultados_toy_2026-11-03.json"},
+   "sondeo_estudio_idealizado":{"N":34,"censo":true,"P":2,"U":8,"T":24,"nota":"los 2 P son reseñas de libros de filosofía (Beyond Spacetime; Thought Experiments)"},
+   "minimal_model":{"N":113,"muestra":20,"P":0,"U":0,"T":20,"decision":"excluido por criterio 4: en física nombra los modelos mínimos de la teoría conforme"},
+   "expansion":"menos de 3 registros P en el corpus: satura en la ronda 0"},
+ "corpus_b_filosofia_cualquier_ciencia":{"N":134,"muestra":50,"P":18,"U":6,"T":26,"estimacion_P":"≈48 (32–67)","estimacion_U":"≈16 (8–32)",
+   "expansion":"PENDIENTE: 18 registros P permiten buscar sintagmas en ≥3 P"},
+ "fiabilidad":{"submuestra":21,"acuerdo":"20/21","alfa_krippendorff":0.889}}

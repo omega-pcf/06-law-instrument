@@ -1,0 +1,44 @@
+{
+ "ronda": "3 y 4",
+ "fecha": "2026-10-30",
+ "ronda3_candidatos": {
+  "automorfas_langlands": {
+   "modular invariance": {
+    "incremento_revista": 96,
+    "n": 20,
+    "R": 11,
+    "T": 9,
+    "R_est": 53,
+    "T_ids": [
+     "W7164415330",
+     "W2043399438",
+     "W2079243648",
+     "W2022624841",
+     "W2091236552",
+     "W2109418233",
+     "W2161135448",
+     "W1994480342",
+     "W2080749896"
+    ],
+    "retenido": true
+   }
+  },
+  "gnc_F1": "sin candidatos nuevos (Dirac operator y space of connections excluidos por genéricos o técnicos)",
+  "categorias_topos": "sin candidatos nuevos",
+  "matrices_aleatorias": "sin candidatos nuevos (string equation, double scaling limit técnicos; one-matrix model cubierto)"
+ },
+ "ronda4": {
+  "automorfas_langlands": "sintagmas >=2 docs en los 11 R de modular invariance: ninguno nuevo no genérico (conformal field theories, partition function, heterotic string). Satura."
+ },
+ "R_est_revista_final": {
+  "zeta_L": 82,
+  "primos": 20,
+  "automorfas_langlands": 255,
+  "gnc_F1": 155,
+  "categorias_topos": 32,
+  "matrices_aleatorias": 846,
+  "razon_aurea": 2,
+  "separaciones (término amplio)": 7
+ },
+ "estado": "todas las relaciones saturadas; automorfas_langlands cerró en la ronda 4 (máximo de la regla)"
+}

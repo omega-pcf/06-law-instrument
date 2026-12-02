@@ -1,0 +1,100 @@
+automorfas_langlands|W3000553600|R|estructura|fisica|no|no|Coeficientes de acoplamientos BPS como series de Langlands–Eisenstein del grupo de dualidad U.
+automorfas_langlands|W4411972976|R|estructura|dos|no|no|Formas mock modulares y conteo de agujeros negros.
+automorfas_langlands|W3023629091|R|estructura|matematica|no|no|Euleriandad de coeficientes de formas automorfas, motivada por la teoría de cuerdas.
+automorfas_langlands|W3164775110|R|estructura|dos|no|no|Formas modulares topológicas y anomalía global heterótica.
+automorfas_langlands|W2333319145|R|estructura|dos|no|no|Estados ligados D4–D2–D0 y modularidad.
+automorfas_langlands|W3137973919|R|estructura|fisica|no|no|Simetría modular en el efecto Hall cuántico desde holografía.
+automorfas_langlands|W4252668477|T|||||Revisión de cosmología de cuerdas.
+automorfas_langlands|W1516380896|R|estructura|dos|no|no|Formas modulares de Siegel desde la física y la matemática.
+automorfas_langlands|W2614780503|R|estructura|dos|no|no|Agujeros negros y números de clase de Hurwitz.
+automorfas_langlands|W2401519712|R|estructura|dos|no|no|D3-instantones y formas mock modulares (por título).
+automorfas_langlands|W2753909436|R|estructura|dos|no|no|Género elíptico de K3 y moonshine umbral.
+automorfas_langlands|W1973164855|R|estructura|fisica|no|no|Restricciones sobre formas automorfas de términos de derivadas altas (por título).
+automorfas_langlands|W1717803465|R|estructura|dos|no|no|Cuerdas pequeñas, formas mock modulares y moonshine umbral.
+automorfas_langlands|W2549097849|R|estructura|fisica|no|no|Compactificaciones heteróticas y formas modulares.
+automorfas_langlands|W2626674173|R|estructura|dos|no|no|Formas de Jacobi E_n y curvas de Seiberg–Witten.
+automorfas_langlands|W2969964811|R|estructura|matematica|no|no|Coeficientes de Fourier de representaciones automorfas mínimas.
+automorfas_langlands|W4256333066|T|||||Revisión de cosmología de cuerdas.
+automorfas_langlands|W4387537177|R|estructura|dos|no|no|Géneros elípticos de K3, geometría enumerativa y agujeros negros.
+automorfas_langlands|W3182450034|R|estructura|fisica|no|no|Álgebras BPS en cuerdas bidimensionales.
+automorfas_langlands|W2137534756|T|||||Herencia matemática de Weyl (actas).
+automorfas_langlands|W3196021803|R|estructura|fisica|no|no|Forma modular invariante bajo U-dualidad para D6R4.
+automorfas_langlands|W2005616783|R|estructura|fisica|no|no|La membrana automorfa (por título).
+automorfas_langlands|W2970296712|R|estructura|fisica|no|no|Moonshine de sabores: masas como coeficientes de formas modulares.
+automorfas_langlands|W2067721005|T|||||Constante cosmológica heterótica (por título).
+automorfas_langlands|W1986179771|R|estructura|fisica|no|no|Acciones efectivas, formas automorfas y E11 (por título).
+automorfas_langlands|W4399418145|R|estructura|fisica|no|no|Bootstrap modular para índices D4–D2–D0.
+automorfas_langlands|W2072015580|R|estructura|fisica|no|no|Diones CHL y función de entropía (por título).
+automorfas_langlands|W4405096411|R|estructura|dos|no|no|Calabi-Yau modulares y flujos de la teoría M.
+automorfas_langlands|W4240283891|T|||||Informe de congreso de homotopía.
+automorfas_langlands|W2491151850|R|estructura|dos|no|no|Correspondencias AGT y dualidad de Langlands geométrica cuántica desde la teoría M.
+automorfas_langlands|W1975456689|R|estructura|fisica|no|no|Acoplamientos R4 y correspondencias theta excepcionales (por título).
+automorfas_langlands|W2993012936|R|estructura|dos|no|no|Influencia de Ramanujan en cuerdas, agujeros negros y moonshine.
+automorfas_langlands|W2030345269|R|estructura|fisica|no|no|Correcciones de derivadas altas en cuerdas II (por título).
+automorfas_langlands|W2255483830|R|estructura|fisica|no|no|Formas automorfas en la acción efectiva de cuerdas.
+automorfas_langlands|W3025126118|R|estructura|fisica|no|no|Diones cuarto-BPS y teoría de Donaldson–Thomas.
+automorfas_langlands|W1976431822|R|estructura|dos|no|no|Teoría gauge, ramificación y programa de Langlands geométrico.
+automorfas_langlands|W2093031603|R|estructura|fisica|no|no|Espectro de diones CHL desde la función de partición de género dos (por título).
+automorfas_langlands|W2118676256|R|estructura|matematica|no|no|Series de Eisenstein de Kac–Moody motivadas por amplitudes de cuerdas.
+automorfas_langlands|W2130100639|R|estructura|fisica|no|no|Función de partición de diones con torsión.
+automorfas_langlands|W1548895367|R|estructura|fisica|no|no|Forma modular invariante bajo U-dualidad para D4R4.
+automorfas_langlands|W1970770501|R|estructura|fisica|no|no|Superálgebras BKM desde el conteo de diones (por título).
+automorfas_langlands|W4387160384|T|||||Cancelación de anomalías; las formas modulares no son tema.
+automorfas_langlands|W7202372313|T|||||Series de Eisenstein; la física de paso.
+automorfas_langlands|W2249744669|T|||||Términos finitos en supergravedad máxima; la estructura automorfa no es tema.
+automorfas_langlands|W4409112776|T|||||Branas heteróticas no supersimétricas.
+automorfas_langlands|W3185444786|R|estructura|matematica|no|no|Formas de Jacobi E8 invariantes de Weyl.
+automorfas_langlands|W1518275790|R|estructura|fisica|no|no|Función de partición de la cinco-forma autodual.
+automorfas_langlands|W4403761341|R|estructura|dos|no|no|Prueba de una conjetura de cuerdas sobre sumas de divisores y formas modulares.
+automorfas_langlands|W2267059656|R|estructura|fisica|no|no|Cuerda heterótica en el orbifold CHL de K3.
+automorfas_langlands|W2888129355|R|estructura|dos|no|no|Agujeros negros y formas mock modulares de profundidad alta (por título).
+gnc_F1|W2018512683|T|||||Congreso de física matemática.
+gnc_F1|W3207018466|R|estructura|fisica|no|no|Geometría no conmutativa cuantizada desde modelos de matrices.
+gnc_F1|W2157608985|R|estructura|fisica|no|no|Modelo sigma con toros no conmutativos en lugar de la hoja de mundo.
+gnc_F1|W2942913540|R|estructura|fisica|no|no|El concepto de punto en gravedad cuántica con geometría no conmutativa.
+gnc_F1|W3037468122|R|tecnica|fisica|no|no|Agujeros negros no conmutativos por difuminación de la materia.
+gnc_F1|W2097458430|R|estructura|fisica|no|no|Geometría no conmutativa en cuerdas y álgebra de Hopf (por título).
+gnc_F1|W4244055437|T|||||Nota sobre un premio.
+gnc_F1|W2795921562|T|||||Álgebras de Banach (por título).
+gnc_F1|W2081887830|R|estructura|fisica|no|no|Triples espectrales y gravedad cuántica de lazos.
+gnc_F1|W2080531203|T|||||Carta de recursos sobre cuerdas.
+gnc_F1|W2036046411|T|||||Actas de escuela.
+gnc_F1|W2118969406|R|tecnica|fisica|no|no|Fuerza entrópica y gravedad no conmutativa.
+gnc_F1|W7160901132|R|tecnica|fisica|no|no|Termoestadística en espacios no conmutativos.
+gnc_F1|W2059410036|R|estructura|fisica|no|no|Principio de incertidumbre espacio-temporal en cuerdas.
+gnc_F1|W2982897610|R|tecnica|fisica|no|no|Agujeros de gusano y agujeros negros con geometría no conmutativa como difuminación.
+gnc_F1|W3208314353|N|||||Prespacetime Journal.
+gnc_F1|W2591552941|R|estructura|fisica|no|no|Geometría no conmutativa y cuerdas (por título).
+gnc_F1|W2126317717|R|estructura|fisica|no|no|Teoría de Yang-Mills no conmutativa y gravedad.
+gnc_F1|W2053347865|T|||||Longitud mínima y fuerza entrópica (por título).
+gnc_F1|W2017224485|R|estructura|fisica|no|no|Geometría no conmutativa, skyrmiones y cuerdas.
+gnc_F1|W2104721694|R|tecnica|fisica|no|no|Lente gravitacional en un agujero negro no conmutativo.
+gnc_F1|W4233880485|T|||||Lista de libros.
+gnc_F1|W4413953399|R|estructura|fisica|no|no|Modelo de matrices de espacios cuánticos no conmutativos para la gravedad cuántica.
+gnc_F1|W1971515598|R|estructura|fisica|no|no|De la gravedad cuántica a la teoría de campos con un triple espectral.
+gnc_F1|W1995889035|T|||||Relaciones de dispersión modificadas (por título).
+gnc_F1|W1967641577|R|estructura|fisica|no|no|D-branas y el toro no conmutativo (por título).
+gnc_F1|W4297822210|R|estructura|fisica|no|no|De la geometría no conmutativa a las matrices aleatorias.
+gnc_F1|W2779119987|R|tecnica|fisica|no|no|Pruebas de espacios-tiempo no conmutativos.
+gnc_F1|W280034112|T|||||Singularidad en AdS/CFT (por título).
+gnc_F1|W1985103456|R|estructura|fisica|no|no|Gravedad cuántica no conmutativa (por título).
+gnc_F1|W2904953747|R|tecnica|fisica|no|no|Agujeros de gusano inspirados en geometría no conmutativa.
+gnc_F1|W2738935898|R|tecnica|fisica|no|no|Agujeros negros de Gauss–Bonnet inspirados en geometría no conmutativa.
+gnc_F1|W1996406335|R|estructura|fisica|no|no|Geometría no conmutativa desde cuerdas y branas (por título).
+gnc_F1|W7163511306|R|estructura|matematica|no|no|Sistema integrable no conmutativo motivado por las cuerdas.
+gnc_F1|W2001737757|R|estructura|fisica|no|no|Cuerdas, geometría no conmutativa y tamaño del espacio objetivo.
+gnc_F1|W4415878484|N|||||Teoría de muchos nodos; especulativa.
+gnc_F1|W1952255305|R|estructura|fisica|no|no|Curso de geometría no conmutativa en cuerdas.
+gnc_F1|W2022170908|R|estructura|fisica|no|no|Supercuerda abierta y geometría no conmutativa (por título).
+gnc_F1|W2923975751|R|estructura|fisica|no|no|Gravedad cuántica emergente con átomos de espacio-tiempo-materia no conmutativos.
+gnc_F1|W158357161|T|||||Teorías gauge de la gravedad.
+gnc_F1|W4379260226|R|tecnica|fisica|no|no|Agujeros de gusano no conmutativos como fenómeno emergente.
+gnc_F1|W1999349290|R|estructura|fisica|no|no|Cuerdas y el toro difuso.
+gnc_F1|W1981517960|R|estructura|fisica|no|no|Yang-Mills reducida en geometría no conmutativa (por título).
+gnc_F1|W4245096888|T|||||Programa de un taller.
+gnc_F1|W4408928581|R|tecnica|fisica|no|no|Agujeros de gusano sostenidos por geometría no conmutativa.
+gnc_F1|W2062044162|R|estructura|fisica|no|no|Qué geometría no conmutativa para la gravedad cuántica.
+gnc_F1|W7165516312|R|estructura|matematica|no|no|Bootstrap de geometría no conmutativa con ensambles de Dirac.
+gnc_F1|W2487535157|R|estructura|fisica|no|no|Simetrías deformadas en espacios-tiempo no conmutativos.
+gnc_F1|W2041003925|R|estructura|fisica|no|no|Generalización «sin puntos» de Yang-Mills (por título).
+gnc_F1|W2046295074|R|estructura|fisica|no|no|Teoría de matrices y geometría no conmutativa (por título).

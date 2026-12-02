@@ -1,0 +1,50 @@
+separaciones|W7167488010|T|||||Holografía óptica: el término aparece en otro sentido.
+separaciones|W4392910182|T|||||«Incompleteness» en otro sentido físico.
+separaciones|W3174426503|T|||||Holografía óptica con autorreferencia (self-reference) del haz.
+separaciones|W4402361427|T|||||«Incompleteness» en otro sentido físico.
+separaciones|W4214863678|T|||||Escuela de gravitación; el término aparece de paso.
+separaciones|W2370993519|T|||||Holograma con autorreferencia óptica.
+separaciones|W2091195202|T|||||«Gödel» como métrica de Gödel, no como incompletitud.
+separaciones|W4391335465|T|||||«Incompleteness» en otro sentido físico.
+separaciones|W4308493558|R|estructura|fisica|no|no|Principio de domesticidad (o-minimalidad, MSC 03C64) para las teorías efectivas acopladas a gravedad cuántica: estructura lógico-geométrica usada como principio, no invocada como separación.
+separaciones|W2157649409|N|||||Geometría en sistemas hegelianos e intuicionistas; Prespacetime Journal.
+separaciones|W1965605980|T|||||Integrabilidad en holonomía generalizada; el término de paso.
+separaciones|W2295938630|T|||||Identificación de ruido (holografía acústica).
+separaciones|W2753400490|N|||||Donación de órganos; ajeno al campo.
+separaciones|W2891032391|T|||||Microscopía holográfica.
+separaciones|W4254099568|T|||||Lista de libros.
+separaciones|W2056845750|T|||||Big bang matricial; el término de paso.
+separaciones|W1976365827|T|||||Dimensiones de operadores en AdS/CFT; el término de paso.
+separaciones|W2023566085|T|||||«Gödel» como espacio de Gödel desde M2-branas.
+separaciones|W7220502422|N|||||Indecidibilidad y horizontes epistémicos; Prespacetime Journal.
+separaciones|W2596008647|T|||||Reseña histórica en Isis; el término de paso.
+separaciones|W4241561354|N|||||Gravedad cuántica en Physics Essays; especulativo.
+separaciones|W4406360322|T|||||«Incompleteness» en otro sentido físico.
+separaciones|W1977627222|T|||||Holografía acústica.
+separaciones|W3105507311|T|||||«Incompleteness» en otro sentido físico.
+separaciones|W1531396672|N|||||Iluminación espiritual; ajeno al campo.
+separaciones|W2012086283|T|||||Holografía óptica (discurso de congreso).
+separaciones|W4406759571|T|||||Holografía digital.
+separaciones|W1969367757|T|||||Holografía óptica y el «principio holográfico».
+separaciones|W1992731726|T|||||«Gödel» como universos de Gödel en cuerdas.
+separaciones|W2616365089|T|||||Holografía digital.
+separaciones|W2094562296|T|||||Tadpoles y vacíos en cuerdas; el término de paso.
+separaciones|W2076463664|T|||||Holografía volumétrica.
+separaciones|W2002422570|N|||||Agnotología en antropología; ajeno al campo.
+separaciones|W4401006492|T|||||Microscopía electrónica.
+separaciones|W4362684386|N|||||Reformulación especulativa de la física.
+separaciones|W4232470951|T|||||Tomografía geofísica.
+separaciones|W2787905907|T|||||«Incompleteness» geodésica más allá de la relatividad general.
+separaciones|W4389797364|T|||||Informe de arbitraje.
+separaciones|W2039507822|T|||||«Incompleteness» en otro sentido físico.
+separaciones|W3122324564|T|||||Modos cuasinormales; el término de paso.
+separaciones|W2409159377|T|||||Hadrones con inspiración holográfica; el término de paso.
+separaciones|W2085657968|T|||||«Incompleteness» en otro sentido físico.
+separaciones|W2105359046|T|||||Holografía volumétrica.
+separaciones|W4233004273|T|||||Lista de libros.
+separaciones|W1650340382|T|||||Cuantización de lazos; el término de paso.
+separaciones|W2026729789|T|||||Ensayos no destructivos (holografía).
+separaciones|W4399816048|T|||||Haces de vórtice (holografía óptica).
+separaciones|W3119054946|T|||||«Gödel» como métrica de Gödel en un panorama histórico.
+separaciones|W2155271033|T|||||Incompletitud geodésica en cuerdas.
+separaciones|W4298326997|T|||||Imagen SAR.

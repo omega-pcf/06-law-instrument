@@ -1,0 +1,349 @@
+zeta_L|W4392730905|R|tecnica|fisica|no|no|Regularización zeta en la teoría efectiva de cuerdas.
+zeta_L|W3099024571|R|tecnica|fisica|no|no|Función zeta espectral como instrumento para la función de partición de ABJM.
+zeta_L|W2027832287|R|tecnica|fisica|no|no|Regularización zeta de conmutadores en cuerdas (por título).
+zeta_L|W2962730445|R|tecnica|fisica|no|no|Regularización zeta de conmutadores en cuerdas.
+zeta_L|W4408275227|N|||||Criptografía de retículos en revista sin aparato reconocible.
+zeta_L|W4385065148|R|estructura|fisica|no|no|Núcleo KLT de cuerdas fijado por consistencia; los valores zeta como estructura de la amplitud.
+zeta_L|W4205540044|T|||||Informe de arbitraje sobre CPT en gravedad cuántica.
+zeta_L|W2034914060|R|estructura|fisica|no|no|Cristales de D-branas K-racionales: bloques motívicos para reconstruir el espacio-tiempo.
+zeta_L|W2095253337|T|||||Prefactor semiclásico en cosmología cuántica; zeta no figura como tema.
+zeta_L|W2057960641|R|tecnica|fisica|no|no|Acción efectiva gravitacional en fondos hiperbólicos con métodos zeta.
+zeta_L|W2134147206|R|tecnica|fisica|no|no|Función zeta espectral para propiedades a un lazo en gravedad euclídea.
+zeta_L|W2953303714|R|estructura|fisica|no|no|Programa de Berry–Keating (ceros de Riemann) para modificar el conmutador en gravedad cuántica.
+zeta_L|W3138299527|R|estructura|dos|no|no|Períodos univaluados y amplitudes de cuerdas cerradas: la misma teoría de períodos en las dos disciplinas.
+zeta_L|W1867893745|R|estructura|matematica|no|no|Moonshine de Mathieu (por título).
+zeta_L|W1998284926|T|||||Funciones de Bessel (1967).
+zeta_L|W2990835629|N|||||Unificación de física y teoría de números; especulativo.
+zeta_L|W2964285670|R|estructura|dos|no|no|Funciones de grafos modulares e invariantes de cuerdas de género dos.
+zeta_L|W2012025984|R|tecnica|fisica|no|no|Regularización zeta para amplitudes a un lazo en gravedad euclídea.
+zeta_L|W1996307802|R|estructura|fisica|no|no|Campos escalares no locales con la zeta de Riemann (por título).
+zeta_L|W4405096411|R|estructura|dos|no|no|Funciones zeta locales de Calabi-Yau de dimensión cuatro y flujos de la teoría M.
+zeta_L|W4416330989|R|tecnica|fisica|no|no|Fórmula de traza de Selberg para determinantes a un lazo en (A)dS3.
+zeta_L|W1975543125|R|tecnica|fisica|no|no|Zeta de Selberg para superficies de Riemann en cuerdas (por título).
+zeta_L|W2026919307|R|tecnica|fisica|no|no|Condiciones de frontera no locales con regularización zeta.
+zeta_L|W7128594483|N|||||Teoría del todo autodeclarada.
+zeta_L|W4226134162|T|||||Amplitud de Coon; la relación con zeta no es tema.
+zeta_L|W1885957460|R|estructura|dos|no|no|Enunciado de la hipótesis de Riemann desde la amplitud de Veneziano.
+zeta_L|W1987627624|R|estructura|fisica|no|no|Funciones zeta múltiples en N=4 SYM (por título).
+zeta_L|W2131017885|R|estructura|fisica|no|no|Valores zeta múltiples en dimensiones anómalas desde AdS/CFT (por título).
+zeta_L|W1514938787|R|tecnica|fisica|no|no|Carga central calculada con técnicas zeta.
+zeta_L|W1599281511|R|tecnica|fisica|no|no|Continuación analítica de zeta para la condición crítica de la cuerda bosónica.
+zeta_L|W2963120281|R|estructura|fisica|no|no|Lagrangianos con la zeta de Riemann desde cuerdas p-ádicas.
+zeta_L|W2067065798|T|||||Correcciones cuánticas a cuerdas rotantes (por título).
+zeta_L|W2892060345|T|||||Curvatura del espacio de órbitas en Yang-Mills.
+zeta_L|W2951275621|R|tecnica|fisica|no|no|Determinante funcional en AdS térmico.
+zeta_L|W2785616900|R|tecnica|fisica|no|no|Regularización zeta de lazos de Wilson holográficos.
+zeta_L|W2139289612|T|||||Funciones zeta y teoría de órbitas periódicas; sin gravedad cuántica (por título).
+zeta_L|W4306248436|R|tecnica|fisica|no|no|Integrales termodinámicas con zeta en gravedad cuántica de lazos.
+zeta_L|W3092353977|T|||||Editorial de memorias biográficas.
+zeta_L|W7169790920|N|||||Teoría del todo autodeclarada.
+zeta_L|W2197469188|T|||||Teorías integrables desde N=4 deformada; zeta no es tema.
+zeta_L|W4388453031|R|estructura|dos|no|no|Resurgencia, constantes de Stokes y funciones aritméticas en cuerdas topológicas.
+zeta_L|W2007215054|R|tecnica|fisica|no|no|Dimensión crítica de la cuerda bosónica por regularización zeta (por título).
+zeta_L|W1964781763|R|tecnica|fisica|no|no|Efecto Casimir no local con métodos zeta.
+zeta_L|W1982074025|R|tecnica|fisica|no|no|Correladores del tensor de energía con zeta generalizada.
+zeta_L|W2082215905|R|tecnica|fisica|no|no|Asintótica espectral en gravedad euclídea.
+zeta_L|W3001507521|R|estructura|dos|no|no|Geometría aritmética de atractores y conjetura de Deligne.
+zeta_L|W4410085838|R|tecnica|matematica|no|no|Determinantes escalares de Dirichlet en discos (por título).
+zeta_L|W4388793593|R|estructura|fisica|no|no|Series de Eisenstein generalizadas en teoría de cuerdas.
+zeta_L|W2898416907|R|estructura|fisica|no|no|Integrandos de cuerdas y coeficientes con valores zeta.
+zeta_L|W2136402884|T|||||Dimensión anómala de cúspide (por título).
+primos|W2580678683|R|estructura|dos|no|no|Álgebras BPS y el Monstruo heterótico (moonshine).
+primos|W4244055437|T|||||Nota sobre un premio.
+primos|W2004072582|T|||||Número de homenaje.
+primos|W7217494653|N|||||Constante DN y conexiones numerológicas.
+primos|W4387568232|T|||||Turbulencia.
+primos|W2614780503|R|estructura|dos|no|no|Agujeros negros BPS y números de clase de Hurwitz (forma mock modular).
+primos|W3094603925|N|||||Unificación de la ciencia por teoría de números; especulativo.
+primos|W2124469449|T|||||Ciencia computacional.
+primos|W1488502956|N|||||Conexiones matemáticas especulativas.
+primos|W2051171653|R|estructura|fisica|no|no|Entropía de agujeros negros en gravedad de lazos y particiones.
+primos|W4387537177|R|estructura|dos|no|no|Géneros elípticos de K3, geometría enumerativa, agujeros negros y teoría de números.
+primos|W2024563740|N|||||Lógica fractal; especulativo.
+primos|W2041918977|R|estructura|matematica|no|no|Fracciones continuas y gravedad cuántica (por título).
+primos|W2990835629|N|||||Unificación de física y teoría de números; especulativo.
+primos|W4246389909|T|||||Esquema de clasificación de una revista.
+primos|W4240283891|T|||||Informe de congreso de homotopía.
+primos|W4214922683|T|||||Lista de libros.
+primos|W7220608674|N|||||Geometrodinámica topológica (Prespacetime).
+primos|W7163827098|T|||||Matemática aplicada en general.
+primos|W2045502733|R|estructura|fisica|si|no|Efectos no perturbativos del paisaje en lenguaje de computabilidad y teoría de números; límites de computabilidad.
+primos|W7202372313|T|||||Series de Eisenstein; la física de paso.
+primos|W2810423251|R|estructura|matematica|no|no|Agujeros negros y grupos de clases (por título).
+primos|W4250781400|T|||||Lista de libros.
+primos|W3092353977|T|||||Editorial.
+primos|W7169790920|N|||||Teoría del todo autodeclarada.
+primos|W2079949279|R|estructura|fisica|no|no|Sumas de Kloosterman en la entropía no perturbativa de agujeros negros.
+primos|W4410249727|N|||||Constante DN; especulativo.
+primos|W948003069|N|||||Teoría cultural; ajeno al campo.
+primos|W2050868507|T|||||Radiación de un agujero negro cuántico (por título).
+primos|W4213115236|T|||||Informe de congreso de geometría no conmutativa.
+primos|W2004520920|T|||||Gases de Riemann-Beurling; sin gravedad cuántica (por título).
+primos|W3001507521|R|estructura|dos|no|no|Atractores de rango 2 y conjetura de Deligne.
+primos|W3133485593|R|estructura|matematica|no|no|Núcleo de calor automorfo para teoría de números y cuerdas.
+primos|W2006593472|N|||||Especulativo (Chaos Solitons & Fractals).
+primos|W4388632059|T|||||Langlands y materia topológica de baja energía; no gravedad cuántica.
+primos|W1501729616|N|||||Conexiones especulativas.
+primos|W3107253804|T|||||Panorama de cuerdas y datos.
+primos|W2005397722|R|estructura|dos|no|no|Teorías de cuerdas y teorías de números primos (Kurokawa).
+primos|W7171834823|T|||||Paquete de software.
+primos|W4416810746|N|||||Propuesta especulativa sobre la hipótesis de Riemann.
+primos|W2162461309|T|||||Matrices aleatorias grandes; las cuerdas de paso.
+primos|W4312266302|R|estructura|matematica|no|no|Geometría enumerativa antes y después de la teoría de cuerdas.
+primos|W4211110154|R|estructura|matematica|no|no|Moonshine monstruoso y funciones modulares.
+primos|W4410263719|N|||||Constante DN; especulativo.
+primos|W4417071982|N|||||Marco especulativo p-ádico.
+primos|W1485706971|N|||||Prespacetime Journal.
+primos|W1998255333|T|||||Estabilización dependiente del tiempo en AdS/CFT (por título).
+primos|W4240521049|T|||||Lista de libros.
+primos|W3171448410|R|estructura|fisica|no|no|Integralidad de la teoría de números en cuerdas topológicas.
+primos|W2794665760|R|estructura|fisica|no|no|Entropías exactas de agujeros negros desde series de Rademacher.
+automorfas_langlands|W3000553600|R|estructura|fisica|no|no|Coeficientes de acoplamientos BPS como series de Langlands–Eisenstein del grupo de dualidad U.
+automorfas_langlands|W4411972976|R|estructura|dos|no|no|Formas mock modulares y conteo de agujeros negros.
+automorfas_langlands|W3023629091|R|estructura|matematica|no|no|Euleriandad de coeficientes de formas automorfas, motivada por la teoría de cuerdas.
+automorfas_langlands|W3164775110|R|estructura|dos|no|no|Formas modulares topológicas y anomalía global heterótica.
+automorfas_langlands|W2333319145|R|estructura|dos|no|no|Estados ligados D4–D2–D0 y modularidad.
+automorfas_langlands|W3137973919|R|estructura|fisica|no|no|Simetría modular en el efecto Hall cuántico desde holografía.
+automorfas_langlands|W4252668477|T|||||Revisión de cosmología de cuerdas.
+automorfas_langlands|W1516380896|R|estructura|dos|no|no|Formas modulares de Siegel desde la física y la matemática.
+automorfas_langlands|W2614780503|R|estructura|dos|no|no|Agujeros negros y números de clase de Hurwitz.
+automorfas_langlands|W2401519712|R|estructura|dos|no|no|D3-instantones y formas mock modulares (por título).
+automorfas_langlands|W2753909436|R|estructura|dos|no|no|Género elíptico de K3 y moonshine umbral.
+automorfas_langlands|W1973164855|R|estructura|fisica|no|no|Restricciones sobre formas automorfas de términos de derivadas altas (por título).
+automorfas_langlands|W1717803465|R|estructura|dos|no|no|Cuerdas pequeñas, formas mock modulares y moonshine umbral.
+automorfas_langlands|W2549097849|R|estructura|fisica|no|no|Compactificaciones heteróticas y formas modulares.
+automorfas_langlands|W2626674173|R|estructura|dos|no|no|Formas de Jacobi E_n y curvas de Seiberg–Witten.
+automorfas_langlands|W2969964811|R|estructura|matematica|no|no|Coeficientes de Fourier de representaciones automorfas mínimas.
+automorfas_langlands|W4256333066|T|||||Revisión de cosmología de cuerdas.
+automorfas_langlands|W4387537177|R|estructura|dos|no|no|Géneros elípticos de K3, geometría enumerativa y agujeros negros.
+automorfas_langlands|W3182450034|R|estructura|fisica|no|no|Álgebras BPS en cuerdas bidimensionales.
+automorfas_langlands|W2137534756|T|||||Herencia matemática de Weyl (actas).
+automorfas_langlands|W3196021803|R|estructura|fisica|no|no|Forma modular invariante bajo U-dualidad para D6R4.
+automorfas_langlands|W2005616783|R|estructura|fisica|no|no|La membrana automorfa (por título).
+automorfas_langlands|W2970296712|R|estructura|fisica|no|no|Moonshine de sabores: masas como coeficientes de formas modulares.
+automorfas_langlands|W2067721005|T|||||Constante cosmológica heterótica (por título).
+automorfas_langlands|W1986179771|R|estructura|fisica|no|no|Acciones efectivas, formas automorfas y E11 (por título).
+automorfas_langlands|W4399418145|R|estructura|fisica|no|no|Bootstrap modular para índices D4–D2–D0.
+automorfas_langlands|W2072015580|R|estructura|fisica|no|no|Diones CHL y función de entropía (por título).
+automorfas_langlands|W4405096411|R|estructura|dos|no|no|Calabi-Yau modulares y flujos de la teoría M.
+automorfas_langlands|W4240283891|T|||||Informe de congreso de homotopía.
+automorfas_langlands|W2491151850|R|estructura|dos|no|no|Correspondencias AGT y dualidad de Langlands geométrica cuántica desde la teoría M.
+automorfas_langlands|W1975456689|R|estructura|fisica|no|no|Acoplamientos R4 y correspondencias theta excepcionales (por título).
+automorfas_langlands|W2993012936|R|estructura|dos|no|no|Influencia de Ramanujan en cuerdas, agujeros negros y moonshine.
+automorfas_langlands|W2030345269|R|estructura|fisica|no|no|Correcciones de derivadas altas en cuerdas II (por título).
+automorfas_langlands|W2255483830|R|estructura|fisica|no|no|Formas automorfas en la acción efectiva de cuerdas.
+automorfas_langlands|W3025126118|R|estructura|fisica|no|no|Diones cuarto-BPS y teoría de Donaldson–Thomas.
+automorfas_langlands|W1976431822|R|estructura|dos|no|no|Teoría gauge, ramificación y programa de Langlands geométrico.
+automorfas_langlands|W2093031603|R|estructura|fisica|no|no|Espectro de diones CHL desde la función de partición de género dos (por título).
+automorfas_langlands|W2118676256|R|estructura|matematica|no|no|Series de Eisenstein de Kac–Moody motivadas por amplitudes de cuerdas.
+automorfas_langlands|W2130100639|R|estructura|fisica|no|no|Función de partición de diones con torsión.
+automorfas_langlands|W1548895367|R|estructura|fisica|no|no|Forma modular invariante bajo U-dualidad para D4R4.
+automorfas_langlands|W1970770501|R|estructura|fisica|no|no|Superálgebras BKM desde el conteo de diones (por título).
+automorfas_langlands|W4387160384|T|||||Cancelación de anomalías; las formas modulares no son tema.
+automorfas_langlands|W7202372313|T|||||Series de Eisenstein; la física de paso.
+automorfas_langlands|W2249744669|T|||||Términos finitos en supergravedad máxima; la estructura automorfa no es tema.
+automorfas_langlands|W4409112776|T|||||Branas heteróticas no supersimétricas.
+automorfas_langlands|W3185444786|R|estructura|matematica|no|no|Formas de Jacobi E8 invariantes de Weyl.
+automorfas_langlands|W1518275790|R|estructura|fisica|no|no|Función de partición de la cinco-forma autodual.
+automorfas_langlands|W4403761341|R|estructura|dos|no|no|Prueba de una conjetura de cuerdas sobre sumas de divisores y formas modulares.
+automorfas_langlands|W2267059656|R|estructura|fisica|no|no|Cuerda heterótica en el orbifold CHL de K3.
+automorfas_langlands|W2888129355|R|estructura|dos|no|no|Agujeros negros y formas mock modulares de profundidad alta (por título).
+gnc_F1|W2018512683|T|||||Congreso de física matemática.
+gnc_F1|W3207018466|R|estructura|fisica|no|no|Geometría no conmutativa cuantizada desde modelos de matrices.
+gnc_F1|W2157608985|R|estructura|fisica|no|no|Modelo sigma con toros no conmutativos en lugar de la hoja de mundo.
+gnc_F1|W2942913540|R|estructura|fisica|no|no|El concepto de punto en gravedad cuántica con geometría no conmutativa.
+gnc_F1|W3037468122|R|tecnica|fisica|no|no|Agujeros negros no conmutativos por difuminación de la materia.
+gnc_F1|W2097458430|R|estructura|fisica|no|no|Geometría no conmutativa en cuerdas y álgebra de Hopf (por título).
+gnc_F1|W4244055437|T|||||Nota sobre un premio.
+gnc_F1|W2795921562|T|||||Álgebras de Banach (por título).
+gnc_F1|W2081887830|R|estructura|fisica|no|no|Triples espectrales y gravedad cuántica de lazos.
+gnc_F1|W2080531203|T|||||Carta de recursos sobre cuerdas.
+gnc_F1|W2036046411|T|||||Actas de escuela.
+gnc_F1|W2118969406|R|tecnica|fisica|no|no|Fuerza entrópica y gravedad no conmutativa.
+gnc_F1|W7160901132|R|tecnica|fisica|no|no|Termoestadística en espacios no conmutativos.
+gnc_F1|W2059410036|R|estructura|fisica|no|no|Principio de incertidumbre espacio-temporal en cuerdas.
+gnc_F1|W2982897610|R|tecnica|fisica|no|no|Agujeros de gusano y agujeros negros con geometría no conmutativa como difuminación.
+gnc_F1|W3208314353|N|||||Prespacetime Journal.
+gnc_F1|W2591552941|R|estructura|fisica|no|no|Geometría no conmutativa y cuerdas (por título).
+gnc_F1|W2126317717|R|estructura|fisica|no|no|Teoría de Yang-Mills no conmutativa y gravedad.
+gnc_F1|W2053347865|T|||||Longitud mínima y fuerza entrópica (por título).
+gnc_F1|W2017224485|R|estructura|fisica|no|no|Geometría no conmutativa, skyrmiones y cuerdas.
+gnc_F1|W2104721694|R|tecnica|fisica|no|no|Lente gravitacional en un agujero negro no conmutativo.
+gnc_F1|W4233880485|T|||||Lista de libros.
+gnc_F1|W4413953399|R|estructura|fisica|no|no|Modelo de matrices de espacios cuánticos no conmutativos para la gravedad cuántica.
+gnc_F1|W1971515598|R|estructura|fisica|no|no|De la gravedad cuántica a la teoría de campos con un triple espectral.
+gnc_F1|W1995889035|T|||||Relaciones de dispersión modificadas (por título).
+gnc_F1|W1967641577|R|estructura|fisica|no|no|D-branas y el toro no conmutativo (por título).
+gnc_F1|W4297822210|R|estructura|fisica|no|no|De la geometría no conmutativa a las matrices aleatorias.
+gnc_F1|W2779119987|R|tecnica|fisica|no|no|Pruebas de espacios-tiempo no conmutativos.
+gnc_F1|W280034112|T|||||Singularidad en AdS/CFT (por título).
+gnc_F1|W1985103456|R|estructura|fisica|no|no|Gravedad cuántica no conmutativa (por título).
+gnc_F1|W2904953747|R|tecnica|fisica|no|no|Agujeros de gusano inspirados en geometría no conmutativa.
+gnc_F1|W2738935898|R|tecnica|fisica|no|no|Agujeros negros de Gauss–Bonnet inspirados en geometría no conmutativa.
+gnc_F1|W1996406335|R|estructura|fisica|no|no|Geometría no conmutativa desde cuerdas y branas (por título).
+gnc_F1|W7163511306|R|estructura|matematica|no|no|Sistema integrable no conmutativo motivado por las cuerdas.
+gnc_F1|W2001737757|R|estructura|fisica|no|no|Cuerdas, geometría no conmutativa y tamaño del espacio objetivo.
+gnc_F1|W4415878484|N|||||Teoría de muchos nodos; especulativa.
+gnc_F1|W1952255305|R|estructura|fisica|no|no|Curso de geometría no conmutativa en cuerdas.
+gnc_F1|W2022170908|R|estructura|fisica|no|no|Supercuerda abierta y geometría no conmutativa (por título).
+gnc_F1|W2923975751|R|estructura|fisica|no|no|Gravedad cuántica emergente con átomos de espacio-tiempo-materia no conmutativos.
+gnc_F1|W158357161|T|||||Teorías gauge de la gravedad.
+gnc_F1|W4379260226|R|tecnica|fisica|no|no|Agujeros de gusano no conmutativos como fenómeno emergente.
+gnc_F1|W1999349290|R|estructura|fisica|no|no|Cuerdas y el toro difuso.
+gnc_F1|W1981517960|R|estructura|fisica|no|no|Yang-Mills reducida en geometría no conmutativa (por título).
+gnc_F1|W4245096888|T|||||Programa de un taller.
+gnc_F1|W4408928581|R|tecnica|fisica|no|no|Agujeros de gusano sostenidos por geometría no conmutativa.
+gnc_F1|W2062044162|R|estructura|fisica|no|no|Qué geometría no conmutativa para la gravedad cuántica.
+gnc_F1|W7165516312|R|estructura|matematica|no|no|Bootstrap de geometría no conmutativa con ensambles de Dirac.
+gnc_F1|W2487535157|R|estructura|fisica|no|no|Simetrías deformadas en espacios-tiempo no conmutativos.
+gnc_F1|W2041003925|R|estructura|fisica|no|no|Generalización «sin puntos» de Yang-Mills (por título).
+gnc_F1|W2046295074|R|estructura|fisica|no|no|Teoría de matrices y geometría no conmutativa (por título).
+categorias_topos|W2164229833|R|estructura|fisica|no|no|Fundamento categórico de la mecánica cuántica y las cuerdas.
+categorias_topos|W3103263116|R|estructura|fisica|no|no|Imagen del espacio-tiempo en gravedad cuántica con topos y geometría no conmutativa.
+categorias_topos|W2044684767|T|||||Lógica ternaria y masas; la categoría no es tema.
+categorias_topos|W2166691929|R|estructura|fisica|no|no|Papeles de la teoría de topos en teoría cuántica y gravedad cuántica (por título).
+categorias_topos|W2921467464|R|estructura|dos|no|no|Espacios-tiempo de cuerdas y teoría M que emergen del superpunto.
+categorias_topos|W2072335476|R|estructura|fisica|no|no|Teoría de topos y estructura del espacio-tiempo.
+categorias_topos|W2030696712|T|||||Holografía en el modelo EPRL (por título).
+categorias_topos|W2035577338|R|estructura|fisica|no|no|Principios del t-topos para problemas cuánticos.
+categorias_topos|W2133945038|R|estructura|fisica|no|no|Modelos de espuma de espín y álgebra categórica.
+categorias_topos|W2002405048|T|||||Automorfismos en gravedad de lazos.
+categorias_topos|W7212135810|T|||||Holografía óptica.
+categorias_topos|W4415878484|N|||||Teoría de muchos nodos; especulativa.
+categorias_topos|W2943963772|R|estructura|dos|no|no|Estructura superior racional de la teoría M (homotopía super).
+categorias_topos|W1967722451|R|estructura|fisica|no|no|Generalización categórica de modelos de espuma de espín.
+categorias_topos|W7163827098|T|||||Matemática aplicada en general.
+categorias_topos|W2415633712|T|||||Kant y la matemática nueva; sin objeto de gravedad cuántica.
+categorias_topos|W4386319341|R|estructura|matematica|no|no|Álgebras de Einstein en contexto categórico (por título).
+categorias_topos|W2587257354|R|estructura|dos|no|no|La teoría M desde el superpunto (por título).
+categorias_topos|W3123191804|R|estructura|fisica|no|no|Extensiones contextuales de modelos de gravedad cuántica.
+categorias_topos|W4413922617|N|||||Teoría de la sustancia informacional; especulativa.
+categorias_topos|W2129849209|T|||||Espacio-tiempo espinorial; las categorías no son tema.
+categorias_topos|W2982575629|R|estructura|fisica|no|no|Clasificación de anomalías y términos topológicos (cobordismo).
+categorias_topos|W607161918|T|||||Teoría de representaciones (libro).
+categorias_topos|W4415491327|N|||||Observador y mundos paralelos; especulativo.
+categorias_topos|W7135416693|T|||||Relaciones de dispersión desde cuantización por deformación.
+categorias_topos|W2065325269|R|estructura|fisica|no|no|La relatividad general como teoría de 2-conexiones del 2-grupo de Poincaré.
+categorias_topos|W1966131362|R|estructura|fisica|no|no|Topos finitario para la gravedad de Einstein (por título).
+categorias_topos|W1965416986|T|||||Numérica validada y álgebra computacional (por título).
+categorias_topos|W1874550658|R|estructura|fisica|no|no|Principio de tovariancia general (topos) para la gravedad cuántica.
+categorias_topos|W4312266302|R|estructura|matematica|no|no|Geometría enumerativa antes y después de las cuerdas (por título).
+categorias_topos|W4229860924|T|||||Definir el espacio-tiempo (por título).
+categorias_topos|W4413150262|R|estructura|fisica|no|no|Teoría 3BF y 3-grupos para la gravedad cuántica.
+categorias_topos|W4285011471|N|||||Álgebra homológica; texto descriptivo sin aparato reconocible.
+categorias_topos|W4386546183|T|||||Nudos y temporalidad; filosofía del tiempo sin relación entre géneros.
+categorias_topos|W4412854576|N|||||Teoría de la sustancia informacional; especulativa.
+categorias_topos|W2013285124|R|estructura|fisica|no|no|Ontología categórica no abeliana del espacio-tiempo y la gravedad cuántica (por título).
+categorias_topos|W4409510070|R|estructura|fisica|no|no|Equivalencia computacional en ER=EPR.
+categorias_topos|W2078601795|R|estructura|fisica|no|no|Teoría gauge superior (por título).
+categorias_topos|W4389866359|R|estructura|fisica|no|no|n-grupos como simetrías gauge para la gravedad cuántica.
+categorias_topos|W4408274066|R|estructura|fisica|no|no|Correcciones cuánticas a Kerr con teoría de topos (por título).
+categorias_topos|W2549934472|R|estructura|fisica|no|no|Espacios de probabilidad de transición en gravedad de lazos.
+categorias_topos|W2065243532|R|estructura|fisica|no|no|t-topos relativista.
+categorias_topos|W3212098666|R|estructura|fisica|no|no|Espacios pregeométricos como tipos de homotopía.
+matrices_aleatorias|W4405355386|R|estructura|fisica|no|no|Lecciones de gravedad bidimensional y holografía con modelos de matrices.
+matrices_aleatorias|W4249365289|T|||||Esquema de clasificación de una revista.
+matrices_aleatorias|W2006219326|R|estructura|fisica|no|no|Correlaciones universales de matrices aleatorias y gravedad cuántica.
+matrices_aleatorias|W2046859918|R|estructura|fisica|no|no|Escalamiento de la cola de autovalores en modelos de matrices (por título).
+matrices_aleatorias|W2054448481|R|tecnica|fisica|no|no|Supergravedades aleatorias: matrices aleatorias para estimar vacíos (por título).
+matrices_aleatorias|W2161852448|R|estructura|dos|no|no|Determinantes de Fredholm, ecuaciones diferenciales y modelos de matrices (por título).
+matrices_aleatorias|W4242809442|T|||||Anuncio editorial.
+matrices_aleatorias|W4247649514|T|||||Anuncio editorial.
+matrices_aleatorias|W1986145178|T|||||Distribución V; sin gravedad cuántica.
+matrices_aleatorias|W2782804273|T|||||Estadística de valores extremos de matrices normales; sin gravedad cuántica.
+matrices_aleatorias|W2224240179|R|tecnica|fisica|no|no|Espectros de la hessiana en compactificaciones de flujo.
+matrices_aleatorias|W2972322728|R|tecnica|fisica|no|no|Acoplamientos de axiones con ensambles de vacíos y matrices aleatorias.
+matrices_aleatorias|W2080196463|T|||||Salto cuántico aleatorio.
+matrices_aleatorias|W4251090089|T|||||Esquema de clasificación de una revista.
+matrices_aleatorias|W4239252456|T|||||Esquema de clasificación de una revista.
+matrices_aleatorias|W2280420096|T|||||Entrelazamiento bipartito; sin gravedad cuántica.
+matrices_aleatorias|W4297822210|R|estructura|fisica|no|no|De la geometría no conmutativa a las matrices aleatorias.
+matrices_aleatorias|W2068139710|R|estructura|fisica|no|no|Modelos de tensores y triangulaciones.
+matrices_aleatorias|W2921753206|R|estructura|fisica|no|no|Modelo de matrices con índices no apareados.
+matrices_aleatorias|W4242849702|T|||||Esquema de clasificación de una revista.
+matrices_aleatorias|W7162790408|R|estructura|fisica|no|no|Geometrías no conmutativas aleatorias.
+matrices_aleatorias|W4248013956|T|||||Informe de arbitraje.
+matrices_aleatorias|W3016014486|R|estructura|dos|no|no|Volúmenes de espacios de moduli, matrices aleatorias y gravedad JT.
+matrices_aleatorias|W2612083953|R|estructura|fisica|no|no|Teorema central del límite en gravedad cuántica 3D (por título).
+matrices_aleatorias|W4408259774|T|||||Holografía óptica.
+matrices_aleatorias|W2164592950|R|estructura|fisica|no|no|Tratamiento no perturbativo de la gravedad 2D (por título).
+matrices_aleatorias|W4246389909|T|||||Esquema de clasificación de una revista.
+matrices_aleatorias|W2081579365|R|estructura|fisica|no|no|Estado fundamental de la gravedad 2D y densidad espectral (por título).
+matrices_aleatorias|W2088680200|R|estructura|fisica|no|no|Gravedad 2D no perturbativa desde el modelo de matrices.
+matrices_aleatorias|W2074441959|R|estructura|fisica|no|no|Gravedad 2D como continuación del modelo de matrices (por título).
+matrices_aleatorias|W2072841688|T|||||Funcional de información para ensambles; sin gravedad cuántica.
+matrices_aleatorias|W1977021294|R|estructura|fisica|no|no|Cuerdas autoduales con matrices cuaterniónicas.
+matrices_aleatorias|W7161404871|T|||||Entropías de entrelazamiento por SVD; matrices aleatorias no son tema.
+matrices_aleatorias|W2589605530|T|||||Espectro de Lyapunov; sin gravedad cuántica.
+matrices_aleatorias|W4402678366|R|estructura|fisica|no|no|Modelo de matrices de la cuerda mínima de Virasoro.
+matrices_aleatorias|W2068848098|R|estructura|fisica|no|no|Explicación de cuerdas del caos cuántico hadrónico (por título).
+matrices_aleatorias|W4385577915|R|estructura|fisica|no|no|Clasificación por simetría del entrelazamiento típico (clases de Dyson) y gravedad cuántica.
+matrices_aleatorias|W4236181469|T|||||Reseñas de libros (holografía óptica).
+matrices_aleatorias|W4255091732|T|||||Informe de arbitraje.
+matrices_aleatorias|W4237053447|T|||||Esquema de clasificación de una revista.
+matrices_aleatorias|W4415189192|R|tecnica|fisica|no|no|Simulación del modelo SYK.
+matrices_aleatorias|W2075032828|R|estructura|fisica|no|no|Transseries resurgentes y anomalía holomorfa (por título).
+matrices_aleatorias|W4401847490|R|estructura|fisica|no|no|Estadística caótica en la matriz S de cuerdas excitadas.
+matrices_aleatorias|W7165516312|R|estructura|matematica|no|no|Ensambles de Dirac en geometría no conmutativa.
+matrices_aleatorias|W4411579582|T|||||Holografía digital.
+matrices_aleatorias|W2257382775|R|estructura|fisica|no|no|Modelo de matrices para cuerdas más allá de c=1.
+matrices_aleatorias|W4417211692|R|tecnica|fisica|no|no|Caos en AdS/CFT con estados locales.
+matrices_aleatorias|W2083389743|R|estructura|dos|no|no|Instantones y estadística de valores extremos de matrices aleatorias desde la gravedad cuántica.
+matrices_aleatorias|W4414787086|T|||||Holografía digital.
+matrices_aleatorias|W3205246968|R|estructura|fisica|no|no|Supergravedad JT como modelo de matrices de doble corte.
+razon_aurea|W4407567990|R|estructura|fisica|no|no|Microestructura del espacio-tiempo con escalamiento áureo.
+razon_aurea|W7155182838|N|||||Teoría del todo autodeclarada.
+razon_aurea|W7127039363|N|||||Geometrías áureas en un método autodeclarado.
+razon_aurea|W2592214572|R|estructura|fisica|no|no|Lagrangianos desde cocientes de supermultipletes (adinkras).
+razon_aurea|W4296507797|N|||||Teoría del todo autodeclarada.
+razon_aurea|W4249804487|T|||||Lista de libros.
+separaciones|W7167488010|T|||||Holografía óptica: el término aparece en otro sentido.
+separaciones|W4392910182|T|||||«Incompleteness» en otro sentido físico.
+separaciones|W3174426503|T|||||Holografía óptica con autorreferencia (self-reference) del haz.
+separaciones|W4402361427|T|||||«Incompleteness» en otro sentido físico.
+separaciones|W4214863678|T|||||Escuela de gravitación; el término aparece de paso.
+separaciones|W2370993519|T|||||Holograma con autorreferencia óptica.
+separaciones|W2091195202|T|||||«Gödel» como métrica de Gödel, no como incompletitud.
+separaciones|W4391335465|T|||||«Incompleteness» en otro sentido físico.
+separaciones|W4308493558|R|estructura|fisica|no|no|Principio de domesticidad (o-minimalidad, MSC 03C64) para las teorías efectivas acopladas a gravedad cuántica: estructura lógico-geométrica usada como principio, no invocada como separación.
+separaciones|W2157649409|N|||||Geometría en sistemas hegelianos e intuicionistas; Prespacetime Journal.
+separaciones|W1965605980|T|||||Integrabilidad en holonomía generalizada; el término de paso.
+separaciones|W2295938630|T|||||Identificación de ruido (holografía acústica).
+separaciones|W2753400490|N|||||Donación de órganos; ajeno al campo.
+separaciones|W2891032391|T|||||Microscopía holográfica.
+separaciones|W4254099568|T|||||Lista de libros.
+separaciones|W2056845750|T|||||Big bang matricial; el término de paso.
+separaciones|W1976365827|T|||||Dimensiones de operadores en AdS/CFT; el término de paso.
+separaciones|W2023566085|T|||||«Gödel» como espacio de Gödel desde M2-branas.
+separaciones|W7220502422|N|||||Indecidibilidad y horizontes epistémicos; Prespacetime Journal.
+separaciones|W2596008647|T|||||Reseña histórica en Isis; el término de paso.
+separaciones|W4241561354|N|||||Gravedad cuántica en Physics Essays; especulativo.
+separaciones|W4406360322|T|||||«Incompleteness» en otro sentido físico.
+separaciones|W1977627222|T|||||Holografía acústica.
+separaciones|W3105507311|T|||||«Incompleteness» en otro sentido físico.
+separaciones|W1531396672|N|||||Iluminación espiritual; ajeno al campo.
+separaciones|W2012086283|T|||||Holografía óptica (discurso de congreso).
+separaciones|W4406759571|T|||||Holografía digital.
+separaciones|W1969367757|T|||||Holografía óptica y el «principio holográfico».
+separaciones|W1992731726|T|||||«Gödel» como universos de Gödel en cuerdas.
+separaciones|W2616365089|T|||||Holografía digital.
+separaciones|W2094562296|T|||||Tadpoles y vacíos en cuerdas; el término de paso.
+separaciones|W2076463664|T|||||Holografía volumétrica.
+separaciones|W2002422570|N|||||Agnotología en antropología; ajeno al campo.
+separaciones|W4401006492|T|||||Microscopía electrónica.
+separaciones|W4362684386|N|||||Reformulación especulativa de la física.
+separaciones|W4232470951|T|||||Tomografía geofísica.
+separaciones|W2787905907|T|||||«Incompleteness» geodésica más allá de la relatividad general.
+separaciones|W4389797364|T|||||Informe de arbitraje.
+separaciones|W2039507822|T|||||«Incompleteness» en otro sentido físico.
+separaciones|W3122324564|T|||||Modos cuasinormales; el término de paso.
+separaciones|W2409159377|T|||||Hadrones con inspiración holográfica; el término de paso.
+separaciones|W2085657968|T|||||«Incompleteness» en otro sentido físico.
+separaciones|W2105359046|T|||||Holografía volumétrica.
+separaciones|W4233004273|T|||||Lista de libros.
+separaciones|W1650340382|T|||||Cuantización de lazos; el término de paso.
+separaciones|W2026729789|T|||||Ensayos no destructivos (holografía).
+separaciones|W4399816048|T|||||Haces de vórtice (holografía óptica).
+separaciones|W3119054946|T|||||«Gödel» como métrica de Gödel en un panorama histórico.
+separaciones|W2155271033|T|||||Incompletitud geodésica en cuerdas.
+separaciones|W4298326997|T|||||Imagen SAR.

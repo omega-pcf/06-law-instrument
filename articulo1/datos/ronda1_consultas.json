@@ -1,0 +1,386 @@
+{
+ "fecha": "2026-10-30",
+ "ronda": 1,
+ "consultas": [
+  {
+   "etiqueta": "base revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "base todos",
+   "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "base serie",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29&group_by=publication_year"
+  },
+  {
+   "etiqueta": "r1|seleccion_vacio|termino|\"string landscape\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22string%20landscape%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|seleccion_vacio|termino|\"anthropic principle\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22anthropic%20principle%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|seleccion_vacio|termino|multiverse",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20multiverse&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|seleccion_vacio|termino|\"fine-tuning\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22fine-tuning%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|seleccion_vacio|termino|naturalness",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20naturalness&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|seleccion_vacio|termino|typicality",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20typicality&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|seleccion_vacio|termino|\"anthropic explanation\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22anthropic%20explanation%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|seleccion_vacio|union revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22string%20landscape%22%20OR%20%22anthropic%20principle%22%20OR%20multiverse%20OR%20%22fine-tuning%22%20OR%20naturalness%20OR%20typicality%20OR%20%22anthropic%20explanation%22%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|seleccion_vacio|union todos",
+   "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22string%20landscape%22%20OR%20%22anthropic%20principle%22%20OR%20multiverse%20OR%20%22fine-tuning%22%20OR%20naturalness%20OR%20typicality%20OR%20%22anthropic%20explanation%22%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|seleccion_vacio|muestra",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22string%20landscape%22%20OR%20%22anthropic%20principle%22%20OR%20multiverse%20OR%20%22fine-tuning%22%20OR%20naturalness%20OR%20typicality%20OR%20%22anthropic%20explanation%22%29&sample=20&seed=7&per_page=20&select=id,doi,title,publication_year,abstract_inverted_index,primary_location"
+  },
+  {
+   "etiqueta": "r1|metodologica|termino|falsification",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20falsification&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|metodologica|termino|falsificationism",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20falsificationism&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|metodologica|termino|\"theory evaluation\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22theory%20evaluation%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|metodologica|termino|\"no-alternatives argument\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22no-alternatives%20argument%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|metodologica|termino|\"uniqueness claim\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22uniqueness%20claim%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|metodologica|termino|\"evidential weight\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22evidential%20weight%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|metodologica|termino|\"old evidence\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22old%20evidence%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|metodologica|termino|\"scientific merit\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22scientific%20merit%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|metodologica|termino|\"postmodern physics\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22postmodern%20physics%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|metodologica|termino|\"empirical tension\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22empirical%20tension%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|metodologica|termino|Popper",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20Popper&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|metodologica|termino|\"hypothesis testing\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22hypothesis%20testing%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|metodologica|termino|\"meta-methodology\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22meta-methodology%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|metodologica|termino|\"scientific method\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22scientific%20method%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|metodologica|union revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28falsification%20OR%20falsificationism%20OR%20%22theory%20evaluation%22%20OR%20%22no-alternatives%20argument%22%20OR%20%22uniqueness%20claim%22%20OR%20%22evidential%20weight%22%20OR%20%22old%20evidence%22%20OR%20%22scientific%20merit%22%20OR%20%22postmodern%20physics%22%20OR%20%22empirical%20tension%22%20OR%20Popper%20OR%20%22hypothesis%20testing%22%20OR%20%22meta-methodology%22%20OR%20%22scientific%20method%22%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|metodologica|union todos",
+   "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28falsification%20OR%20falsificationism%20OR%20%22theory%20evaluation%22%20OR%20%22no-alternatives%20argument%22%20OR%20%22uniqueness%20claim%22%20OR%20%22evidential%20weight%22%20OR%20%22old%20evidence%22%20OR%20%22scientific%20merit%22%20OR%20%22postmodern%20physics%22%20OR%20%22empirical%20tension%22%20OR%20Popper%20OR%20%22hypothesis%20testing%22%20OR%20%22meta-methodology%22%20OR%20%22scientific%20method%22%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|metodologica|muestra",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28falsification%20OR%20falsificationism%20OR%20%22theory%20evaluation%22%20OR%20%22no-alternatives%20argument%22%20OR%20%22uniqueness%20claim%22%20OR%20%22evidential%20weight%22%20OR%20%22old%20evidence%22%20OR%20%22scientific%20merit%22%20OR%20%22postmodern%20physics%22%20OR%20%22empirical%20tension%22%20OR%20Popper%20OR%20%22hypothesis%20testing%22%20OR%20%22meta-methodology%22%20OR%20%22scientific%20method%22%29&sample=20&seed=7&per_page=20&select=id,doi,title,publication_year,abstract_inverted_index,primary_location"
+  },
+  {
+   "etiqueta": "r1|ontologica|termino|ontology",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20ontology&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|ontologica|termino|ontological",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20ontological&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|ontologica|termino|\"problem of time\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22problem%20of%20time%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|ontologica|termino|\"background independence\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22background%20independence%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|ontologica|termino|\"background structure\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22background%20structure%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|ontologica|termino|\"necessity of quantization\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22necessity%20of%20quantization%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|ontologica|termino|\"hole argument\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22hole%20argument%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|ontologica|termino|substantivalism",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20substantivalism&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|ontologica|termino|relationism",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20relationism&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|ontologica|termino|\"spacetime functionalism\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22spacetime%20functionalism%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|ontologica|union revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28ontology%20OR%20ontological%20OR%20%22problem%20of%20time%22%20OR%20%22background%20independence%22%20OR%20%22background%20structure%22%20OR%20%22necessity%20of%20quantization%22%20OR%20%22hole%20argument%22%20OR%20substantivalism%20OR%20relationism%20OR%20%22spacetime%20functionalism%22%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|ontologica|union todos",
+   "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28ontology%20OR%20ontological%20OR%20%22problem%20of%20time%22%20OR%20%22background%20independence%22%20OR%20%22background%20structure%22%20OR%20%22necessity%20of%20quantization%22%20OR%20%22hole%20argument%22%20OR%20substantivalism%20OR%20relationism%20OR%20%22spacetime%20functionalism%22%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|ontologica|muestra",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28ontology%20OR%20ontological%20OR%20%22problem%20of%20time%22%20OR%20%22background%20independence%22%20OR%20%22background%20structure%22%20OR%20%22necessity%20of%20quantization%22%20OR%20%22hole%20argument%22%20OR%20substantivalism%20OR%20relationism%20OR%20%22spacetime%20functionalism%22%29&sample=20&seed=7&per_page=20&select=id,doi,title,publication_year,abstract_inverted_index,primary_location"
+  },
+  {
+   "etiqueta": "r1|metafisica|termino|metaphysics",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20metaphysics&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|metafisica|termino|metaphysical",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20metaphysical&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|metafisica|termino|Kant",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20Kant&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|metafisica|termino|Kantian",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20Kantian&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|metafisica|termino|\"a priori\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22a%20priori%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|metafisica|termino|\"transcendental idealism\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22transcendental%20idealism%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|metafisica|termino|\"things in themselves\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22things%20in%20themselves%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|metafisica|termino|noumena",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20noumena&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|metafisica|termino|\"metaphysical foundations\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22metaphysical%20foundations%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|metafisica|termino|conventionalism",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20conventionalism&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|metafisica|union revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28metaphysics%20OR%20metaphysical%20OR%20Kant%20OR%20Kantian%20OR%20%22a%20priori%22%20OR%20%22transcendental%20idealism%22%20OR%20%22things%20in%20themselves%22%20OR%20noumena%20OR%20%22metaphysical%20foundations%22%20OR%20conventionalism%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|metafisica|union todos",
+   "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28metaphysics%20OR%20metaphysical%20OR%20Kant%20OR%20Kantian%20OR%20%22a%20priori%22%20OR%20%22transcendental%20idealism%22%20OR%20%22things%20in%20themselves%22%20OR%20noumena%20OR%20%22metaphysical%20foundations%22%20OR%20conventionalism%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|metafisica|muestra",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28metaphysics%20OR%20metaphysical%20OR%20Kant%20OR%20Kantian%20OR%20%22a%20priori%22%20OR%20%22transcendental%20idealism%22%20OR%20%22things%20in%20themselves%22%20OR%20noumena%20OR%20%22metaphysical%20foundations%22%20OR%20conventionalism%29&sample=20&seed=7&per_page=20&select=id,doi,title,publication_year,abstract_inverted_index,primary_location"
+  },
+  {
+   "etiqueta": "r1|epistemologica|termino|epistemology",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20epistemology&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|epistemologica|termino|epistemological",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20epistemological&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|epistemologica|termino|epistemic",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20epistemic&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|epistemologica|termino|\"scientific realism\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22scientific%20realism%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|epistemologica|termino|\"miracle argument\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22miracle%20argument%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|epistemologica|termino|underdetermination",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20underdetermination&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|epistemologica|termino|\"inference to the best explanation\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22inference%20to%20the%20best%20explanation%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|epistemologica|termino|\"pessimistic induction\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22pessimistic%20induction%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|epistemologica|termino|\"approximate truth\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22approximate%20truth%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|epistemologica|termino|\"structural realism\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22structural%20realism%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|epistemologica|termino|\"Ramsey sentence\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22Ramsey%20sentence%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|epistemologica|union revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28epistemology%20OR%20epistemological%20OR%20epistemic%20OR%20%22scientific%20realism%22%20OR%20%22miracle%20argument%22%20OR%20underdetermination%20OR%20%22inference%20to%20the%20best%20explanation%22%20OR%20%22pessimistic%20induction%22%20OR%20%22approximate%20truth%22%20OR%20%22structural%20realism%22%20OR%20%22Ramsey%20sentence%22%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|epistemologica|union todos",
+   "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28epistemology%20OR%20epistemological%20OR%20epistemic%20OR%20%22scientific%20realism%22%20OR%20%22miracle%20argument%22%20OR%20underdetermination%20OR%20%22inference%20to%20the%20best%20explanation%22%20OR%20%22pessimistic%20induction%22%20OR%20%22approximate%20truth%22%20OR%20%22structural%20realism%22%20OR%20%22Ramsey%20sentence%22%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|epistemologica|muestra",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28epistemology%20OR%20epistemological%20OR%20epistemic%20OR%20%22scientific%20realism%22%20OR%20%22miracle%20argument%22%20OR%20underdetermination%20OR%20%22inference%20to%20the%20best%20explanation%22%20OR%20%22pessimistic%20induction%22%20OR%20%22approximate%20truth%22%20OR%20%22structural%20realism%22%20OR%20%22Ramsey%20sentence%22%29&sample=20&seed=7&per_page=20&select=id,doi,title,publication_year,abstract_inverted_index,primary_location"
+  },
+  {
+   "etiqueta": "r1|representacional|termino|\"scientific representation\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22scientific%20representation%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|representacional|termino|\"representation-as\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22representation-as%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|representacional|termino|\"inferential conception\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22inferential%20conception%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|representacional|termino|\"mathematical explanation\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22mathematical%20explanation%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|representacional|termino|\"explanatory indispensability\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22explanatory%20indispensability%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|representacional|termino|\"mathematical models\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22mathematical%20models%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|representacional|termino|idealization",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20idealization&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|representacional|termino|\"mathematical structure\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22mathematical%20structure%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|representacional|union revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22scientific%20representation%22%20OR%20%22representation-as%22%20OR%20%22inferential%20conception%22%20OR%20%22mathematical%20explanation%22%20OR%20%22explanatory%20indispensability%22%20OR%20%22mathematical%20models%22%20OR%20idealization%20OR%20%22mathematical%20structure%22%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|representacional|union todos",
+   "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22scientific%20representation%22%20OR%20%22representation-as%22%20OR%20%22inferential%20conception%22%20OR%20%22mathematical%20explanation%22%20OR%20%22explanatory%20indispensability%22%20OR%20%22mathematical%20models%22%20OR%20idealization%20OR%20%22mathematical%20structure%22%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|representacional|muestra",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22scientific%20representation%22%20OR%20%22representation-as%22%20OR%20%22inferential%20conception%22%20OR%20%22mathematical%20explanation%22%20OR%20%22explanatory%20indispensability%22%20OR%20%22mathematical%20models%22%20OR%20idealization%20OR%20%22mathematical%20structure%22%29&sample=20&seed=7&per_page=20&select=id,doi,title,publication_year,abstract_inverted_index,primary_location"
+  },
+  {
+   "etiqueta": "r1|formativa|termino|\"big science\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22big%20science%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|formativa|termino|\"division of cognitive labor\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22division%20of%20cognitive%20labor%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|formativa|termino|\"social constructivism\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22social%20constructivism%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|formativa|termino|\"science education\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22science%20education%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|formativa|termino|\"history of physics\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22history%20of%20physics%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|formativa|union revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22big%20science%22%20OR%20%22division%20of%20cognitive%20labor%22%20OR%20%22social%20constructivism%22%20OR%20%22science%20education%22%20OR%20%22history%20of%20physics%22%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|formativa|union todos",
+   "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22big%20science%22%20OR%20%22division%20of%20cognitive%20labor%22%20OR%20%22social%20constructivism%22%20OR%20%22science%20education%22%20OR%20%22history%20of%20physics%22%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|formativa|muestra",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22big%20science%22%20OR%20%22division%20of%20cognitive%20labor%22%20OR%20%22social%20constructivism%22%20OR%20%22science%20education%22%20OR%20%22history%20of%20physics%22%29&sample=20&seed=7&per_page=20&select=id,doi,title,publication_year,abstract_inverted_index,primary_location"
+  },
+  {
+   "etiqueta": "r1|control_realismo_critico|termino|\"critical realism\"",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%22critical%20realism%22&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|control_realismo_critico|union revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22critical%20realism%22%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|control_realismo_critico|union todos",
+   "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22critical%20realism%22%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|control_teoria_representacion|termino|(\"theory of representation\" OR \"representation and represented\")",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22theory%20of%20representation%22%20OR%20%22representation%20and%20represented%22%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|control_teoria_representacion|union revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%28%22theory%20of%20representation%22%20OR%20%22representation%20and%20represented%22%29%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1|control_teoria_representacion|union todos",
+   "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%28%22theory%20of%20representation%22%20OR%20%22representation%20and%20represented%22%29%29&per_page=1&select=id"
+  }
+ ]
+}

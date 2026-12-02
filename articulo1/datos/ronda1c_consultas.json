@@ -1,0 +1,217 @@
+{
+ "fecha": "2026-10-30",
+ "consultas": [
+  {
+   "etiqueta": "lematizacion|raiz|conventional",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20conventional&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1c|seleccion_vacio|union revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22string%20landscape%22%20OR%20%22anthropic%20principle%22%20OR%20multiverse%20OR%20%22fine-tuning%22%20OR%20naturalness%20OR%20%22anthropic%20explanation%22%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1c|seleccion_vacio|union todos",
+   "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22string%20landscape%22%20OR%20%22anthropic%20principle%22%20OR%20multiverse%20OR%20%22fine-tuning%22%20OR%20naturalness%20OR%20%22anthropic%20explanation%22%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1c|seleccion_vacio|muestra50",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22string%20landscape%22%20OR%20%22anthropic%20principle%22%20OR%20multiverse%20OR%20%22fine-tuning%22%20OR%20naturalness%20OR%20%22anthropic%20explanation%22%29&sample=50&seed=7&per_page=50&select=id,doi,title,publication_year,abstract_inverted_index,primary_location"
+  },
+  {
+   "etiqueta": "r1c|ontologica|union revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28ontology%20OR%20ontological%20OR%20%22problem%20of%20time%22%20OR%20%22background%20independence%22%20OR%20%22background%20structure%22%20OR%20%22necessity%20of%20quantization%22%20OR%20%22hole%20argument%22%20OR%20substantivalism%20OR%20%22spacetime%20functionalism%22%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1c|ontologica|union todos",
+   "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28ontology%20OR%20ontological%20OR%20%22problem%20of%20time%22%20OR%20%22background%20independence%22%20OR%20%22background%20structure%22%20OR%20%22necessity%20of%20quantization%22%20OR%20%22hole%20argument%22%20OR%20substantivalism%20OR%20%22spacetime%20functionalism%22%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "r1c|ontologica|muestra50",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28ontology%20OR%20ontological%20OR%20%22problem%20of%20time%22%20OR%20%22background%20independence%22%20OR%20%22background%20structure%22%20OR%20%22necessity%20of%20quantization%22%20OR%20%22hole%20argument%22%20OR%20substantivalism%20OR%20%22spacetime%20functionalism%22%29&sample=50&seed=7&per_page=50&select=id,doi,title,publication_year,abstract_inverted_index,primary_location"
+  },
+  {
+   "etiqueta": "r1c|representacional|muestra50",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22scientific%20representation%22%20OR%20%22representation-as%22%20OR%20%22inferential%20conception%22%20OR%20%22mathematical%20explanation%22%20OR%20%22explanatory%20indispensability%22%20OR%20%22mathematical%20models%22%20OR%20idealization%20OR%20%22mathematical%20structure%22%29&sample=50&seed=7&per_page=50&select=id,doi,title,publication_year,abstract_inverted_index,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|metodologica|String Theory and the Scientific Method",
+   "url": "https://api.openalex.org/works?search=String%20Theory%20and%20the%20Scientific%20Method&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|metodologica|Scientific method: Defend the integrity of physics",
+   "url": "https://api.openalex.org/works?search=Scientific%20method%3A%20Defend%20the%20integrity%20of%20physics&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|metodologica|The dangers of non-empirical confirmation",
+   "url": "https://api.openalex.org/works?search=The%20dangers%20of%20non-empirical%20confirmation&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|metodologica|Why Trust a Theory? Epistemology of Fundamental Physics",
+   "url": "https://api.openalex.org/works?search=Why%20Trust%20a%20Theory%3F%20Epistemology%20of%20Fundamental%20Physics&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|metodologica|Feuding physicists turn to philosophy for help",
+   "url": "https://api.openalex.org/works?search=Feuding%20physicists%20turn%20to%20philosophy%20for%20help&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|metodologica|String theory and general methodology: A mutual evaluation",
+   "url": "https://api.openalex.org/works?search=String%20theory%20and%20general%20methodology%3A%20A%20mutual%20evaluation&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|metodologica|String theory under scrutiny",
+   "url": "https://api.openalex.org/works?search=String%20theory%20under%20scrutiny&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|metodologica|The validity of the scientific method in modern physics",
+   "url": "https://api.openalex.org/works?search=The%20validity%20of%20the%20scientific%20method%20in%20modern%20physics&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|metodologica|Delimiting the Unconceived",
+   "url": "https://api.openalex.org/works?search=Delimiting%20the%20Unconceived&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|seleccion_vacio|The anthropic landscape of string theory",
+   "url": "https://api.openalex.org/works?search=The%20anthropic%20landscape%20of%20string%20theory&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|seleccion_vacio|The statistics of string/M theory vacua",
+   "url": "https://api.openalex.org/works?search=The%20statistics%20of%20string/M%20theory%20vacua&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|seleccion_vacio|Quantization of four-form fluxes and dynamical neutralization of the cosmological constant",
+   "url": "https://api.openalex.org/works?search=Quantization%20of%20four-form%20fluxes%20and%20dynamical%20neutralization%20of%20the%20cosmological%20constant&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|seleccion_vacio|The multiverse interpretation of quantum mechanics",
+   "url": "https://api.openalex.org/works?search=The%20multiverse%20interpretation%20of%20quantum%20mechanics&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|seleccion_vacio|De Sitter space and the swampland",
+   "url": "https://api.openalex.org/works?search=De%20Sitter%20space%20and%20the%20swampland&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|seleccion_vacio|Multiverses and physical cosmology",
+   "url": "https://api.openalex.org/works?search=Multiverses%20and%20physical%20cosmology&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|seleccion_vacio|The landscape and the multiverse: What's the problem?",
+   "url": "https://api.openalex.org/works?search=The%20landscape%20and%20the%20multiverse%3A%20What%27s%20the%20problem%3F&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|ontologica|Appearing Out of Nowhere: The Emergence of Spacetime in Quantum Gravity",
+   "url": "https://api.openalex.org/works?search=Appearing%20Out%20of%20Nowhere%3A%20The%20Emergence%20of%20Spacetime%20in%20Quantum%20Gravity&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|ontologica|Out of Nowhere: The Emergence of Spacetime in Theories of Quantum Gravity",
+   "url": "https://api.openalex.org/works?search=Out%20of%20Nowhere%3A%20The%20Emergence%20of%20Spacetime%20in%20Theories%20of%20Quantum%20Gravity&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|ontologica|AdS/CFT duality and the emergence of spacetime",
+   "url": "https://api.openalex.org/works?search=AdS/CFT%20duality%20and%20the%20emergence%20of%20spacetime&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|ontologica|Physics Meets Philosophy at the Planck Scale",
+   "url": "https://api.openalex.org/works?search=Physics%20Meets%20Philosophy%20at%20the%20Planck%20Scale&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|ontologica|Spacetime emergence in quantum gravity: functionalism and the hard problem",
+   "url": "https://api.openalex.org/works?search=Spacetime%20emergence%20in%20quantum%20gravity%3A%20functionalism%20and%20the%20hard%20problem&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|ontologica|On the empirical coherence and the spatiotemporal gap problem in quantum gravity",
+   "url": "https://api.openalex.org/works?search=On%20the%20empirical%20coherence%20and%20the%20spatiotemporal%20gap%20problem%20in%20quantum%20gravity&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|metafisica|Kant, Kuhn, and the rationality of science",
+   "url": "https://api.openalex.org/works?search=Kant%2C%20Kuhn%2C%20and%20the%20rationality%20of%20science&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|metafisica|Dynamics of Reason",
+   "url": "https://api.openalex.org/works?search=Dynamics%20of%20Reason&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|metafisica|Quantum gravity as a metaphysical problem",
+   "url": "https://api.openalex.org/works?search=Quantum%20gravity%20as%20a%20metaphysical%20problem&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|metafisica|Is Knowledge of Physical Reality Still Kantian? Some Remarks About the Transcendental Character of Loop Quantum Gravity",
+   "url": "https://api.openalex.org/works?search=Is%20Knowledge%20of%20Physical%20Reality%20Still%20Kantian%3F%20Some%20Remarks%20About%20the%20Transcendental%20Character%20of%20Loop%20Quantum%20Gravity&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|metafisica|Temporal Fictionalism for a Timeless World",
+   "url": "https://api.openalex.org/works?search=Temporal%20Fictionalism%20for%20a%20Timeless%20World&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|epistemologica|Realism, underdetermination and string theory dualities",
+   "url": "https://api.openalex.org/works?search=Realism%2C%20underdetermination%20and%20string%20theory%20dualities&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|epistemologica|A schema for duality, illustrated by bosonization",
+   "url": "https://api.openalex.org/works?search=A%20schema%20for%20duality%2C%20illustrated%20by%20bosonization&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|epistemologica|The internal and external problems of string theory: A philosophical view",
+   "url": "https://api.openalex.org/works?search=The%20internal%20and%20external%20problems%20of%20string%20theory%3A%20A%20philosophical%20view&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|epistemologica|Structural realism: The best of both worlds?",
+   "url": "https://api.openalex.org/works?search=Structural%20realism%3A%20The%20best%20of%20both%20worlds%3F&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|epistemologica|What is structural realism?",
+   "url": "https://api.openalex.org/works?search=What%20is%20structural%20realism%3F&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|epistemologica|Underdetermination and Theory Succession from the Perspective of String Theory",
+   "url": "https://api.openalex.org/works?search=Underdetermination%20and%20Theory%20Succession%20from%20the%20Perspective%20of%20String%20Theory&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|epistemologica|What Do String Dualities Bring About for Philosophy of Science",
+   "url": "https://api.openalex.org/works?search=What%20Do%20String%20Dualities%20Bring%20About%20for%20Philosophy%20of%20Science&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|representacional|Representation: The problem for structuralism",
+   "url": "https://api.openalex.org/works?search=Representation%3A%20The%20problem%20for%20structuralism&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|representacional|Realism about structure: The semantic view and nonlinguistic representations",
+   "url": "https://api.openalex.org/works?search=Realism%20about%20structure%3A%20The%20semantic%20view%20and%20nonlinguistic%20representations&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|representacional|Realismo estructural y estructuralismo metateórico",
+   "url": "https://api.openalex.org/works?search=Realismo%20estructural%20y%20estructuralismo%20metate%C3%B3rico&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|representacional|The unreasonable effectiveness of mathematics in the natural sciences",
+   "url": "https://api.openalex.org/works?search=The%20unreasonable%20effectiveness%20of%20mathematics%20in%20the%20natural%20sciences&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|representacional|Reality without realism: On the ontological and epistemological architecture of quantum mechanics",
+   "url": "https://api.openalex.org/works?search=Reality%20without%20realism%3A%20On%20the%20ontological%20and%20epistemological%20architecture%20of%20quantum%20mechanics&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|representacional|Interpreting mathematics in physics: Charting the applications of SU(2) in 20th century physics",
+   "url": "https://api.openalex.org/works?search=Interpreting%20mathematics%20in%20physics%3A%20Charting%20the%20applications%20of%20SU%282%29%20in%2020th%20century%20physics&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|formativa|String theory, Einstein, and the identity of physics: Theory assessment in absence of the empirical",
+   "url": "https://api.openalex.org/works?search=String%20theory%2C%20Einstein%2C%20and%20the%20identity%20of%20physics%3A%20Theory%20assessment%20in%20absence%20of%20the%20empirical&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|formativa|Beamtimes and Lifetimes",
+   "url": "https://api.openalex.org/works?search=Beamtimes%20and%20Lifetimes&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|formativa|Subjectifying objectivity: Delineating tastes in theoretical quantum gravity research",
+   "url": "https://api.openalex.org/works?search=Subjectifying%20objectivity%3A%20Delineating%20tastes%20in%20theoretical%20quantum%20gravity%20research&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|formativa|Who Owns the Twentieth Century? (And Is It Worth Owning?)",
+   "url": "https://api.openalex.org/works?search=Who%20Owns%20the%20Twentieth%20Century%3F%20%28And%20Is%20It%20Worth%20Owning%3F%29&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  },
+  {
+   "etiqueta": "intensiva|formativa|Higher Speculations: Grand Theories and Failed Revolutions in Physics and Cosmology",
+   "url": "https://api.openalex.org/works?search=Higher%20Speculations%3A%20Grand%20Theories%20and%20Failed%20Revolutions%20in%20Physics%20and%20Cosmology&per_page=1&select=id,doi,title,publication_year,abstract_inverted_index,keywords,primary_location"
+  }
+ ]
+}

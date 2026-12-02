@@ -1,0 +1,434 @@
+[
+ {
+  "id": "W4407596386",
+  "titulo": "Probing the curvature of the cosmos from quantum entanglement due to gravity",
+  "clase": "U",
+  "motivo": "Usa dos osciladores masivos idealizados para modelar entrelazamiento gravitatorio en un universo en expansión, sin discutir la idealización.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W2001226444",
+  "titulo": "Probing models of quantum decoherence in particle physics and cosmology",
+  "clase": "T",
+  "motivo": "«Probing» como verbo (pruebas experimentales de modelos de decoherencia); no trata modelos simplificados.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W3145623030",
+  "titulo": "Quantum-optical tests of Planck-scale physics",
+  "clase": "T",
+  "motivo": "«Idealized schemes» alude a dispositivos de medición ideales; el tema es la precisión experimental, no un modelo simplificado.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W4398164593",
+  "titulo": "Beyond Spacetime: The Foundations of Quantum Gravity",
+  "clase": "P",
+  "motivo": "Reseña que enmarca el volumen en la filosofía de la idealización: su justificación (Weisberg vs. punto fijo atractivo del RG) y su relación con el sistema objetivo.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W2098745975",
+  "titulo": "Extensive air showers with TeV-scale quantum gravity",
+  "clase": "T",
+  "motivo": "«Probing models» como verbo: el observatorio Auger podría poner a prueba modelos con dimensiones extra.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W4323310770",
+  "titulo": "Universality-of-clock-rates test using atom interferometry with T3 scaling",
+  "clase": "T",
+  "motivo": "«Idealized clocks» refiere a la definición operacional del tiempo; el tema es una prueba experimental de LPI.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W2996177681",
+  "titulo": "Unitarity and Information in Quantum Gravity: A Simple Example",
+  "clase": "U",
+  "motivo": "Construye un modelo cosmológico cuántico simple inspirado en LQG para mostrar pérdida efectiva de unitariedad, sin reflexionar sobre ese tipo de modelo.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W2770458080",
+  "titulo": "Dark Energy from Quantum Gravity Discreteness",
+  "clase": "T",
+  "motivo": "«Idealized smooth fields» describe la descripción continua efectiva; el tema es energía oscura por discreción planckiana.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W2090807074",
+  "titulo": "Unitarity bounds on low scale quantum gravity",
+  "clase": "T",
+  "motivo": "Por el título trata cotas de unitariedad en gravedad cuántica a baja escala; ningún modelo de juguete ni reflexión sobre idealización.",
+  "solo_titulo": true,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W406298602",
+  "titulo": "Discrete or continuous?: the quest for fundamental length in modern physics",
+  "clase": "T",
+  "motivo": "El tema es la longitud fundamental y la discreción del espaciotiempo; la idealización del continuo es mención de contexto, no objeto de análisis de un tipo de modelo.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W2795549457",
+  "titulo": "Finite entanglement entropy in asymptotically safe quantum gravity",
+  "clase": "T",
+  "motivo": "Atribuye divergencias a la «sobre-idealización» de una geometría rígida, pero el tema es el cálculo de entropía en Asymptotic Safety, no un tipo de modelo simplificado.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W4297174846",
+  "titulo": "Axions in string theory — slaying the Hydra of dark radiation",
+  "clase": "T",
+  "motivo": "Fenomenología de axiones y radiación oscura en cuerdas; no aparece el término ni modelos de juguete.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W2064329612",
+  "titulo": "Classical and Quantum Black Holes",
+  "clase": "T",
+  "motivo": "Reseña de libro sobre agujeros negros; «idealized models of gravitational collapse» es mención incidental.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W7162664414",
+  "titulo": "On the non-commutativity of geometric observables in different Lorentz frames",
+  "clase": "U",
+  "motivo": "Usa una varilla idealizada medida por dos observadores para calcular corchetes de Poisson, sin discutir la idealización.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W2010791856",
+  "titulo": "Spacetime states and covariant quantum theory",
+  "clase": "T",
+  "motivo": "Identifica la idealización de mediciones instantáneas como supuesto de la mecánica cuántica; no trata un modelo simplificado como tipo de modelo.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W2884462769",
+  "titulo": "Gravitational waves and degrees of freedom in higher derivative gravity",
+  "clase": "U",
+  "motivo": "Calcula la radiación gravitatoria de un sistema binario idealizado en gravedad cuadrática, sin discutirlo como modelo.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W1974424472",
+  "titulo": "Models of modular inflation and their phenomenological consequences",
+  "clase": "T",
+  "motivo": "Modelos de inflación modular en supergravedad; no son modelos de juguete ni aparece el término.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W2886306988",
+  "titulo": "Dark energy in the swampland",
+  "clase": "T",
+  "motivo": "«Idealized futuristic survey» refiere a un sondeo observacional hipotético; tema: criterios swampland y energía oscura.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W2914063372",
+  "titulo": "Inflying perspectives of reduced phase space",
+  "clase": "U",
+  "motivo": "Extiende un modelo de juguete idealizado (cáscara autogravitante) para estudiar libertad de coordenadas; solo una frase justifica su uso.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W2110137605",
+  "titulo": "Indefinite-Metric Quantum Field Theory of General Relativity. X: Sixteen-Dimensional Superspace",
+  "clase": "U",
+  "motivo": "Simula la superálgebra mediante un sistema idealizado de supermomentos, sin discutir la idealización.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W3112012763",
+  "titulo": "Boltzmann and Tsallis statistical approaches to study quantum corrections at large distances and clustering of galaxies",
+  "clase": "T",
+  "motivo": "Termodinámica de un modelo braneworld; «idealized» refiere a la longitud de Planck, no a un modelo simplificado.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W4376644355",
+  "titulo": "dS4 universe emergent from Kerr-AdS5 spacetime: bubble nucleation catalyzed by a black hole",
+  "clase": "T",
+  "motivo": "Señala que AdS5 puro es una situación idealizada y estudia una más realista; el tema es la nucleación de burbujas.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W2040762856",
+  "titulo": "Boundary conditions for quantum mechanics on cones and fields around cosmic strings",
+  "clase": "T",
+  "motivo": "Por el título trata condiciones de frontera en conos y cuerdas cósmicas; no hay modelo de juguete ni idealización discutida.",
+  "solo_titulo": true,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W3217658432",
+  "titulo": "Entanglement-Asymmetry Correspondence for Internal Quantum Reference Frames",
+  "clase": "T",
+  "motivo": "Rechaza tratar marcos de referencia como relata clásicos idealizados; el tema es la correspondencia entrelazamiento-asimetría.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W7214772775",
+  "titulo": "Determination of Earth's Static Gravity Field Using Quantum Gravity Satellites at Very Low Earth Orbit",
+  "clase": "U",
+  "motivo": "Realiza simulaciones en condiciones idealizadas (solo ruido instrumental) de misiones gravimétricas, sin discutir la idealización como tal.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W3126449728",
+  "titulo": "Power spectrum of density perturbations in chain inflation",
+  "clase": "T",
+  "motivo": "Espectro de perturbaciones en inflación en cadena; no aparece el término.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W2129971399",
+  "titulo": "Quantum Max-flow/Min-cut",
+  "clase": "T",
+  "motivo": "«Idealized classical networks» describe el teorema clásico; el tema es max-flow/min-cut en redes tensoriales.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W567154307",
+  "titulo": "Editorial: New Perspectives in the Philosophy of Physics",
+  "clase": "T",
+  "motivo": "Editorial sobre nuevas perspectivas en filosofía de la física; el título no indica reflexión sobre modelos simplificados.",
+  "solo_titulo": true,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W4407098652",
+  "titulo": "Susy at the FPF",
+  "clase": "T",
+  "motivo": "«Probe models» como verbo en búsqueda experimental de SUSY.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W7213403791",
+  "titulo": "Confinement via fractional instantons",
+  "clase": "T",
+  "motivo": "Por el título trata confinamiento por instantones fraccionarios; tema ajeno.",
+  "solo_titulo": true,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W1996532686",
+  "titulo": "Thought Experiments in Philosophy, Science and the Arts By MELANIE FRAPPIER, LETITIA MEYNELL and JAMES ROBERT BROWN",
+  "clase": "P",
+  "motivo": "Reseña de volumen que analiza la naturaleza y el papel de la idealización en los experimentos mentales y su relación con modelos computacionales.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W2038978738",
+  "titulo": "Decomposition of fuzzy continuity and fuzzy ideal continuity via fuzzy idealization",
+  "clase": "T",
+  "motivo": "«Fuzzy idealization» de la topología difusa.",
+  "solo_titulo": true,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W2810767255",
+  "titulo": "Self-organized criticality and pattern emergence through the lens of tropical geometry",
+  "clase": "U",
+  "motivo": "Presenta un modelo de juguete tropical idealizado de criticalidad autoorganizada, sin reflexionar sobre ese tipo de modelo.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W1999746431",
+  "titulo": "Decomposition of fuzzy ideal continuity via fuzzy idealization",
+  "clase": "T",
+  "motivo": "«Fuzzy idealization» en topología difusa ideal.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W2007991896",
+  "titulo": "Completeness of boundary conditions for the critical three-state Potts model",
+  "clase": "T",
+  "motivo": "Por el título: modelo de Potts crítico y condiciones de frontera en CFT; tema ajeno.",
+  "solo_titulo": true,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W2068285568",
+  "titulo": "SUPERCONFORMAL SYMMETRY AND SUPERSTRING COMPACTIFICATION",
+  "clase": "T",
+  "motivo": "«N=2 minimal models» en el sentido de la teoría conforme (propuesta de Gepner).",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W2113690151",
+  "titulo": "Asymmetric Gepner models (revisited)",
+  "clase": "T",
+  "motivo": "Modelos de Gepner construidos con modelos mínimos N=2 de CFT; sentido técnico distinto.",
+  "solo_titulo": true,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W7202378371",
+  "titulo": "Integrability of conformal loop ensemble: imaginary DOZZ formula and beyond",
+  "clase": "T",
+  "motivo": "«Minimal model CFTs» en el sentido de la teoría conforme.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W1554335264",
+  "titulo": "Topological Landau-Ginzburg formulation and integrable structure of two-dimensional string theory",
+  "clase": "T",
+  "motivo": "Por el título: teoría de cuerdas bidimensional; tema ajeno.",
+  "solo_titulo": true,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W1996682617",
+  "titulo": "Genus zero correlation functions in c<1 string theory",
+  "clase": "T",
+  "motivo": "«Minimal models coupled to gravity» en sentido de CFT.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W2007087967",
+  "titulo": "Non-perturbative string theory from water waves",
+  "clase": "T",
+  "motivo": "«Superconformal minimal models» en sentido de CFT.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W4388657829",
+  "titulo": "Review on Special Geometry and Mirror Symmetry for Calabi–Yau Manifolds (Brief Review)",
+  "clase": "T",
+  "motivo": "«Minimal models of N=2 SCFT» en sentido de CFT.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W2005955213",
+  "titulo": "String theory on G2 manifolds based on Gepner construction",
+  "clase": "T",
+  "motivo": "Por el título: construcción de Gepner (modelos mínimos CFT) en variedades G2.",
+  "solo_titulo": true,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W2169889297",
+  "titulo": "Matrix models, topological strings, and supersymmetric gauge theories",
+  "clase": "T",
+  "motivo": "Por el título: modelos de matrices y cuerdas topológicas; tema ajeno.",
+  "solo_titulo": true,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W2170112168",
+  "titulo": "Non-supersymmetric tachyon-free type-II and type-I closed strings from RCFT",
+  "clase": "T",
+  "motivo": "Por el título: cuerdas desde RCFT; tema ajeno.",
+  "solo_titulo": true,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W2154052951",
+  "titulo": "Superstring theory and CP -violating phases: Can they be related?",
+  "clase": "T",
+  "motivo": "«Minimal model» designa un modelo de cuerdas con contenido mínimo de embebimiento del SM, no un modelo deliberadamente simplificado discutido.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W2086805947",
+  "titulo": "Matrix factorisations and open topological string theory",
+  "clase": "T",
+  "motivo": "Por el título: factorizaciones matriciales en cuerdas topológicas; tema ajeno.",
+  "solo_titulo": true,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W1988653069",
+  "titulo": "Remarks on models with singlet neutrino in large extra dimensions",
+  "clase": "T",
+  "motivo": "Por el título: modelos fenomenológicos de neutrino singlete; tema ajeno.",
+  "solo_titulo": true,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W2074968709",
+  "titulo": "Stable non-perturbative minimal models coupled to 2D quantum gravity",
+  "clase": "T",
+  "motivo": "Por el título: «minimal models» de CFT acoplados a gravedad 2D.",
+  "solo_titulo": true,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W1985708171",
+  "titulo": "Physical states, factorization and non-linear structures in two-dimensional quantum gravity",
+  "clase": "T",
+  "motivo": "Por el título: gravedad cuántica bidimensional; tema ajeno.",
+  "solo_titulo": true,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W2018137426",
+  "titulo": "Little string amplitudes (and the unreasonable effectiveness of 6D SYM)",
+  "clase": "T",
+  "motivo": "«N=2 minimal models» en sentido de CFT.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W2022163930",
+  "titulo": "Bäcklund transformations, D-branes and fluxes in minimal type 0 strings",
+  "clase": "T",
+  "motivo": "«Superconformal minimal model» y «D-brane probe» en sentido técnico de cuerdas.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W1998853583",
+  "titulo": "ON LOOP EQUATIONS IN KdV EXACTLY SOLVABLE STRING THEORY",
+  "clase": "T",
+  "motivo": "«(p,q) minimal models» en sentido de CFT.",
+  "solo_titulo": false,
+  "codificador": "agente-toy2-a"
+ },
+ {
+  "id": "W2032925455",
+  "titulo": "Multi-matrix models and the KP hierarchy",
+  "clase": "T",
+  "motivo": "Por el título: modelos multimatriciales y jerarquía KP; tema ajeno.",
+  "solo_titulo": true,
+  "codificador": "agente-toy2-a"
+ }
+]

@@ -1,0 +1,860 @@
+
+===== seleccion_vacio (20) =====
+
+id: https://openalex.org/W4383373618
+year: 2023
+source: Physical review. D/Physical review. D.
+title: Stationary cosmology in group field theory
+abstract: Group field theory (GFT) models for quantum gravity coupled to a massless scalar field give rise to cosmological models that reproduce the (expanding or contracting) dynamics of homogeneous and isotropic spacetimes in general relativity at low energies, while including high-energy corrections that lead to singularity resolution by a ``bounce.'' Here we investigate two possibilities for obtaining stationary solutions in GFT cosmology, which could be useful as an analog of Minkowski spacetime. We first focus on a limit in which interactions are neglected and the effective Newton's constant in GFT cosmology is taken to zero. In this limit, we derive an effective Friedmann equation that shows no stationary solutions but departures from the trivial classical dynamics falling off rapidly, similar to the usual correction terms responsible for the bounce. Since the effective Newton's constant needs to be exactly zero, the scenario is fine-tuned. A more satisfactory approach is obtained in a weakly interacting model: we find bound states with sharply peaked volume, representing a stationary semiclassical cosmology, and show that coherent states peaked around the minimum of the potential rem
+
+id: https://openalex.org/W4410397701
+year: 2025
+source: Physics of the Dark Universe
+title: Considering Barrow cosmology with its relevant GO cutoff as two concerns of BHDE model
+abstract: 
+
+id: https://openalex.org/W2018512683
+year: 1996
+source: Classical and Quantum Gravity
+title: XIth International Congress of Mathematical Physics
+abstract: `Mathematical physics' is an extremely broad subject, and the days when one person could be conversant with all its aspects have long since passed. Hence a conference as sweeping as this one is apt have something for everyone, but not enough for anyone. Overviews can be valuable, though, and while this book is not the place to learn anything in depth, it offers a collection of useful signposts pointing towards new ideas to learn and places to learn them. These Proceedings contain papers from 11 sessions and a round table on physics and mathematics, as well as about 20 articles from a satellite conference, `Topology, Strings, and Integrable Models'. Readers of Classical and Quantum Gravity may be especially interested in two sessions. A short section on general relativity includes an article by Bartnik on the construction of exact solutions to the Einstein constraint equations and a very nice (but brief) review by Choptuik of critical behaviour in gravitational collapse. A second section, on strings and quantum gravity, includes a noteworthy (although again brief) paper by Erik Verlinde on black-hole complementarity. I especially enjoyed reading the plenary lectures, which appear at
+
+id: https://openalex.org/W2902086799
+year: 2019
+source: The European Physical Journal Plus
+title: Ultraviolet complete quantum field theory and particle model
+abstract: 
+
+id: https://openalex.org/W3093992443
+year: 2021
+source: Probability and Mathematical Physics
+title: Geodesic networks in Liouville quantum gravity surfaces
+abstract: Recent work has shown that for $γ\in (0,2)$, a Liouville quantum gravity (LQG) surface can be endowed with a canonical metric. We prove several results concerning geodesics for this metric. In particular, we completely classify the possible networks of geodesics from a typical point on the surface to an arbitrary point on the surface, as well as the types of networks of geodesics joining two points which occur for a dense set of pairs of points on the surface. This latter result is the $γ$-LQG analog of the classification of geodesic networks in the Brownian map due to Angel, Kolesnik, and Miermont (2017). We also show that there is a deterministic $m\in\mathbb N$ such that almost surely any two points are joined by at most $m$ distinct LQG geodesics.
+
+id: https://openalex.org/W3174367435
+year: 2021
+source: Journal of High Energy Physics
+title: On factorizable S-matrices, generalized TTbar, and the Hagedorn transition
+abstract: Abstract We study solutions of the Thermodynamic Bethe Ansatz equations for relativistic theories defined by the factorizable S-matrix of an integrable QFT deformed by CDD factors. Such S-matrices appear under generalized TTbar deformations of integrable QFT by special irrelevant operators. The TBA equations, of course, determine the ground state energy E(R) of the finite-size system, with the spatial coordinate compactified on a circle of circumference R. We limit attention to theories involving just one kind of stable particles, and consider deformations of the trivial (free fermion or boson) S-matrix by CDD factors with two elementary poles and regular high energy asymptotics — the “2CDD model”. We find that for all values of the parameters (positions of the CDD poles) the TBA equations exhibit two real solutions at R greater than a certain parameter-dependent value R*, which we refer to as the primary and secondary branches. The primary branch is identified with the standard iterative solution, while the secondary one is unstable against iterations and needs to be accessed through an alternative numerical method known as pseudo-arc-length continuation. The two branches merge at
+
+id: https://openalex.org/W4386906941
+year: 2023
+source: Physical review. D/Physical review. D.
+title: Accelerated expansion of an open universe and string theory realizations
+abstract: Recently, many works have tried to realize cosmological accelerated expansion in string theory models in the asymptotic regions of field space, with a typical scalar potential $V(\ensuremath{\varphi})$ having an exponential falloff ${e}^{\ensuremath{-}\ensuremath{\gamma}\ensuremath{\varphi}}$. Those attempts have been plagued by the fact that $V$ is too steep, namely $\ensuremath{\gamma}\ensuremath{\ge}2/\sqrt{d\ensuremath{-}2}$ in a $d$-dimensional spacetime. We revisit the corresponding dynamical system for arbitrary $d$ and $\ensuremath{\gamma}$ and show that for an open universe ($k=\ensuremath{-}1$) there exists a new stable fixed point ${P}_{1}$ precisely if $\ensuremath{\gamma}>2/\sqrt{d\ensuremath{-}2}$. Building on the recent work [P. Marconnet and D. Tsimpis, Universal accelerating cosmologies from 10d supergravity, J. High Energy Phys. 01 (2023) 033], we show in addition that cosmological solutions asymptoting to ${P}_{1}$ exhibit accelerated expansion in various fashions (semieternal, eternal, transient with a parametrically controlled number of $e$-folds, or roller coaster). We finally present realizations in string theory of these cosmological models with asymptotical
+
+id: https://openalex.org/W2796931293
+year: 2018
+source: Modern Physics Letters A
+title: Hidden messenger from quantum geometry: Towards information conservation in quantum gravity
+abstract: The back reactions of Hawking radiation allow nontrivial correlations between consecutive Hawking quanta, which gives a possible way of resolving the paradox of black hole information loss known as the hidden messenger method. In a recent work of Ma et al. [ arXiv:1711.10704 ], this method is enhanced by a general derivation using small deviations of the states of Hawking quanta off canonical typicality. In this paper, we use this typicality argument to study the effects of generic back reactions on the quantum geometries described by spin network states, and discuss the viability of entropy conservation in loop quantum gravity. We find that such back reactions lead to small area deformations of quantum geometries including those of quantum black holes. This shows that the hidden-messenger method is still viable in loop quantum gravity, which is a first step towards resolving the paradox of black hole information loss in quantum gravity.
+
+id: https://openalex.org/W4250492365
+year: 2010
+source: Fortschritte der Physik
+title: None
+abstract: The cover page of 2010 shows an abstract picture of the so-called string landscape. It is known for some time that, although string theory seems to be unique in ten or eleven space-time dimensions, a vast number of solutions pops out upon compactification to lower dimensions, in particular to fours space-time dimensions.
+
+id: https://openalex.org/W4294253358
+year: 2022
+source: Journal of Neuro and Oncology Research
+title: Universe and Multiverse Transportation Possibilities Using Consciousness and Thought Travelling
+abstract: The dreams started to come true and journey started into reality when NASA succeed their mission to transport mankind on moon and reached on lunar surface on 20 July, 1969 at 20:17 UTC (Coordinated Universal Time) and after 6 hours and 39 minutes Armstrong became first person to step on lunar surface from Apollo Lunar Module Eagle on 21 July 1969 at 02:56 UTC. The amount of space time travel is affordable, bearable in this case with less advance technology only possible because of comparatively very near distance of Moon from planet Earth, but if mankind plan to establish journey from Earth to Mars or any other planet of our solar system or interstellar transportation including even today’s present very advanced Artificial intelligence based technologies of 2022 or ultra-advanced technologies in near future say 2030, 2040 human race might be successful or partially possible or possible with lots of obstacles, problems and risks. Several space analyst, scientists, astrophysicist, astronomers, quantum mechanics expert and researchers across world working on all these aspect with unique agenda how to minimise space time with increasing velocity of space shuttle to send mankind from pl
+
+id: https://openalex.org/W4214863678
+year: 2005
+source: Journal of Physics Conference Series
+title: VI Mexican School on Gravitation and Mathematical Physics
+abstract: The Mexican School on Gravitation and Mathematical Physics , sponsored by the Mexican Physical Society, started in the early 1990s. The aim of the school is to consider different topics at the frontiers of current research on gravitation, field theory and mathematical physics. It is held every two years and a different theme is chosen on each occasion. The school, which is oriented towards advanced graduate students and non-expert researchers, has been gaining reputation because of the quality of the lectures given by leaders in each field. On previous occasions, the subjects covered have been Supergravity and Mathematical Physics , Branes , Black Holes , Early Universe and Observational Cosmology , and the speakers have included A. Ashtekar, A. Balachandran, J. Barrow, B. Carter, P. Chrusciel, G. Gibbons, M. Heusler, W. Israel, F. Müller-Hoisen, R. Kallosh, A. Linde, Y. Neeman, R. Myers, A. Peet, L. Randall, C. Rovelli, L. Smolin, R. Sorkin, P. Van Niewenhuizen, R. Wald, among other top ranked physicists. Let us now turn our attention to the current edition of the school. The two great pillars of twentieth century physics are quantum mechanics and the general theory of relativity 
+
+id: https://openalex.org/W2037336083
+year: 2014
+source: Physical review. D. Particles, fields, gravitation, and cosmology/Physical review. D. Particles and fields
+title: Do we have unitary and (super)renormalizable quantum gravity below the Planck scale?
+abstract: We explore how the stability of metric perturbations in higher-derivative theories of gravity depends on the energy scale of the initial seeds of such perturbations and on a typical energy scale of the gravitational vacuum background. It is shown that, at least in the cases of specific cosmological backgrounds, the unphysical massive ghost which is present in the spectrum of such theories is not growing up as a physical excitation and remains in the vacuum state until the initial frequency of the perturbation is close to the Planck order of magnitude. In this situation, the existing versions of renormalizable and super-renormalizable theories can be seen as very satisfactory effective theories of quantum gravity below the Planck scale.
+
+id: https://openalex.org/W2068517017
+year: 1979
+source: Nuclear Physics B
+title: Quantum gravity on a lattice
+abstract: 
+
+id: https://openalex.org/W4395115246
+year: 2024
+source: The Scientific Journal of Cosmointel
+title: The Cosmic Black Hole
+abstract: Concurrent with advancements in cosmology, various theories have been proposed about the origin of the universe or its ultimate fate. These theories include the Steady State Theory, Oscillating Universe Theory or Cyclic model, Multiverse Theory, String Theory/M-Theory, Quantum Gravity or Loop Quantum Cosmology, The Big Bang Theory, Inflationary Universe Theory, and the No-Boundary Proposal. Among these, the Big Bang theory has been widely accepted by most scientists, with the Inflation theory serving as its complementary addition. On the other hand, theories such as the big rip, flat universe, and big crunch have also addressed the ultimate fate of the cosmos. However, T-Consciousness Cosmology presents a new hypothesis to explain how the universe was born from a black hole named the ‘Cosmic Black Hole,’ or the initial seed of the universe. This hypothesis not only addresses how this particular type of black hole forms, contingent on the reversion of the cosmos according to the Spherical Cosmos model but also details its fundamental differences from known black holes, referred to as “intra-cosmic black holes.” The reversion of the cosmos in the ‘Spherical Cosmos Model,’ is describe
+
+id: https://openalex.org/W2755988264
+year: 2018
+source: Journal of High Energy Physics
+title: Supersymmetry breaking by fluxes
+abstract: Abstract Type II string theory and M-theory admit flux configurations that break supersymmetry below the Kaluza-Klein scale. These backgrounds play a central role in most models of the string landscape. I argue that the behavior of such backgrounds at weak coupling is generically a rolling solution, not a static space-time. Quantum corrections to the space-time potential are computed around this classical time-dependent background. This is particularly important for non-perturbative corrections. This change in perspective offers an explanation for why there appear to be many effective field theory models that seemingly evade the known no-go theorems forbidding de Sitter space-times. This has interesting implications for type IIB string landscape models.
+
+id: https://openalex.org/W2024150701
+year: 2006
+source: Journal of Cosmology and Astroparticle Physics
+title: Coupling hybrid inflation to moduli
+abstract: Hybrid inflation can be realized in low energy effective string theory, as described using supergravity. We find that the coupling of moduli to F -term hybrid inflation in supergravity leads to a slope and a curvature for the inflaton potential. The and η parameters receive contributions at tree and one loop level which are not compatible with slow roll inflation. Furthermore the coupling to the moduli sector can even prevent inflation from ending at all. We show that introducing shift symmetries in the inflationary sector and taking the moduli sector to be no-scale removes most of these problems. If the moduli fields are fixed during inflation, as is usually assumed, it appears that viable slow roll inflation can then be obtained with just one fine-tuning of the moduli sector parameters. However, we show this is not a reasonable assumption, and that the small variation of the moduli fields during inflation gives a significant contribution to the effective inflaton potential. This typically implies that η≈−6, although it may be possible to obtain smaller values with heavy fine-tuning.
+
+id: https://openalex.org/W1976139694
+year: 2014
+source: Physics Letters B
+title: The inflaton as an MSSM Higgs and open string modulus monodromy inflation
+abstract: It has been recently pointed out that high scale inflation, as recently hinted by the BICEP2 results, is consistent with the identification of an inflaton mass mI≃1013 GeV with the SUSY breaking scale in an MSSM with a fine-tuned SM Higgs. This identification leads to a Higgs mass mh≃126 GeV, consistent with LHC measurements. Here we propose that this naturally suggests to identify the inflaton with the heavy MSSM Higgs system. The fact that the extrapolated Higgs coupling λSM≃0 at scales below the Planck scale suggests the Higgs degrees of freedom could be associated with a Wilson line or D-brane position modulus in string theory. The Higgs system then has a shift symmetry and an N=2 structure which guarantees that its potential has an approximate quadratic chaotic inflation form. These moduli in string compactifications, being compact, allow for trans-Planckian inflaton field range analogous to a version of monodromy inflation.
+
+id: https://openalex.org/W4380995089
+year: 2023
+source: Journal of High Energy Physics
+title: Early Dark Energy in Type IIB String Theory
+abstract: A bstract Early Dark Energy (EDE) is a promising model to resolve the Hubble Tension, that, informed by Cosmic Microwave Background data, features a generalization of the potential energy usually associated with axion-like particles. We develop realizations of EDE in type IIB string theory with the EDE field identified as either a C 4 or C 2 axion and with full closed string moduli stabilization within the framework of either KKLT or the Large Volume Scenario. We explain how to achieve a natural hierarchy between the EDE energy scale and that of the other fields within a controlled effective field theory. We argue that the data-driven EDE energy scale and decay constant can be achieved without any tuning of the microscopic parameters for EDE fields that violate the weak gravity conjecture, while for states that respect the conjecture it is necessary to introduce a fine-tuning. This singles out as the most promising EDE candidates, amongst several working models, the C 2 axions in LVS with 3 non-perturbative corrections to the superpotential generated by gaugino condensation on D7-branes with non-zero world-volume fluxes.
+
+id: https://openalex.org/W2884685325
+year: 2019
+source: Electronic Journal of Probability
+title: Harmonic functions on mated-CRT maps
+abstract: A mated-CRT map is a random planar map obtained as a discretized mating of correlated continuum random trees. Mated-CRT maps provide a coarse-grained approximation of many other natural random planar map models (e.g., uniform triangulations and spanning tree-weighted maps), and are closely related to $\gamma $-Liouville quantum gravity (LQG) for $\gamma \in (0,2)$ if we take the correlation to be $-\cos (\pi \gamma ^{2}/4)$. We prove estimates for the Dirichlet energy and the modulus of continuity of a large class of discrete harmonic functions on mated-CRT maps, which provide a general toolbox for the study of the quantitative properties of random walk and discrete conformal embeddings for these maps. For example, our results give an independent proof that the simple random walk on the mated-CRT map is recurrent, and a polynomial upper bound for the maximum length of the edges of the mated-CRT map under a version of the Tutte embedding. Our results are also used in other work by the first two authors which shows that for a class of random planar maps — including mated-CRT maps and the UIPT — the spectral dimension is two (i.e., the return probability of the simple random walk to i
+
+id: https://openalex.org/W2109694952
+year: 2011
+source: Physics Letters B
+title: Stringy origin of Tevatron Wjj anomaly
+abstract: 
+
+
+===== metodologica (20) =====
+
+id: https://openalex.org/W2781700274
+year: 2018
+source: EPJ Web of Conferences
+title: Models & Searches of CPT Violation: a personal, very partial, list
+abstract: In this talk, first I motivate theoretically, and then I review the phenomenology of, some models entailing CPT Violation (CPTV). The latter is argued to be responsible for the observed matter-antimatter asymmetry in the Cosmos, and may owe its origin to either Lorentz-violating background geometries, whose effects are strong in early epochs of the Universe but very weak today, being temperature dependent in general, or to an ill-defined CPT generator in some quantum gravity models entailing decoherence of quantum matter as a result of quantum degrees of freedom in the gravity sector that are inaccessible to the low-energy observers. In particular, for the latter category of CPTV, I argue that entangled states of neutral mesons (Kaons or B-systems), of central relevance to KLOE-2 experiment, can provide smoking-gun sensitive tests or even falsify some of these models. If CPT is ill-defined one may also encounter violations of the spin-statistics theorem, with possible consequences for the Pauli Exclusion Principle, which I only briefly touch upon.
+
+id: https://openalex.org/W2727736605
+year: 2017
+source: International Journal of Modern Physics D
+title: Testing quantum gravity
+abstract: The search for a theory of quantum gravity is the most fundamental problem in all of theoretical physics, but there are as yet no experimental results at all to guide this endeavor. What seems to be needed is a pragmatic way to test if gravitation really occurs between quantum objects or not. In this paper, we suggest such a potential way out of this deadlock, utilizing macroscopic quantum systems; superfluid helium, gaseous Bose–Einstein condensates and “macroscopic” molecules. It turns out that true quantum gravity effects — here defined as observable gravitational interactions between truly quantum objects — could and should be seen (if they occur in nature) using existing technology. A falsification of the low-energy limit in the accessible weak-field regime would also falsify the full theory of quantum gravity, making it enter the realm of testable, potentially falsifiable theories, i.e. becoming real physics after almost a century of pure theorizing. If weak-field gravity between quantum objects is shown to be absent (in the regime where the approximation should apply), we know that gravity then is a strictly classical phenomenon absent at the quantum level.
+
+id: https://openalex.org/W2002422570
+year: 2012
+source: Evolutionary Anthropology Issues News and Reviews
+title: Agnotology: How can we handle what we don't know in a knowing way?
+abstract: Thanks to Plato, we have a record of what Socrates (Fig. 1), one of the most influential thinkers in human history, thought and said. In his peripatetic instruction, this professor-without-walls made two proclamations that are particularly worth considering. He said "the unexamined life is not worth living." That's music to the ears of any scientist, because examining the nature of life is what we do every day. We try to be as systematic as we can about generating knowledge, but Socrates said something else that's important: "As for me, all I know is that I know nothing." What he meant, in broad terms, was that it was through exploration that one gains knowledge, whittling away at what we don't know. But how do we know what we don't know? Socrates (ca.470-399 BC): Thinking about thinking. Source: ClipartEtc, etc.usf. edu. A field of scholarship called agnotology (see Wikipedia and Refs. 1,2) deals with this question. Robert Proctor, a Stanford historian, coined the term. His major focus has been how real-world facts can be manipulated or ignorance actually generated when information is distorted or obscured by special interests, as exemplified by tobacco companies' fight to prevent
+
+id: https://openalex.org/W2144658339
+year: 2006
+source: Journal of High Energy Physics
+title: Causality, analyticity and an IR obstruction to UV completion
+abstract: 
+
+id: https://openalex.org/W2050048188
+year: 2014
+source: Foundations of Physics
+title: String Theory & the Scientific Method
+abstract: 
+
+id: https://openalex.org/W3017125634
+year: 2020
+source: Social Studies of Science
+title: Subjectifying objectivity: Delineating tastes in theoretical quantum gravity research
+abstract: Research in theoretical quantum gravity has continued expansively even as it has become detached from classic arbiters of research such as direct empirical falsification. This makes it an interesting test case for theories of what motivates and mediates contemporary scientific research and of the nature of scientific objectivity. We conducted 50 semi-structured interviews with researchers in the rival camps of string theory and loop quantum gravity, coded a subset for reoccurring themes, and subjected the resulting data to statistical analysis. To delineate the subjective tastes and the related process of collective consensus-making in contemporary quantum gravity research, we mobilize aspects of Daston and Galison's depiction of the scientific self and its relation to epistemic virtues, Bourdieu's field-centered account of social space, and Kantian notions of aesthetics. We make two key contributions. First, our analysis sheds light on the inner workings of the field by connecting its internal epistemic struggles with approaches to understanding scientific fields. Second, our application of theories of social reproduction to the substance of scientific inquiry allows some substant
+
+id: https://openalex.org/W2563200896
+year: 2014
+source: Periodicals of Engineering and Natural Sciences (PEN)
+title: The validity of the scientific method in modern physics
+abstract: Normal 0 false false false EN-US X-NONE X-NONE /* Style Definitions */ table.MsoNormalTable {mso-style-name:"Table Normal"; mso-tstyle-rowband-size:0; mso-tstyle-colband-size:0; mso-style-noshow:yes; mso-style-priority:99; mso-style-qformat:yes; mso-style-parent:""; mso-padding-alt:0in 5.4pt 0in 5.4pt; mso-para-margin:0in; mso-para-margin-bottom:.0001pt; mso-pagination:widow-orphan; font-size:11.0pt; font-family:"Calibri","sans-serif"; mso-ascii-font-family:Calibri; mso-ascii-theme-font:minor-latin; mso-fareast-font-family:"Times New Roman"; mso-fareast-theme-font:minor-fareast; mso-hansi-font-family:Calibri; mso-hansi-theme-font:minor-latin; mso-bidi-font-family:"Times New Roman"; mso-bidi-theme-font:minor-bidi;} The scientific method is described clearly for the first time at Kitab al-Manazir (Book of Optics) of Ibn al-Haytham (Alhazen 965 – 1040 ). But recently there is some debate regarding its validity of theories describing our universe like string theory and multiverse. It is well known that scientific method paved the way for true science and technology through more than thousand years ago. We argue here that, scientific method should remain to be the only way to get and ve
+
+id: https://openalex.org/W1991863890
+year: 1999
+source: Nuclear Physics B - Proceedings Supplements
+title: Learning physics from the cosmic microwave background
+abstract: 
+
+id: https://openalex.org/W4376873556
+year: 2023
+source: Journal of Physics Conference Series
+title: Time dispersion in quantum electrodynamics
+abstract: Abstract If we use the path integral approach, we can write quantum electrodynamics (QED) in a way that is manifestly relativistic. However the path integrals are confined to paths that are on mass-shell. What happens if we extend QED by computing the path integrals over all paths in energy momentum space, not only those on mass-shell? We use the requirement of covariance to do this in an unambiguous way. This gives a QED where the time/energy components appear in a way that is manifestly parallel to the space/momentum components: we have dispersion in time, entanglement in time, full equivalence of the Heisenberg uncertainty principle (HUP) in time to the HUP in space, and so on. Entanglement in time has the welcome side effect of eliminating the ultraviolet divergences. We recover standard QED in the long time limit. We predict effects at scales of attoseconds. With recent developments in attosecond physics and in quantum computing, these effects should be detectable. Since the predictions are unambiguous and testable the approach is falsifiable. Falsification would sharpen our understanding of the role of time in QED. Confirmation would have significant implications for attoseco
+
+id: https://openalex.org/W4400623800
+year: 2024
+source: The European Physical Journal Plus
+title: Hypergeometric potential inflation and swampland program in rescaled gravity with stringy corrections
+abstract: 
+
+id: https://openalex.org/W1999645332
+year: 2001
+source: The Journal of Speculative Philosophy
+title: Dewey and Husserl on Natural Science and Values: Learning from the Sokal Debate
+abstract: In May 1996, New York University physicist Alan Sokal created a scandal when he revealed in the academic trade journal Lingua Franca that an article he had published in the cultural studies journal Social Text, purportedly a critique of scientific epistemology, was a hoax designed to reveal the postmodern critique of the scientific enterprise as a fraud, and its proponents scientific illiterates with no more knowledge than needed to push a hazy ideological agenda. In "Transgressing the Boundaries: Toward a Transformative Hermeneutics of Quantum Gravity," Sokal strung together a number of quotes from "postmodern" critiques of science, threw in some hokey scientific links, and sprinkled the article with inherently contradictory claims. When the article was published and then revealed to be a hoax, what have been called "the Science Wars" broke out on the Internet, with the proponents of postmodern scholarship, it would seem, fighting a retreating battle, and the scientists gleefully announcing that the humanities and science studies communities had egg on their faces. Sokal himself claimed to have performed an "empirical demonstration" that postmodern peer review lacked rigor, and he
+
+id: https://openalex.org/W2991932870
+year: 2019
+source: Journal of Molecular Recognition
+title: Truth in science and in molecular recognition, post‐truth in human affairs
+abstract: The search for truth as the supreme achievement of the human mind has had a chaotic history in the Western world from ancient Greece to modern science and to philosophy of science in the 20th century and finally to contemporary postmodernism. This short review will describe how scientific laws were transformed into continuously improving approximations of truth and into intuitive metaphoric descriptions of scientific reality. When Donald Trump in 2017 withdrew the United States from the United Nations Paris Agreement to combat climate change, it became clear that there had been a declining trust in formerly respected sources of factual and scientific information and that science denialism was leading to an enormous development of irrational and systematic post-truths that are partly politically motivated, The correspondence definition of truth states that the truth of a proposition or a sentence is determined by the extent to which it corresponds to the reality of what is perceived by a human mind. Our sensory organs passively detect objects in our environment, and they will inform us of the truth that snow is indeed white. Human perception, however, also involves the deciphering a
+
+id: https://openalex.org/W4250026073
+year: 2014
+source: Choice Reviews Online
+title: Correction: Cambridge's String Theory and Scientific Method
+abstract: 
+
+id: https://openalex.org/W2776863435
+year: 2018
+source: Foundations of Physics
+title: Delimiting the Unconceived
+abstract: It has been argued in Dawid (String theory and the scientific method, Cambridge University Press, Cambridge, [ 4 ]) that physicists at times generate substantial trust in an empirically unconfirmed theory based on observations that lie beyond the theory’s intended domain. A crucial role in the reconstruction of this argument of “non-empirical confirmation” is played by limitations to scientific underdetermination. The present paper discusses the question as to how generic the role of limitations to scientific underdetermination really is. It is argued that assessing such limitations is essential for generating trust in any theory’s predictions, be it empirically confirmed or not. The emerging view suggests that empirical and non-empirical confirmation are more closely related to each other than one may expect at first glance.
+
+id: https://openalex.org/W2318378080
+year: 2015
+source: The British Journal for the Philosophy of Science
+title: Richard Dawid, String Theory and the Scientific Method. Cambridge: Cambridge University Press, 2013, £60, 212 pp., ISBN 978-1107029712
+abstract: 
+
+id: https://openalex.org/W4300809536
+year: 2014
+source: Choice Reviews Online
+title: String theory and the scientific method
+abstract: 
+
+id: https://openalex.org/W1975437531
+year: 1974
+source: Journal of Aircraft
+title: Dynamic Properties of Aircraft Tires
+abstract: A research program has investigated the use of the von Schlippe string-type tire model for predicting the dynamic behavior of aircraft tires. The transfer-function method was used for theory evaluation. A more flexible two-constant modification to the string theory tire model is presented. Experiments were conducted on four types of scale model aircraft tires. Two types were of conventional bias construction, one type was an isotropic toroid, and one type was of unbelted radial construction. The conventional string theory and model gave predictions that were in good agreement with experimental data for bias constructed tires. The two-constant modification to string theory provided better agreement between predictions and experiment for the unconventional tires. The results indicate that the string theory tire model using static and slow-rolling tire properties predicts dynamic aircraft tire properties that have the same trends as the measured dynamic properties and, in most cases, provides good quantitative agreement.
+
+id: https://openalex.org/W1995073162
+year: 2009
+source: AIP conference proceedings
+title: Probing Lorentz Violating (Stringy) Quantum Space-Time Foam
+abstract: Quantum Space Time may be characterized by a plethora of novel phenomena, such as Lorentz violations and non‐trivial refractive indices, stochastic metric fluctuation effects leading to decoherence of quantum matter and non‐commutativity of space‐time coordinates. In string theory, which is one of the major approaches to quantum gravity, such coordinate non‐commutativities arise naturally in many instances. In the talk I review one such instance, which arises in the modern context of D‐brane defects in the background space time, over which string matter propagates. This serves as a prototype of space‐time foam in this context. I chose this model, over many others, because it may actually have some unique features that can be falsified experimentally either by means of high‐energy astrophysical observations or in some particle‐interferometers, such as neutral meson factories. In particular, the model may explain the recent observations of the FERMI Gamma‐Ray Telescope on delayed emission of 30 GeV photons from a distant Gamma‐Ray‐Burst 090510, in agreement with previous observations from the MAGIC and HESS Telescopes, but can also lead to falsifiable predictions for quantum foam eff
+
+id: https://openalex.org/W4416254791
+year: 2026
+source: Physics of the Dark Universe
+title: Thermodynamic split conjecture and an observational test for cosmological entropy
+abstract: We revisit string theoretic derivations of black hole entropy and argue that their enabling structures do not persist in realistic cosmologies. We formalize this as the Thermodynamic Split Conjecture (TSC) which is the statement that in any UV complete quantum gravity, black hole and cosmological horizon thermodynamics are generically inequivalent. The BKE criterion is then formulated to formalize this approach while we also discuss ways to falsify the conjecture. Finally, we propose an observational scaling test which is centered around comparisons of data native entropy proxies from tomographic maps to the Bekenstein-Hawking prediction S ∝ H − 2 ( z ) . The framework both sharpens when and why the area law holds and provides a roadmap towards a UV complete description of cosmological horizon entropy.
+
+id: https://openalex.org/W3120729893
+year: 2021
+source: Journal of High Energy Physics Gravitation and Cosmology
+title: Does the Penrose Suggestion as to Black Holes from a Prior Universe Showing Up in Today’s Universe Have Credibility? Examined from a Singular, and Nonsingular Beginning of Cosmological Expansion
+abstract: We examine if there are grounds to entertain the Penrose suggestion as to black holes from a prior cycle of creation appearing in the present cosmos. There are two cases to consider. One a singular start to the Universe or as Karen Freeze and others have modeled a non-singular start. The two cases are different and touch upon the limits of validity of the Penrose singularity theorem. We will first of all state the two cases, singular and nonsingular, and then afterwards, briefly allude to the Penrose singularity theorem. The plausibility of the singular cosmological expansion start point w case analysis of Black holes from a prior universe will be discussed first Afterwards, a synopsis of the Penrose singularity theorem. After that, the Nonsingular case of a starting point of the expansion of the Universe will be entertained and described. Since the nonsingular start to the expansion of the Universe is not so well known, a considerable amount of space will be spent upon what I view as mathematical constructions allowing for its analysis. About the only way to ascertain these cases will be by GW astronomy, hence the details of GW production from the early Universe will be covered in
+
+
+===== ontologica (20) =====
+
+id: https://openalex.org/W4403893382
+year: 2024
+source: Journal of Applied Mathematics and Physics
+title: How to Predict the Temperature of the CMB Directly Using the Hubble Parameter and the Planck Scale Using the Stefan-Boltzmann Law
+abstract: Based on recent progress in quantum gravity and quantum cosmology, we are also presenting a way to estimate the temperature in the cosmos, the Hubble sphere, from a relation between the Planck temperature and the Hubble scale. Our analysis predicts the Hubble sphere temperature of 2.72 K with the one standard deviation confidence interval between 2.65 K and 2.80 K, which corresponds well with the measured temperature observed from the cosmic microwave background (CMB) of about 2.72 K. This adds evidence that there is a close connection between the Planck scale, gravity, and the cosmological scales as anticipated by Eddington already in 1918.1
+
+id: https://openalex.org/W4400311329
+year: 2024
+source: Classical and Quantum Gravity
+title: Quantum group intertwiner space from quantum curved tetrahedron
+abstract: Abstract In this paper, we develop a quantum theory of homogeneously curved tetrahedron geometry, by applying the combinatorial quantization to the phase space of tetrahedron shapes defined in Haggard et al (2016 Ann. Henri Poincaré 17 2001–48). Our method is based on the relation between this phase space and the moduli space of SU(2) flat connections on a 4-punctured sphere. The quantization results in the physical Hilbert space as the solution of the quantum closure constraint, which quantizes the classical closure condition M 4 M 3 M 2 M 1 = 1 , M ν ∈ SU ( 2 ) , for the homogeneously curved tetrahedron. The quantum group U q ( su ( 2 ) ) emerges as the gauge symmetry of a quantum tetrahedron. The physical Hilbert space of the quantum tetrahedron coincides with the Hilbert space of 4-valent intertwiners of U q ( su ( 2 ) ) . In addition, we define the area operators quantizing the face areas of the tetrahedron and compute the spectrum. The resulting spectrum is consistent with the usual Loop-Quantum-Gravity area spectrum in the large spin regime but is different for small spins. This work closely relates to 3+1 dimensional Loop Quantum Gravity in presence of cosmological constant
+
+id: https://openalex.org/W2069045393
+year: 2004
+source: Physical review. D. Particles, fields, gravitation, and cosmology/Physical review. D. Particles and fields
+title: Path integral quantization of parametrized field theory
+abstract: Free scalar field theory on a flat spacetime can be cast into a generally covariant form known as parametrized field theory in which the action is a functional of the scalar field as well as the embedding variables which describe arbitrary, in general curved, foliations of the flat spacetime. We construct the path integral quantization of parametrized field theory in order to analyze issues at the interface of quantum field theory and general covariance in a path integral context. We show that the measure in the Lorentzian path integral is nontrivial and is the analog of the Fradkin-Vilkovisky measure for quantum gravity. We construct Euclidean functional integrals in the generally covariant setting of parametrized field theory using key ideas of Schleich and show that our constructions imply the existence of nonstandard ``Wick rotations'' of the standard free scalar field two-point function. We develop a framework to study the problem of time through computations of scalar field two-point functions. We illustrate our ideas through explicit computation for a time independent $(1+1)$-dimensional foliation. Although the problem of time seems to be absent in this simple example, the g
+
+id: https://openalex.org/W3022617949
+year: 2020
+source: Synthese
+title: On the empirical coherence and the spatiotemporal gap problem in quantum gravity: and why functionalism does not (have to) help
+abstract: Abstract The empirical coherence problem of quantum gravity is the worry that a theory which does not fundamentally contain local beables located in space and time—such as is arguably the case for certain approaches to quantum gravity—cannot be connected to measurements (which are actually carried out in space and time) and thus has its prospects of being empirically adequate undermined. Spacetime functionalism à la Lam and Wüthrich (Stud Hist Philos Mod Phys 64:39–51, 2018) is said to solve this empirical coherence problem as well as bridging a (putatively) severe conceptual gap between spatiotemporal structures of classical spacetime theories on the one hand, and the (so-called) non-spatiotemporal structures in quantum gravity approaches on the other hand (call this the spatiotemporal gap problem). The aim of this essay is to offer a deflationary account of both the empirical coherence problem and the spatiotemporal gap problem as they are claimed to arise at least prima facie for current theories of quantum gravity by Huggett and Wüthrich (Stud Hist Philos Mod Phys 44(3):276–285, 2013), Lam and Wüthrich (2018) and Le Bihan (Synthese 2019. https://doi.org/10.1007/s11229-019-02449
+
+id: https://openalex.org/W4380149214
+year: 2023
+source: Fortschritte der Physik
+title: Emergent Diffeomorphism Invariance in Toy Models
+abstract: Abstract Conceptual difficulties in semiclassical and quantum gravity arise from diffeomorphism invariance of classical general relativity. With a motivation to shed some light on these difficulties, a class of toy models for which one‐dimensional diffeomorphism invariance, namely time‐reparametrization invariance, emerges at the classical level from energy conservation are studied. An attempt to quantize the models while taking the invariance seriously leads to toy versions of the problem of time in quantum gravity, of the cosmological constant problem, and of the black hole firewall problem. Nevertheless, all these problems are easily resolved by taking into account that the invariance emerges only at the classical level, while the fundamental theory that needs to be quantized is not diffeomorphism invariant.
+
+id: https://openalex.org/W4367333034
+year: 2023
+source: EPJ Web of Conferences
+title: Searches for Lorentz Invariance Violation at the Pierre Auger Observatory
+abstract: Lorentz Invariance (LI) requires the space-time structure to be the same for all observers, but various quantum gravity theories suggest that it may be violated when approaching the Planck scale. Even a small violation of LI could easily affect the Ultra-High-Energy Cosmic Ray (UHECRs) propagation on a cosmological scale. Moreover, at the extreme energies, like those available in the collisions of UHECRs in the atmosphere, one should also expect a change in the development of Extensive Air-Showers (EAS). In this contribution, Lorentz Invariance Violation (LIV) has been introduced as a perturbation term in the single particle dispersion relation considering a phenomenological approach. As a result, the kinematics of the interactions in both the extragalactic propagation and in the shower development in the atmosphere is affected. The comparison between the model predictions and the data measured by the Pierre Auger Observatory are considered to constrain the LIV scenarios. The impact of LIV has been tested considering the measured energy spectrum and the composition and the resulting upper limits on the photon flux. Finally, the effects on the shower cascade in the atmosphere are st
+
+id: https://openalex.org/W3124803296
+year: 2021
+source: Physical review. D/Physical review. D.
+title: Loop quantum gravity on dynamical lattice and improved cosmological effective dynamics with inflaton
+abstract: In the path integral formulation of the reduced phase space loop quantum gravity (LQG), we propose a new approach to allow the spatial cubic lattice (graph) to change dynamically in the physical time evolution. The equations of motion of the path integral derive the effective dynamics of cosmology from the full LQG, when we focus on solutions with homogeneous and isotropic symmetry. The resulting cosmological effective dynamics with the dynamical lattice improves the effective dynamics obtained earlier from the path integral with a fixed spatial lattice: The improved effective dynamics recovers the Friedmann-Lema\^{\i}tre-Robertson-Walker cosmology at low energy density and resolves the big-bang singularity with a bounce. The critical density ${\ensuremath{\rho}}_{c}$ at the bounce is Planckian ${\ensuremath{\rho}}_{c}\ensuremath{\sim}{\mathrm{\ensuremath{\Delta}}}^{\ensuremath{-}1}$, where $\mathrm{\ensuremath{\Delta}}$ is a Planckian area serving as a certain UV cutoff of the effective theory. The effective dynamics gives the unsymmetric bounce and has the de Sitter (dS) spacetime in the past of the bounce. The cosmological constant ${\mathrm{\ensuremath{\Lambda}}}_{\mathrm{eff}}
+
+id: https://openalex.org/W2164229833
+year: 2009
+source: International Journal of Modern Physics A
+title: CATEGORICAL FOUNDATION OF QUANTUM MECHANICS AND STRING THEORY
+abstract: The unification of quantum mechanics and general relativity remains the primary goal of theoretical physics, with string theory appearing as the only plausible unifying scheme. In the present work, in a search of the conceptual foundations of string theory, we analyze the relational logic developed by C. S. Peirce in the late 19th century. The Peircean logic has the mathematical structure of a category with the relation Rij among two individual terms Si and Sj, serving as an arrow (or morphism). We introduce a realization of the corresponding categorical algebra of compositions, which naturally gives rise to the fundamental quantum laws, thus indicating category theory as the foundation of quantum mechanics. The same relational algebra generates a number of group structures, among them W∞. The group W∞ is embodied and realized by the matrix models, themselves closely linked with string theory. It is suggested that relational logic and in general category theory may provide a new paradigm, within which to develop modern physical theories.
+
+id: https://openalex.org/W2050785146
+year: 1992
+source: Physical Review Letters
+title: Three-dimensional gravity from the Turaev-Viro invariant
+abstract: We study the q-deformed su(2) spin network as a three-dimensional quantum gravity model. We show that in the semiclassical continuum limit the Turaev-Viro invariant obtained recently defines a naturally regularized path integral a` la Ponzano and Regge, in which a contribution from the cosmological term is effectively included. The regularization-dependent cosmological constant is found to be 4${\mathrm{\ensuremath{\pi}}}^{2}$/${\mathit{k}}^{2}$+O(${\mathit{k}}^{\mathrm{\ensuremath{-}}4}$), where ${\mathit{q}}^{2\mathit{k}}$=1. We also discuss the relation to the Euclidean Chern-Simons-Witten gravity in three dimensions.
+
+id: https://openalex.org/W2096425578
+year: 2014
+source: Classical and Quantum Gravity
+title: Purely geometric path integral for spin-foams
+abstract: Spin-foams are a proposal for defining the dynamics of loop quantum gravity via path integral. In order for a path integral to be at least formally equivalent to the corresponding canonical quantization, at each point in the space of histories it is important that the integrand have not only the correct phase -- a topic of recent focus in spin-foams -- but also the correct modulus, usually referred to as the measure factor. The correct measure factor descends from the Liouville measure on the reduced phase space, and its calculation is a task of canonical analysis. The covariant formulation of gravity from which spin-foams are derived is the Plebanski-Holst formulation, in which the basic variables are a Lorentz connection and a Lorentz-algebra valued two-form, called the Plebanski two-form. However, in the final spin-foam sum, one sums over only spins and intertwiners, which label eigenstates of the Plebanski two-form alone. The spin-foam sum is therefore a discretized version of a Plebanski-Holst path integral in which only the Plebanski two-form appears, and in which the connection degrees of freedom have been integrated out. We call this a purely geometric Plebanski-Holst path 
+
+id: https://openalex.org/W2082767552
+year: 2009
+source: Journal of High Energy Physics
+title: Twist quantization of string andBfield background
+abstract: 
+
+id: https://openalex.org/W3092806491
+year: 1997
+source: Gravitation and Cosmology
+title: Problem of Time and Back-Reaction in Quantum Gravity
+abstract: 
+
+id: https://openalex.org/W1790582186
+year: 2015
+source: Journal of High Energy Physics
+title: Stringy instanton counting and topological strings
+abstract: We study the stringy instanton partition function of four dimensional $$ \mathcal{N}=2 $$ U(N) supersymmetric gauge theory which was obtained by Bonelli et al. in 2013. In type IIB string theory on $$ {\mathrm{\mathbb{C}}}^2\times {T}^{*}{\mathrm{\mathbb{P}}}^1\times \mathrm{\mathbb{C}} $$ , the stringy U(N) instantons of charge k are described by k D1-branes wrapping around the $$ {\mathrm{\mathbb{P}}}^1 $$ bound to N D5-branes on $$ {\mathrm{\mathbb{C}}}^2\times {\mathrm{\mathbb{P}}}^1 $$ . The KK corrections induced by compactification of the $$ {\mathrm{\mathbb{P}}}^1 $$ give the stringy corrections. We find a relation between the stringy instanton partition function whose quantum stringy corrections have been removed and the K-theoretic instanton partition function, or by geometric engineering, the refined topological A-model partition function on a local toric Calabi-Yau threefold. We also study the quantum stringy corrections in the stringy instanton partition function which is not captured by the refined topological strings.
+
+id: https://openalex.org/W4309790843
+year: 2023
+source: Classical and Quantum Gravity
+title: Bouncing Universe in loop quantum gravity: full theory calculation
+abstract: Abstract In loop quantum gravity mathematically rigorous models of full quantum gravity were proposed. In this paper we will study a cosmological sector of one of the models describing quantum gravity with positive cosmological constant coupled to massless scalar field. In our previous research we introduced a method to reduce the model to homogeneous-isotropic sector at the quantum level. In this paper we propose a method to restrict our homogeneous-isotropic model to the spatially flat sector. After this restriction the number of degrees of freedom gets substantially reduced. This allows us to make numerical and analytical calculations. Remarkably, the resulting model shares some structural similarities with the loop quantum cosmological models and therefore sheds some new light on the relation between loop quantum gravity and loop quantum cosmology. According to our model the evolution of the Universe is periodic. The quantum gravity effects resolve the Big Bang singularity leading to a Big Bounce and cause the Universe to contract after a classical expansion phase.
+
+id: https://openalex.org/W2117420199
+year: 2006
+source: Physical review. D. Particles, fields, gravitation, and cosmology/Physical review. D. Particles and fields
+title: Entanglement entropy in critical phenomena and analog models of quantum gravity
+abstract: A general geometrical structure of the entanglement entropy for spatial partition of a relativistic QFT system is established by using methods of the effective gravity action and the spectral geometry. A special attention is payed to the subleading terms in the entropy in different dimensions and to behavior in different states. It is conjectured, on the base of relation between the entropy and the action, that in a fundamental theory the ground state entanglement entropy per unit area equals $1/(4{G}_{N})$, where ${G}_{N}$ is the Newton constant in the low-energy gravity sector of the theory. The conjecture opens a new avenue in analogue gravity models. For instance, in higher-dimensional condensed matter systems, which near a critical point are described by relativistic QFT's, the entanglement entropy density defines an effective gravitational coupling. By studying the properties of this constant one can get new insights in quantum gravity phenomena, such as the universality of the low-energy physics, the renormalization group behavior of ${G}_{N}$, the statistical meaning of the Bekenstein-Hawking entropy.
+
+id: https://openalex.org/W2026117667
+year: 2001
+source: Fortschritte der Physik
+title: Open Branes and Little Strings
+abstract: This is a short review of the newly discovered ODp-theories that are non-gravitational six-dimensional theories defined as the decoupling limit of NS5-branes in the presence of a near-critical (p + 1)-form RR fields. We discuss the motivation for these new theories, their definitions and properties, and their relation to NCOS theory, OM theory and Little String Theory, focusing on the cases p = 1, 2.
+
+id: https://openalex.org/W2593841873
+year: 2018
+source: Research in the Mathematical Sciences
+title: K3 string theory, lattices and moonshine
+abstract: In this paper, we address the following two closely related questions. First, we complete the classification of finite symmetry groups of type IIA string theory on $$K3 \times {\mathbb {R}}^6$$ , where Niemeier lattices play an important role. This extends earlier results by including points in the moduli space with enhanced gauge symmetries in spacetime, or, equivalently, where the world-sheet CFT becomes singular. After classifying the symmetries as abstract groups, we study how they act on the BPS states of the theory. In particular, we classify the conjugacy classes in the T-duality group $$O^+(\Gamma ^{4,20})$$ which represent physically distinct symmetries. Subsequently, we make two conjectures regarding the connection between the corresponding twining genera of K3 CFTs and Conway and umbral moonshine, building upon earlier work on the relation between moonshine and the K3 elliptic genus.
+
+id: https://openalex.org/W2089516201
+year: 1991
+source: Nuclear Physics B
+title: Chiral matter coupled to two-dimensional quantum gravity
+abstract: 
+
+id: https://openalex.org/W2017387104
+year: 2015
+source: Advances in Mathematical Physics
+title: Loop Quantization of a 3D AbelianBFModel withσ-Model Matter
+abstract: The main goal of this work is to explore the symmetries and develop the dynamics associated with a 3D AbelianBFmodel coupled to scalar fields submitted to a sigma model like constraint, at the classical and quantum levels. Background independence, on which the model is founded, strongly constrains its nature. We adapt to the present model the techniques of Loop Quantum Gravity in order to construct its physical Hilbert space and its observables.
+
+id: https://openalex.org/W4385494973
+year: 2023
+source: Annalen der Physik
+title: Interference in Quantum Field Theory: Detecting Ghosts with Phases
+abstract: Abstract This study discusses the implications of the principle of locality for interference in quantum field theory. As an example, it considers the interaction of two charges via a mediating quantum field and the resulting interference pattern in the Lorenz gauge. Using the Heisenberg picture, it is proposed that detecting relative phases or entanglement between two charges in an interference experiment is equivalent to accessing empirically the gauge degrees of freedom associated with the so‐called ghost (scalar) modes of the field in the Lorenz gauge. These results imply that ghost modes are measurable and hence physically relevant, contrary to what is usually thought. They also raise interesting questions about the relation between the principle of locality and the principle of gauge‐invariance. This analysis also applies to linearized quantum gravity in the harmonic gauge, and hence has implications for the recently proposed entanglement‐based witnesses of non‐classicality in gravity.
+
+
+===== metafisica (20) =====
+
+id: https://openalex.org/W4223520247
+year: 2022
+source: Physical review. D/Physical review. D.
+title: Propagators in the correlated worldline theory of quantum gravity
+abstract: Starting from a formulation of correlated worldline (CWL) theory in terms of functional integrals over paths, we define propagators for particles and matter fields in this theory. We show that the most natural formulation of CWL theory involves a rescaling of the generating functional for the theory; correlation functions then simplify, and all loops containing gravitons disappear from perturbative expansions. The spacetime metric obeys the Einstein equation, sourced by all of the interacting CWL paths. The matter paths are correlated by gravitation, thereby violating quantum mechanics for large masses. We derive exact results for the generating functional and the matter propagator, and for linearized weak-field theory. For the example of a two-path experiment, we derive the CWL matter propagator, and show how the results compare with conventional quantum theory and with semiclassical gravity. We also exhibit the structure of low-order perturbation theory for the CWL matter propagator.
+
+id: https://openalex.org/W2159005811
+year: 2007
+source: Journal of Cosmology and Astroparticle Physics
+title: Baryogenesis from gravitational decay of TeV particles in theories with low scale gravity
+abstract: In models with the fundamental gravity scale in the TeV range, early cosmology is quite different from the standard picture, because the universe must have arisen at a much lower temperature and the electroweak symmetry was probably never restored. In this context, baryogenesis appears to be problematic: if the physics involved is essentially that of the standard model, 'conventional' non-conserving baryon number processes are completely negligible at such low temperatures. In this paper we show that the observed matter–antimatter asymmetry of the universe may be generated by gravitational decay of TeV mass particles: such objects can be out of equilibrium after inflation and, if their mass is of the same order of magnitude as the true quantum gravity scale, they can quickly decay through a black hole intermediate state, violating global symmetries, in particular, baryon number. In this context, we take advantage of the fact that the 'Sakharov conditions' for baryogenesis can be more easily satisfied with a low fundamental scale of gravity.
+
+id: https://openalex.org/W2138129133
+year: 2014
+source: Classical and Quantum Gravity
+title: Observational issues in loop quantum cosmology
+abstract: Quantum gravity is sometimes considered as a kind of metaphysical speculation. In this review, we show that, although still extremely difficult to reach, observational signatures can in fact be expected. The early universe is an invaluable laboratory to probe "Planck scale physics". Focusing on Loop Quantum Gravity as one of the best candidate for a non-perturbative and background-independant quantization of gravity, we detail some expected features.
+
+id: https://openalex.org/W2165386569
+year: 2009
+source: Physics Reports
+title: Black holes, qubits and octonions
+abstract: 
+
+id: https://openalex.org/W2898894554
+year: 2019
+source: Universe
+title: Switching Internal Times and a New Perspective on the ‘Wave Function of the Universe’
+abstract: Despite its importance in general relativity, a quantum notion of general covariance has not yet been established in quantum gravity and cosmology, where, given the a priori absence of coordinates, it is necessary to replace classical frames with dynamical quantum reference systems. As such, quantum general covariance bears on the ability to consistently switch between the descriptions of the same physics relative to arbitrary choices of quantum reference system. Recently, a systematic approach for such switches has been developed. It links the descriptions relative to different choices of quantum reference system, identified as the correspondingly reduced quantum theories, via the reference-system-neutral Dirac quantization, in analogy to coordinate changes on a manifold. In this work, we apply this method to a simple cosmological model to demonstrate how to consistently switch between different internal time choices in quantum cosmology. We substantiate the argument that the conjunction of Dirac and reduced quantized versions of the theory defines a complete relational quantum theory that not only admits a quantum general covariance, but, we argue, also suggests a new perspective
+
+id: https://openalex.org/W2075371179
+year: 2005
+source: Comptes Rendus Physique
+title: What is inside a black hole?
+abstract: In the conventional picture of a black hole we cannot see the states which account for its entropy, and Hawking radiation is unable to carry out the information of the state of the hole. We outline some computations in string theory which suggest that bound states expand to a size determined by their degeneracy. Thus the state information of a black hole would be distributed throughout the interior of the horizon, and Hawking radiation can ‘read’ this information. No individual microstate has a horizon, rather the horizon arises upon coarse graining as a boundary of the region where the microstates differ.
+
+id: https://openalex.org/W2975572150
+year: 2019
+source: Philosophy and Phenomenological Research
+title: Temporal Fictionalism for a Timeless World
+abstract: Abstract Current debate in the metaphysics of time ordinarily assumes that we should be realists about time. Recently, however, a number of physicists and philosophers of physics have proposed that time will play no role in a completed theory of quantum gravity. This paper defends fictionalism about temporal thought, on the supposition that our worldistimeless. We argue that, in the face of timeless physical theories, realism about temporal thought is unsustainable: some kind of anti‐realism must be adopted. We go on to provide an argument against eliminativism about temporal thought. While it doesn't follow from this argument that fictionalism about temporal thought is true, we suggest that this nonetheless shows that fictionalism should be regarded as the preferred view.
+
+id: https://openalex.org/W2967539649
+year: 2019
+source: International Journal of Applied Mathematics and Theoretical Physics
+title: Quantum Wave Function Based on String Theory for Frictional Medium to Obtain Collision Probability, Energy Operator and Schrodinger Equation
+abstract: Schrodinger equation suffer from being not sensitive to the mechanical properties as well as the electric and magnetic properties of matter. This set back can be cured by starting the derivation using the function sensitive to these parameters. Treating particle as vibrating strings a useful expression for the velocity was found using the equation of motion. Then the relation of current density with a velocity and electric field intensity was utilized to obtain the electric field intensity in a frictional medium. Using the analogy of the electric field and quantum wave function, the wave function was obtained and found to give the conventional expression for the collision probability with relaxation time twice the classical one. Another approach was tackled by obtaining a useful expression of the total energy of strings for resistive collisional medium. This expression utilizes the wave function of quantum particle in a frictional medium to obtain collision probability formula. Fortunately this latter approach gives a relaxation time equal to the classical one. The same wave function is used to find Hamiltonian operator for the both steady state and perturbed state by friction. For
+
+id: https://openalex.org/W4392957393
+year: 2024
+source: The Project Repository Journal
+title: Is there a Proteus of Nature?
+abstract: Is there a Proteus of Nature? PROTEUS studies the main strategies devised by Western philosophy in representing time in cosmology. It aims to modify current metaphysics and its relationship with cosmology in light of recent scientific debates in quantum gravity and quantum cosmology, thereby boosting new methods and research lines in the history and philosophy of cosmology. This objective has been achieved and gave rise to the COSMOS Network (https://cosmosproject.unimi.it/en/network/) and to the proposal of reinterpreting atemporality and the notion of ordering in philosophy.
+
+id: https://openalex.org/W2894598551
+year: 2018
+source: Studies in History and Philosophy of Science Part B Studies in History and Philosophy of Modern Physics
+title: Background independence: Lessons for further decades of dispute
+abstract: 
+
+id: https://openalex.org/W2052730955
+year: 2013
+source: Physics Today
+title: Strange connections to strange metals
+abstract: Liu replies: While many ingenious ideas have been advanced to explain the strange-metal phase, the community has not reached a consensus, and many of the phase’s properties remain mysterious. Philip W. Anderson’s hidden Fermi liquid theory, arguably a most ambitious attempt, has provided a useful lens to view various aspects of the phase, but further developments are worthwhile.As described in my Quick Study, a key obstacle in the pursuit to explain the strange metal phase is the lack of a suitable mathematical framework to characterize “quantum soups”—strongly interacting, dense quantum matter whose constituents have lost their individuality. Holographic duality has now provided such a framework, although only for the class of systems that have gravity duals. It does for those quantum soups what Boltzmann equations do for a dilute gas of quasiparticles: It enables one to calculate reliably all equilibrium and nonequilibrium properties.At short distances, holographic systems are conformal, Lorentz invariant, and often supersymmetric, all of which make them seem poor models for real-life condensed-matter systems. Those symmetries, however, are all destroyed at long distances if a te
+
+id: https://openalex.org/W7126183076
+year: 2026
+source: International Journal of Physics Research and Applications
+title: Unification of Gravitational Law across the Universe is the Confirmation of an External Energy Source
+abstract: A novel theory of Quantum Gravity is proposed, asserting that the Universe’s fundamental forces are driven by external energy originating from the Space and Time Dimensions. The framework introduces Space-Time Quanta as the universe’s fundamental building blocks. Gravitational force is posited to arise from an energy shadow or energy deficiency between objects, replacing the conventional spacetime curvature model.The core achievement is the Unified Mass-Inertia Force Equation, which decomposes the force into two factors:1. Mass Factor M = MCS1 X MCS2: Associated with the Time Dimension, this factor dominates macroscopic gravity.2. Inertia Factor I = 1/ Dx^2: Associated with the Space Dimension, this factor governs microscopic interactions.Resulting in: Gravitational Force = K*M*Iwhere K = 63.87×G; M = MCS1×MCS2; I = 1/(Dx)2This unified model successfully validates all the regimes:• Quantum scale: The geometric contraction of the Dx factor models quark confinement, mathematically replacing the characteristic 1/R2 dependence at short range and the exponential force increase required for hadronisation.• Cosmological scale: The theory defines a Black Hole geometrically: The Singularity
+
+id: https://openalex.org/W2375079388
+year: 2011
+source: Ziran bianzhengfa tongxun
+title: Philosophical Analysis About String Theory
+abstract: String theory is a hot topic of contemporary particle physics. A lot of nontraditional properties have been presented in the construction of string theory, and these properties make string theory penetrate into the main metaphysical debates about philosophy of science. The paper will not only investigate the implications of string theory for the conceptions of empirical testability,theoretical uniqueness, scientific underdetermination, scientific realism, scientific metaphor, scientific unification program, but also give some philosophical reviews for the implications.
+
+id: https://openalex.org/W2104260463
+year: 2000
+source: Physical review. D. Particles, fields, gravitation, and cosmology/Physical review. D. Particles and fields
+title: Dwalls and junctions in supersymmetric gluodynamics in the largeNlimit suggest the existence of heavy hadrons
+abstract: A number of arguments exists that the ``minimal'' Bogomol'nyi-Prasad-Sommerfeld (BPS) wall width in large-$N$ supersymmetric gluodynamics vanishes as $1/N.$ There is a certain tension between this assertion and the fact that the mesons coupled to $\ensuremath{\lambda}\ensuremath{\lambda}$ have masses $\mathcal{O}{(N}^{0}).$ To reconcile these facts we argue that there should exist additional solitonlike states with masses scaling as N. The BPS walls must be ``made'' predominantly of these heavy states which are coupled to $\ensuremath{\lambda}\ensuremath{\lambda}$ stronger than the conventional mesons. The tension of the BPS wall junction scales as ${N}^{2},$ which serves as an additional argument in favor of the $1/N$ scaling of the wall width. The heavy states can be thought of as solitons of the corresponding closed string theory. They are related to certain fivebranes in the M-theory construction. We study the issue of the wall width in toy models which capture some features of supersymmetric gluodynamics. We speculate that the special hadrons with mass scaling as N should also exist in the large-$N$ limit of nonsupersymmetric gluodynamics.
+
+id: https://openalex.org/W2160024236
+year: 2012
+source: Modern Physics Letters A
+title: SUPERSYMMETRIC UNIFICATION AND R SYMMETRIES
+abstract: We review the role of R symmetries in models of supersymmetric unification in four and more dimensions, and in string theory. We show that, if one demands anomaly freedom and fermion masses, only R symmetries can forbid the supersymmetric Higgs mass term μ. We then review the proof that R symmetries are not available in conventional grand unified theories (GUTs) and argue that this prevents natural solutions to the doublet–triplet splitting problem in four dimensions. On the other hand, higher-dimensional GUTs do not suffer from this problem. We briefly comment on an explicit string-derived model in which the μ and dimension-5 proton decay problems are solved simultaneously by an order four discrete R symmetry. We also comment on the higher-dimensional origin of this symmetry.
+
+id: https://openalex.org/W2097367366
+year: 1996
+source: Physical review. D. Particles, fields, gravitation, and cosmology/Physical review. D. Particles and fields
+title: Precision tests ofCPTsymmetry and quantum mechanics in the neutral kaon system
+abstract: We present a systematic phenomenological analysis of the tests of CPT symmetry that are possible within an open quantum-mechanical description of the neutral kaon system that is motivated by arguments based on quantum gravity and string theory. We develop a perturbative expansion in terms of the three small CPT-violating parameters admitted in this description, and provide expressions for a complete set of K\ensuremath{\rightarrow}2\ensuremath{\pi}, 3\ensuremath{\pi}, and \ensuremath{\pi}l\ensuremath{\nu} decay observables to second order in these small parameters, and contrast this formalism with CPT violation within conventional quantum mechanics. We also illustrate the new tests of CPT symmetry and quantum mechanics that are possible in the open quantum-mechanical formalism using a regenerator. Indications are that experimental data from the CPLEAR and previous experiments could be used to establish upper bounds on the CPT-violating parameters that are of order ${10}^{\mathrm{\ensuremath{-}}19}$ GeV, approaching the order of magnitude that may be attainable in quantum theories of gravity. \textcopyright{} 1996 The American Physical Society.
+
+id: https://openalex.org/W4417424157
+year: 2025
+source: Synthese
+title: Spacetime functionalism and the collapse problem
+abstract: 
+
+id: https://openalex.org/W2170762707
+year: 1994
+source: Nuclear Physics B
+title: First quantized noncritical relativistic Polyakov string
+abstract: 
+
+id: https://openalex.org/W2088223915
+year: 2009
+source: Physical review. D. Particles, fields, gravitation, and cosmology/Physical review. D. Particles and fields
+title: Insensitivity of Hawking radiation to an invariant Planck-scale cutoff
+abstract: A disturbing aspect of Hawking's derivation of black hole radiance is the need to invoke extreme conditions for the quantum field that originates the emitted quanta. It is widely argued that the derivation requires the validity of the conventional relativistic field theory to arbitrarily high, trans-Planckian scales. We stress in this note that this is not necessarily the case if the question is presented in a covariant way. We point out that Hawking radiation is immediately robust against an invariant Planck-scale cutoff. This important feature of Hawking radiation is relevant for a quantum gravity theory that preserves, in some way, the Lorentz symmetry.
+
+id: https://openalex.org/W2109573413
+year: 1998
+source: Living Reviews in Relativity
+title: Loop Quantum Gravity
+abstract: The problem of finding the quantum theory of the gravitational field, and thus understanding what is quantum spacetime, is still open. One of the most active of the current approaches is loop quantum gravity. Loop quantum gravity is a mathematically well-defined, non-perturbative and background independent quantization of general relativity, with its conventional matter couplings. Research in loop quantum gravity today forms a vast area, ranging from mathematical foundations to physical applications. Among the most significant results obtained are: (i)The computation of the physical spectra of geometrical quantities such as area and volume, which yields quantitative predictions on Planck-scale physics.(ii)A derivation of the Bekenstein-Hawking black hole entropy formula.(iii)An intriguing physical picture of the microstructure of quantum physical space, characterized by a polymer-like Planck scale discreteness. This discreteness emerges naturally from the quantum theory and provides a mathematically well-defined realization of Wheeler's intuition of a spacetime "foam". Long standing open problems within the approach (lack of a scalar product, over-completeness of the loop basis, im
+
+
+===== epistemologica (20) =====
+
+id: https://openalex.org/W2375079388
+year: 2011
+source: Ziran bianzhengfa tongxun
+title: Philosophical Analysis About String Theory
+abstract: String theory is a hot topic of contemporary particle physics. A lot of nontraditional properties have been presented in the construction of string theory, and these properties make string theory penetrate into the main metaphysical debates about philosophy of science. The paper will not only investigate the implications of string theory for the conceptions of empirical testability,theoretical uniqueness, scientific underdetermination, scientific realism, scientific metaphor, scientific unification program, but also give some philosophical reviews for the implications.
+
+id: https://openalex.org/W2987929563
+year: 2019
+source: Synthese
+title: Spacetime emergence in quantum gravity: functionalism and the hard problem
+abstract: 
+
+id: https://openalex.org/W2051892478
+year: 2015
+source: European Journal for Philosophy of Science
+title: The philosophy of quantum gravity – lessons from Nicolai Hartmann
+abstract: 
+
+id: https://openalex.org/W4413233069
+year: 2025
+source: American journal of student research.
+title: The Measurement Problem and the Sebens-Carroll Derivation of the Born Rule
+abstract: The measurement problem remains one of the most profound puzzles in the foundation of quantum mechanics. It contains two distinct aspects: the collapse of the wavefunction and the origin of probabilities. While Everettian Quantum Mechanics (EQM) and the Many Worlds Interpretation (MWI) work around the collapse aspect, by positing that the universe branches through pure unitary evolution, it leaves unresolved the question of why measurement outcomes occur with frequencies given by the Born Rule. This paper explores a recent derivation of the Born Rule by Carroll and Sebens based on principles of Self-Locating Uncertainty (SLU) and the Epistemic Separability Principle (ESP). By examining this framework in detail, beginning with an equal amplitude case and extending to an unequal amplitude case, we show how these principles account for the probabilities given by the Born Rule, hence showing that SLU and the ESP, within the scope of EQM, offer a solution to the measurement problem. We further show the significance and implications of deriving the Born Rule and highlight the relevance of the measurement problem to more recent developments like quantum gravity.
+
+id: https://openalex.org/W4407271146
+year: 2025
+source: Foundations of Physics
+title: The Unbearable Indefiniteness of Spacetime
+abstract: Abstract We consider the observables describing spatiotemporal properties in the context of two of the most popular approaches to quantum gravity (QG), namely String Theory and Loop QG. In both approaches these observables are described by non-commuting operators. In analogy with recent arguments put forward in the context of non-relativistic quantum mechanics [see Calosi and Mariani (Philos. Compass 16(4):e12731, 2021) for a review], we suggest that the physical quantities corresponding to those observables may be interpreted as ontologically indeterminate—i.e., indeterminate in a way that is non-epistemic and semantic-independent. This working hypothesis has not received enough attention in the current debate on QG, and yet it may prove explanatory useful in several respects. First, it provides a clear background for understanding how some features of QG are ontologically continuous to features of quantum mechanics. Second, it sets the stage for asking new interesting questions about QG, for instance concerning the status of the so-called Eigenstate-Eigenvalue link. Third, it indirectly shows how the debate on ontological indeterminacy may extend well beyond the non-relativistic 
+
+id: https://openalex.org/W7133223365
+year: 2026
+source: Religions
+title: “Science” in Huayan Buddhism: The Apologetic Discourse of Zhong Maosen (b. 1973)
+abstract: This study addresses a lacuna in Buddhist modernism scholarship, which has extensively examined Buddhists’ employment of science as an instrument for Buddhist apologetics across Theravada, Yogacara, Zen and Tibetan Buddhist traditions, yet has largely neglected Huayan Buddhism. Taking an influential contemporary Buddhist adherent, Zhong Maosen (b. 1973), as a case study, it analyzes his deployment of modern physical theories—including relativity, string theory, mass–energy equivalence, black hole and dark matter theories—as an apologetic tool to defend Huayan texts. Zhong argues that some narratives in Huayan texts anticipate these physical theories and even depict unrealized technologies. Zhong’s interpretive strategy amounts to creative reconstruction rather than technical correspondence: he blurs ontological and epistemological boundaries between Huayan texts and physics, recasting the mystical narratives of Huayan texts as prescientific insights to defuse pejorative “anti-scientific” connotations. Shaped by his dual identity as a former secular academic and ordained monk, Zhong’s apologetics reconcile his own epistemic shift while situating itself within the historical trajecto
+
+id: https://openalex.org/W7220502422
+year: 2020
+source: Prespacetime journal
+title: Undecidability of States and Epistemic Horizons as Quantum Gravity
+abstract: Quantum mechanics places limits on what can be observed. Further, while it is a deterministic wave theory, outcomes of specific measurements are purely stochastic. The geometry of quantum entanglements, or quantum phases in general, describes a topological obstruction to unitary transformations between GHZ and W states or bipartite and tripartite entanglements. The momentum map defined on Kirwan polytopes is in the framework of a fractal sets in state space has p-adic measure. Axiomatic incompleteness of any p-adic algorithm illustrates how these obstructions define these obstructions. This is similar to how the Euclid 5th axiom is undecidable, and geometry has different model systems. This is then argued to connect with quantum gravitation in how spacetime is an epiphenomenology from entanglement.
+
+id: https://openalex.org/W3040022822
+year: 2020
+source: Physics Essays
+title: Newtonian quantum gravity
+abstract: Newtonian Quantum Gravity (NQG) unifies quantum physics with Newton's theory of gravity and calculates the so-called “general relativistic” phenomena more precisely and in a much simpler way than General Relativity, whose complicated theoretical construct is no longer needed. Newton's theory of gravity is less accurate than Albert Einstein's theory of general relativity. Famous examples are the precise predictions of General Relativity at binary pulsars. This is the reason why relativistic physicists claim that there can be no doubt that Einstein's theory of relativity correctly describes our physical reality. With the example of the famous “Hulse-Taylor binary” (also known as PSR 1913 + 16 or PSR B1913 + 16), the author proves that the so-called “general relativistic phenomena” observed at this binary solar system can be calculated without having any knowledge on relativistic physics. According to philosophical and epistemological criteria, this should not be possible, if Einstein's theory of relativity indeed described our physical reality. Einstein obviously merely developed an alternative method to calculate these phenomena without quantum physics. The reason was that in those 
+
+id: https://openalex.org/W1977044431
+year: 2006
+source: Philosophy of Science
+title: Underdetermination and Theory Succession from the Perspective of String Theory
+abstract: This article investigates the implications of string theory for the conception of scientific theory confirmation. The classical understanding of theory confirmation is based on the assumption that scientific theory building is underdetermined by the available empirical data. Several arguments are presented, which suggest a devaluation of this ‘principle of scientific underdetermination’ in the context of string theory. An altered conception of scientific progress emerges that is not based on the notion of theory succession.
+
+id: https://openalex.org/W3017125634
+year: 2020
+source: Social Studies of Science
+title: Subjectifying objectivity: Delineating tastes in theoretical quantum gravity research
+abstract: Research in theoretical quantum gravity has continued expansively even as it has become detached from classic arbiters of research such as direct empirical falsification. This makes it an interesting test case for theories of what motivates and mediates contemporary scientific research and of the nature of scientific objectivity. We conducted 50 semi-structured interviews with researchers in the rival camps of string theory and loop quantum gravity, coded a subset for reoccurring themes, and subjected the resulting data to statistical analysis. To delineate the subjective tastes and the related process of collective consensus-making in contemporary quantum gravity research, we mobilize aspects of Daston and Galison's depiction of the scientific self and its relation to epistemic virtues, Bourdieu's field-centered account of social space, and Kantian notions of aesthetics. We make two key contributions. First, our analysis sheds light on the inner workings of the field by connecting its internal epistemic struggles with approaches to understanding scientific fields. Second, our application of theories of social reproduction to the substance of scientific inquiry allows some substant
+
+id: https://openalex.org/W4414219909
+year: 2025
+source: Synthese
+title: Relational observables, quiddities, and structural realism
+abstract: Abstract In this article, I argue that modern spacetime physics causes problems for a number of traditional accounts of modality, but also offers important new ideas about the connection between modal and non-modal features of reality. I suggest that recent work on relational observables in general relativity and quantum gravity can help us understand how non-modal features of reality could arise from modal features of reality within some form of modal ontic structural realism. In particular, I argue that the notion of an ‘internal view,’ as employed in the partial/complete observables formalism and the quantum reference frame formalism, is an important conceptual insight which can help address outstanding problems in the philosophy of lawhood and modality.
+
+id: https://openalex.org/W7126393898
+year: 2026
+source: Philosophies
+title: Light, Ontology, and Analogy: A Non-Concordist Reading of Qur’an 24:35 in Dialogue with Philosophy and Physics
+abstract: This article develops a structural–analogical framework to investigate conceptual resonances between Qur’an 24:35—the Verse of Light—and contemporary relational models in physics, while maintaining firm epistemic boundaries between theology, philosophy, and empirical science. The Qur’anic metaphors of niche, glass, tree, oil, and layered light depict a graded ontology of manifestation in which being unfolds through ordered relations grounded in a transcendent divine command (amr). By contrast, modern physics—as represented by quantum field theory, loop quantum gravity, and cosmological models—operates entirely within immanent causality, conceiving spacetime and matter as relational, dynamic, and structurally emergent. Despite their distinct registers, both discourses converge structurally around a shared grammar of potentiality, relation, and manifestation. Drawing on classical Islamic metaphysics—especially al-Ghazālī’s Mishkāt al-Anwār—alongside contemporary relational ontologies in physics (Smolin, Rovelli, Markopoulou), the article argues that “real time” functions as an ontological choice that conditions intelligibility, agency, and novelty. The Qur’anic notion of nūr is inter
+
+id: https://openalex.org/W4386804796
+year: 2023
+source: Cunoașterea Științifică
+title: Problems with String Theory in Quantum Gravity
+abstract: String theory, a framework that aims to reconcile general relativity and quantum mechanics, holds a unique position in the field of quantum gravity. In quantum field theory, the main obstacle is the occurrence of the untreatable infinities in the interactions of the particles due to the possibility of arbitrary distances between the point particles. Strings, as extended objects, provide a better framework, which allows finite calculations. In the realm of theoretical physics, where theories often push the boundaries of human understanding, examining the epistemology of a theory becomes crucial. This article delves into the epistemological aspects of string theory's role in our quest for a unified theory of quantum gravity, exploring the challenges it presents and the insights it offers.
+
+id: https://openalex.org/W87730891
+year: 2013
+source: Вестник Пермского университета Философия Психология Социология
+title: Методологический анализ и основания принципа унификации
+abstract: The aim of the paper is a structural analysis of the methodological principle of unification and consideration of its application in the field of theoretical physics. The structure of this principle was explicated, and its onto-logical, epistemological and axiological foundations were demonstrated. It is shown that usage of unification principle in the framework of string theory reached a deeper conceptual level of unification, included not only the understanding of matter and its characteristics, but also concerning the concepts of space-time, and causality.
+
+id: https://openalex.org/W2806328736
+year: 2018
+source: Foundations of Physics
+title: Is Knowledge of Physical Reality Still Kantian? Some Remarks About the Transcendental Character of Loop Quantum Gravity
+abstract: 
+
+id: https://openalex.org/W4291820769
+year: 2022
+source: Studies in History and Philosophy of Science Part A
+title: Causal nonseparability and its implications for spatiotemporal relations
+abstract: 
+
+id: https://openalex.org/W4403636602
+year: 2024
+source: Philosophy and Rhetoric
+title: Where’s the Rhetoric? Imagining a Unified Field
+abstract: The proliferation of materialist perspectives in rhetorical studies has generated feelings of disciplinary crisis and fragmentation. Early materialist formulations of rhetoric, such as those put forward by Michael Calvin McGee and Raymie McKerrow, conceptualized materiality discursively and, thus, maintained continuity with more traditional accounts of rhetoric as a practice of “symbolic action.” However, beginning with texts such as Ronald Walter Greene’s “Another Materialist Rhetoric” and Jack Selzer and Sharon Crowley’s edited collection Rhetorical Bodies, scholars began emphasizing the ontological and embodied rhetoricity of physical contexts and environments over discursive and ideological conceptions of materiality. This turn toward the ontological and embodied has rapidly expanded over the past twenty years, with numerous scholars now offering new materialist, postcritical, ecological, computational, and digital perspectives on rhetoric that privilege concepts such as affect, circulation, and assemblage over more traditional rhetorical terminology.It is in response to this tension between standard rhetorical perspectives and materialist rhetorical approaches that we can appr
+
+id: https://openalex.org/W2329825373
+year: 1986
+source: Advances in Engineering Software (1978)
+title: Doing CAD on a personal computer
+abstract: 
+
+id: https://openalex.org/W2374458954
+year: 2013
+source: Kexue jishu zhexue yanjiu
+title: What Do String Dualities Bring About for Philosophy of Science
+abstract: Duality has played an enormously important role throughout the entire development of string theory.There are a number of different dualities within the framework of string theory such as T-duality,S-duality and the Ads/CFT correspondence.In string dualities,a key proposition is that we have theoretical formulations or descriptions of physical systems that seem very different but nevertheless result in the same physics.The proposition is very valuable for philosophy of science since it highlights several of our central issues.In my opinion,these issues have included mostly non-empirical confirmation,scientific underdetermination,theory identity and individuation,systems,structural realism,and methodology.
+
+id: https://openalex.org/W1999645332
+year: 2001
+source: The Journal of Speculative Philosophy
+title: Dewey and Husserl on Natural Science and Values: Learning from the Sokal Debate
+abstract: In May 1996, New York University physicist Alan Sokal created a scandal when he revealed in the academic trade journal Lingua Franca that an article he had published in the cultural studies journal Social Text, purportedly a critique of scientific epistemology, was a hoax designed to reveal the postmodern critique of the scientific enterprise as a fraud, and its proponents scientific illiterates with no more knowledge than needed to push a hazy ideological agenda. In "Transgressing the Boundaries: Toward a Transformative Hermeneutics of Quantum Gravity," Sokal strung together a number of quotes from "postmodern" critiques of science, threw in some hokey scientific links, and sprinkled the article with inherently contradictory claims. When the article was published and then revealed to be a hoax, what have been called "the Science Wars" broke out on the Internet, with the proponents of postmodern scholarship, it would seem, fighting a retreating battle, and the scientists gleefully announcing that the humanities and science studies communities had egg on their faces. Sokal himself claimed to have performed an "empirical demonstration" that postmodern peer review lacked rigor, and he
+
+
+===== representacional (20) =====
+
+id: https://openalex.org/W2164229833
+year: 2009
+source: International Journal of Modern Physics A
+title: CATEGORICAL FOUNDATION OF QUANTUM MECHANICS AND STRING THEORY
+abstract: The unification of quantum mechanics and general relativity remains the primary goal of theoretical physics, with string theory appearing as the only plausible unifying scheme. In the present work, in a search of the conceptual foundations of string theory, we analyze the relational logic developed by C. S. Peirce in the late 19th century. The Peircean logic has the mathematical structure of a category with the relation Rij among two individual terms Si and Sj, serving as an arrow (or morphism). We introduce a realization of the corresponding categorical algebra of compositions, which naturally gives rise to the fundamental quantum laws, thus indicating category theory as the foundation of quantum mechanics. The same relational algebra generates a number of group structures, among them W∞. The group W∞ is embodied and realized by the matrix models, themselves closely linked with string theory. It is suggested that relational logic and in general category theory may provide a new paradigm, within which to develop modern physical theories.
+
+id: https://openalex.org/W2065624891
+year: 2014
+source: Journal of High Energy Physics
+title: Spin Matrix theory: a quantum mechanical model of the AdS/CFT correspondence
+abstract: We introduce a new quantum mechanical theory called Spin Matrix theory (SMT). The theory is interacting with a single coupling constant g and is based on a Hilbert space of harmonic oscillators with a spin index taking values in a Lie (super)algebra representation as well as matrix indices for the adjoint representation of U(N). We show that SMT describes $$ \mathcal{N}=4 $$ super-Yang-Mills theory (SYM) near zero-temperature critical points in the grand canonical phase diagram. Equivalently, SMT arises from non-relativistic limits of $$ \mathcal{N}=4 $$ SYM. Even though SMT is a non-relativistic quantum mechanical theory it contains a variety of phases mimicking the AdS/CFT correspondence. Moreover, the g → ∞ limit of SMT can be mapped to the supersymmetric sector of string theory on AdS5 × S 5. We study SU(2) SMT in detail. At large N and low temperatures it is a theory of spin chains that for small g resembles planar gauge theory and for large g a non-relativistic string theory. When raising the temperature a partial deconfinement transition occurs due to finite-N effects. For sufficiently high temperatures the partially deconfined phase has a classical regime. We find a matrix 
+
+id: https://openalex.org/W2996177681
+year: 2021
+source: Frontiers in Astronomy and Space Sciences
+title: Unitarity and Information in Quantum Gravity: A Simple Example
+abstract: In approaches to quantum gravity, where smooth spacetime is an emergent approximation of a discrete Planckian fundamental structure, any effective smooth field theoretical description would miss part of the fundamental degrees of freedom and thus break unitarity. This is applicable also to trivial gravitational field (low energy) idealizations realized by the use of Minkowski background geometry which, as with any other spacetime geometry, corresponds, in the fundamental description, to infinitely many different and closely degenerate discrete microstates. The existence of such microstates provides a large reservoir q-bit for information to be coded at the end of black hole evaporation and thus opens the way to a natural resolution of the black hole evaporation information puzzle. In this paper we show that these expectations can be made precise in a simple quantum gravity model for cosmology motivated by loop quantum gravity. Concretely, even when the model is fundamentally unitary, when microscopic degrees of freedom irrelevant to low-energy cosmological observers are suitably ignored, pure states in the effective description evolve into mixed states due to decoherence with the P
+
+id: https://openalex.org/W3145623030
+year: 2018
+source: Physical Review A
+title: Quantum-optical tests of Planck-scale physics
+abstract: Tests of quantum gravity are hampered by any tiny real-world deviations of measurement devices from idealized schemes. A method to improve the accuracy and precision of cavity-optomechanical tests of quantum gravity is set forth, promising to boost near-future experiments.
+
+id: https://openalex.org/W2160511150
+year: 2004
+source: Living Reviews in Relativity
+title: Isolated and Dynamical Horizons and Their Applications
+abstract: Abstract Over the past three decades, black holes have played an important role in quantum gravity, mathematical physics, numerical relativity and gravitational wave phenomenology. However, conceptual settings and mathematical models used to discuss them have varied considerably from one area to another. Over the last five years a new, quasi-local framework was introduced to analyze diverse facets of black holes in a unified manner. In this framework, evolving black holes are modelled by dynamical horizons and black holes in equilibrium by isolated horizons . We review basic properties of these horizons and summarize applications to mathematical physics, numerical relativity, and quantum gravity. This paradigm has led to significant generalizations of several results in black hole physics. Specifically, it has introduced a more physical setting for black hole thermodynamics and for black hole entropy calculations in quantum gravity, suggested a phenomenological model for hairy black holes, provided novel techniques to extract physics from numerical simulations, and led to new laws governing the dynamics of black holes in exact general relativity.
+
+id: https://openalex.org/W7214772775
+year: 2026
+source: Earth and Space Science
+title: Determination of Earth's Static Gravity Field Using Quantum Gravity Satellites at Very Low Earth Orbit
+abstract: Abstract Very Low Earth Orbit (VLEO) satellite platforms and quantum‐optical sensing technologies may provide new observation approaches for improving Earth's static gravity field models. This study conceptually assesses their potential contribution through a two‐tier closed‐loop simulation framework. Under idealized conditions considering only instrumental observation noise, with the cold atom interferometry (CAI) gradiometer modeled using joint three‐axis observations of , and at 180 km altitude and a noise level of , the VLEO‐borne CAI gradiometer concept yields overall recovery errors lower than those of the selected GOCE‐derived reference models. For the GRACE‐like scheme based on space‐to‐space optical‐clock observations of gravitational potential differences, a frequency accuracy of 10 −20 or better is required to outperform the GRACE‐derived reference model. In addition, the idealized simulations indicate that lowering the orbital altitude and adopting a Bender‐like dual‐orbit configuration can reduce recovery errors. When attitude errors () and aliasing errors from high‐frequency time‐variable signals are introduced, along with a single‐axis observation scheme at 198 km al
+
+id: https://openalex.org/W2067053856
+year: 2014
+source: Journal of High Energy Physics
+title: Classification of boundary gravitons in AdS3 gravity
+abstract: We revisit the description of the space of asymptotically AdS3 solutions of pure gravity in three dimensions with a negative cosmological constant as a collection of coadjoint orbits of the Virasoro group. Each orbit corresponds to a set of metrics related by diffeomorphisms which do not approach the identity fast enough at the boundary. Orbits contain more than a single element and this fact manifests the global degrees of freedom of AdS3 gravity, being each element of an orbit what we call boundary graviton. We show how this setup allows to learn features about the classical phase space that otherwise would be quite difficult. Most important are the proof of energy bounds and the characterization of boundary gravitons unrelated to BTZs and AdS3. In addition, it makes manifest the underlying mathematical structure of the space of solutions close to infinity. Notably, because of the existence of a symplectic form in each orbit, being this related with the usual Dirac bracket of the asymptotic charges, this approach is a natural starting point for the quantization of different sectors of AdS3 gravity. We finally discuss previous attempts to quantize coadjoint orbits of the Virasoro 
+
+id: https://openalex.org/W2063347561
+year: 2011
+source: Journal of Mathematical Physics
+title: Some results concerning the representation theory of the algebra underlying loop quantum gravity
+abstract: Important characteristics of the loop approach to quantum gravity are a specific choice of the algebra \documentclass[12pt]{minimal}\begin{document}$\mathfrak {A}$\end{document}A of (kinematical) observables and of a representation of \documentclass[12pt]{minimal}\begin{document}$\mathfrak {A}$\end{document}A on a measure space over the space of generalized connections. This representation is singled out by its elegance and diffeomorphism covariance. Recently, in the context of the quest for semiclassical states, states of the theory in which the quantum gravitational field is close to some classical geometry, it was realized that it might also be worthwhile to study different representations of the algebra \documentclass[12pt]{minimal}\begin{document}$\mathfrak {A}$\end{document}A. The content of the present work is the observation that under some mild assumptions, the mathematical structure of representations of \documentclass[12pt]{minimal}\begin{document}$\mathfrak {A}$\end{document}A can be analyzed rather effortlessly, to a certain extent: each representation can be labeled by sets of functions and measures on the space of (generalized) connections that fulfill certain condit
+
+id: https://openalex.org/W2084568014
+year: 2007
+source: Classical and Quantum Gravity
+title: The quantum configuration space of loop quantum cosmology
+abstract: The article gives an account of several aspects of the space known as the Bohr compactification of the line, featuring as the quantum configuration space in loop quantum cosmology, as well as of the corresponding configuration space realization of the so-called polymer representation. Analogies with loop quantum gravity are explored, providing an introduction to (part of) the mathematical structure of loop quantum gravity, in a technically simpler context.
+
+id: https://openalex.org/W2914063372
+year: 2019
+source: Physical review. D/Physical review. D.
+title: Inflying perspectives of reduced phase space
+abstract: There is widespread disagreement about how the general covariance of a theory affects its quantization. Without a complete quantum theory of gravity, one can examine quantum consequences of coordinate choices only in highly idealized ``toy'' models. In this work, we extend our previous analysis of a self-gravitating shell model [C. Gooding and W. G. Unruh, Self-gravitating interferometry and intrinsic decoherence, Phys. Rev. D 90, 044071 (2014)] and demonstrate that coordinate freedom can be retained in a reduced phase space description of the system. We first consider a family of coordinate systems discussed by Martel and Poisson [K. Martel and E. Poisson, Regular coordinate systems for Schwarzschild and other spherical spacetimes, Am. J. Phys. 69, 476 (2001)], which have time coordinates that coincide with the proper times of ingoing and outgoing geodesics (for concreteness, we only consider the former). Included in this family are Painlev\'e-Gullstrand coordinates, related to a network of infalling observers that are asymptotically at rest, and Eddington-Finkelstein coordinates, related to a network of infalling observers that travel at the speed of light. We then introduce infl
+
+id: https://openalex.org/W4414460978
+year: 2025
+source: Journal of Physics A Mathematical and Theoretical
+title: Quantum gravity observables: observation, algebras, and mathematical structure *
+abstract: Abstract The questions of describing observables and observation in quantum gravity appear to be centrally important to its physics. A relational approach holds significant promise, and a classification of different types of relational observables (gravitationally dressed, field relational, and more general) is outlined. Plausibly gravitationally dressed observables are particularly closely tied to the fundamental structure of the theory. These may be constructed in the quantum theory to leading order in Newton’s constant, and raise important questions about localization of information. Approximate localization is given by a ‘standard dressing’ construction of a ‘gravitational splitting’. It is also argued that such gravitational dressings give a generalization of the crossed product construction, reducing to this and yielding type II von Neumann algebras in special cases. Gravity therefore introduces a significantly more general alteration of the algebraic structure of local quantum field theory, also with apparent connections to holography, but whose implications have not been fully understood. In particular, properties of the algebra of gravitationally dressed observables sugges
+
+id: https://openalex.org/W3217658432
+year: 2022
+source: Physical Review Letters
+title: Entanglement-Asymmetry Correspondence for Internal Quantum Reference Frames
+abstract: In the quantization of gauge theories and quantum gravity, it is crucial to treat reference frames such as rods or clocks not as idealized external classical relata, but as internal quantum subsystems. In the Page-Wootters formalism, for example, evolution of a quantum system S is described by a stationary joint state of S and a quantum clock, where time dependence of S arises from conditioning on the value of the clock. Here, we consider (possibly imperfect) internal quantum reference frames R for arbitrary compact symmetry groups, and show that there is an exact quantitative correspondence between the amount of entanglement in the invariant state on RS and the amount of asymmetry in the corresponding conditional state on S. Surprisingly, this duality holds exactly regardless of the choice of coherent state system used to condition on the reference frame. Averaging asymmetry over all conditional states, we obtain a simple representation-theoretic expression that admits the study of the quality of imperfect quantum reference frames, quantum speed limits for imperfect clocks, and typicality of asymmetry in a unified way. Our results shed light on the role of entanglement for establi
+
+id: https://openalex.org/W4281399797
+year: 2022
+source: Acta Polytechnica
+title: How to understand the structure of beta functions in six-derivative Quantum Gravity?
+abstract: We extensively motivate the studies of higher-derivative gravities, and in particular we emphasize which new quantum features theories with six derivatives in their definitions possess. Next, we discuss the mathematical structure of the exact on the full quantum level beta functions obtained previously for three couplings in front of generally covariant terms with four derivatives (Weyl tensor squared, Ricci scalar squared and the Gauss-Bonnet scalar) in minimal six-derivative quantum gravity in d = 4 spacetime dimensions. The fundamental role here is played by the ratio x of the coupling in front of the term with Weyl tensors to the coupling in front of the term with Ricci scalars in the original action. We draw a relation between the polynomial dependence on x and the absence/presence of enhanced conformal symmetry and renormalizability in the models where formally x → +∞ in the case of four- and six-derivative theories respectively.
+
+id: https://openalex.org/W2806425306
+year: 2018
+source: Physical review. D/Physical review. D.
+title: Gravitational splitting at first order: Quantum information localization in gravity
+abstract: We explore the important fundamental question of how quantum information is localized in quantum gravity, in a perturbative approach. Familiar descriptions of localization of information, such as via tensor factorization of the Hilbert space or a net of commuting subalgebras of operators, conflict with basic gravitational properties---specifically gauge invariance---already at leading order in perturbation theory. However, previous work found that information can be classically localized in a region in a way such that measurements, including those of the gravitational field, outside the region are insensitive to that information and only measure total Poincar\'e charges. This paper shows that, working to leading order in the gravitational coupling, a similar quantum result holds, leading to a definition of a ``gravitational splitting'' on the Hilbert space for gravity. Such localization of information also argues against a role for ``soft hair'' in resolving the information problem for black holes. This basic mathematical structure plausibly plays a foundational role in the quantum description of gravity.
+
+id: https://openalex.org/W2078515528
+year: 1997
+source: International Journal of Theoretical Physics
+title: A landscape of time asymmetry
+abstract: 
+
+id: https://openalex.org/W1977804412
+year: 2004
+source: Journal of High Energy Physics
+title: Volume Stabilization and the Origin of the Inflaton Shift Symmetry in String Theory
+abstract: 
+
+id: https://openalex.org/W7223384780
+year: 2026
+source: Agro ilm
+title: SEN/GIBBONS–MAEDA–GARFINKLE–HOROWITZ–STROMINGER (GMGHS) FAZOSI: GEOMETRIK VA TERMODINAMIK TAHLIL
+abstract: This paper investigates the mathematical structure and physical properties of the Sen/GMGHS spacetime arising in the low-energy limit of string theory. The process of obtaining a charged black hole solution with a dilaton field from the Schwarzschild metric using the Hassan–Sen transformation is analyzed. The paper highlights the curvature invariants and singularity structure of the GMGHS spacetime, as well as its distinctive features compared to the classical Schwarzschild and Reissner–Nordström solutions. Furthermore, key thermodynamic properties–such as the vanishing of the black hole entropy in the extremal limit –are studied, and the role of this model in quantum gravity theory is evaluated.
+
+id: https://openalex.org/W2011614052
+year: 2009
+source: Physics Today
+title: Julius Erich Wess
+abstract: Julius Erich Wess, a leading figure of modern theoretical physics, died unexpectedly from a stroke on 8 August 2007 in Hamburg, Germany. Mentor to a generation of particle theorists, Wess was best known as a father of supersymmetry, a concept that revolutionized particle physics. Wess was born on 5 December 1934 in Oberwölz, Austria. He grew up with his two brothers during World War II, hiking and climbing whenever he could. He studied at the University of Vienna with Hans Thirring and Walter Thirring. It was also there that he met his lifelong friend and collaborator Bruno Zumino.After receiving his PhD in 1957 with a thesis on Compton scattering on vector particles, Wess took a series of postdoctoral positions, first at the nascent CERN laboratory in Geneva, Switzerland; then back in Vienna; and later in Seattle, Washington. In 1966 he was appointed associate professor in mathematical physics at the Courant Institute of Mathematical Sciences at New York University. In 1968 he returned to Europe to take the chair in theoretical physics at the University of Karlsruhe in Germany. Throughout his career, Wess stressed how fortunate and grateful he was, as a rising young physicist, to 
+
+id: https://openalex.org/W2129971399
+year: 2016
+source: Journal of Mathematical Physics
+title: Quantum Max-flow/Min-cut
+abstract: The classical max-flow min-cut theorem describes transport through certain idealized classical networks. We consider the quantum analog for tensor networks. By associating an integral capacity to each edge and a tensor to each vertex in a flow network, we can also interpret it as a tensor network and, more specifically, as a linear map from the input space to the output space. The quantum max-flow is defined to be the maximal rank of this linear map over all choices of tensors. The quantum min-cut is defined to be the minimum product of the capacities of edges over all cuts of the tensor network. We show that unlike the classical case, the quantum max-flow=min-cut conjecture is not true in general. Under certain conditions, e.g., when the capacity on each edge is some power of a fixed integer, the quantum max-flow is proved to equal the quantum min-cut. However, concrete examples are also provided where the equality does not hold. We also found connections of quantum max-flow/min-cut with entropy of entanglement and the quantum satisfiability problem. We speculate that the phenomena revealed may be of interest both in spin systems in condensed matter and in quantum gravity.
+
+id: https://openalex.org/W2061118028
+year: 2011
+source: Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE
+title: The coming revolution in physics
+abstract: The foundations of Relativity and Quantum theory are compromised by profound conceptual difficulties that have blocked unification of these 'twin pillars' of physical science and thus a fundamental understanding of gravity, light and physical phenomena generally. Current efforts to supersede these difficulties without directly addressing them, as exemplified by the approaches that go by the name of String Theory, are unlikely to lead to long term success. Moreover, it is found that quantization-of-action and Lorentz invariance are general, emergent properties of dynamical systems comprising periodic fluctuations in the underlying degrees of freedom. Therefore, mathematical models that "wire in" these attributes - instead of deriving them from the underlying model - do not furnish a theoretical foundation for their interpretation. With these considerations in view, a framework for a quantum theory of gravity and a new understanding of light is presented and discussed.
+
+
+===== formativa (20) =====
+
+id: https://openalex.org/W4388467903
+year: 2023
+source: Advances in Theoretical & Computational Physics
+title: TTQG (Topological Theory of Quantum Gravity) Driven New Theory of Color Physics
+abstract: The concept of ‘color space’ in the conventional theories of ‘color physics’ is a concept of 3D color space. The magnitude of any color in the said theories is measured by mathematical integration of the tristimulus values of Red (X), Green(Y) and Blue (B) colors of light wave. However, the conventional theories of color physics are not able to predict the underlying cause of the existence of the 7 numbers of colors of the VIBGYOR or the Newton’s color wheel. Also the said theories cannot explain i) dimension of the light wave color and the object color, ii) the mechanism of evolution of the VIBGYOR colors from a typical ‘black body’ and iii) the ‘spectral power distribution(SPD) of Sun’s energy spectrum. In this research article through the ‘TOPOLOGICAL THEORY OF QUANTUM GRAVITY (TTQG)’, principally by considering the topologies and dimensions of mass (object), time, space expansion, space inversion, EM-wave, entopy, etc and others, all the above said mysteries have been revealed and presented here for the first time in the history of physics.
+
+id: https://openalex.org/W2596008647
+year: 2017
+source: Isis
+title: Who Owns the Twentieth Century? (And Is It Worth Owning?)
+abstract: Previous articleNext article FreeWho Owns the Twentieth Century? (And Is It Worth Owning?) Stephen G. Brush. With Ariel Segal. Making Twentieth Century Science: How Theories Became Knowledge. vxii + 531 pp., bibl., index. New York: Oxford University Press, 2015. £25.99 (cloth). Jon Agar. Science in the Twentieth Century and Beyond. ix + 614 pp., index. Cambridge: John Wiley & Sons, 2012. £30 (cloth).Joseph D. MartinJoseph D. Martin Search for more articles by this author PDFPDF PLUSFull Text Add to favoritesDownload CitationTrack CitationsPermissionsReprints Share onFacebookTwitterLinked InRedditEmailQR Code SectionsMoreThe twentieth century enjoys a firm grip on our profession. Well over half the research articles published in this journal since 2000 devote significant attention to the period between the 1890s and the 1990s.1 Similar trends prevail in other leading publications. But this outpouring of scholarship alone does not create a collective sense of how historians of science should confront the twentieth century as an epoch. The synthetic reflection that established the scientific revolution as a historiographical category and lent the nineteenth century a sense of cohesion
+
+id: https://openalex.org/W2016029258
+year: 2005
+source: Nonlinear Analysis
+title: Dynamic modeling of chaos and turbulence
+abstract: 
+
+id: https://openalex.org/W4234669524
+year: 2010
+source: Physics Today
+title: New books
+abstract: GeophysicsSection:ChooseTop of pageGeophysics <<History and philosophyInstrumentation and techn...Materials scienceMiscellaneousNonlinear science and cha...Nuclear physicsOptics and photonicsParticle physicsPopularizationsSpace and planetary scien... Arrays and Array Methods in Global Seismology. Y. J. Gu, ed. Springer, New York, 2010. $109.00 (273 pp.). ISBN 978-90-481-3679-7 Geophysical Hazards: Minimizing Risk, Maximizing Awareness. T. Beer, ed. International Year of Planet Earth. Springer, New York, 2010. $129.00 (262 pp.). ISBN 978-90-481-3235-5 Introduction to Numerical Geodynamic Modelling. T. V. Gerya. Cambridge U. Press, New York, 2010. $70.00 (345 pp.). ISBN 978-0-521-88754-0 Landform—Structure, Evolution, Process Control: Proceedings of the International Symposium on Landform Organised by the Research Training Group 437. J.-C. Otto, R. Dikau, eds. Lecture Notes in Earth Sciences 115. Springer, Berlin, 2010. $149.00 (258 pp.). ISBN 978-3-540-75760-3 Stochastic Physics and Climate Modelling. T. Palmer, P. Williams, eds. Cambridge U. Press, New York, 2010. $150.00 (480 pp.). ISBN 978-0-521-76105-5History and philosophySection:ChooseTop of pageGeophysicsHistory and philosoph
+
+id: https://openalex.org/W4225680067
+year: 2021
+source: Science & philosophy
+title: Is a theory of everything possible? Critical reflections and variations on the theme (È possibile una teoria del tutto? Riflessioni critiche e variazioni sul tema)
+abstract: The evolution of the history of physics shows how natural phenomena can be grouped into discrete regimes, between which there are precise relationships and specific connecting elements but which, with an excellent approximation, can be considered independent of each other. Here it is clarified, in the light of developments in contemporary physics, in what sense theory of everything means "theory that aims to explain a specific and limited level of energy", highlighting the link between the world we experience daily and the background of the theories of everything.Keywords: theories of everything; quantum gravity; principle of collective organizationSuntoL’evoluzione della storia della fisica mostra come i fenomeni naturali possono essere raggruppati in regimi discreti, tra cui esistono precise relazioni e specifici elementi di raccordo ma che, con un’ottima approssimazione, si possono considerare indipendenti l’uno dall’altro. Qui si chiarisce, alla luce degli sviluppi della fisica contemporanea, in che senso teoria del tutto significa “teoria che si propone di spiegare un livello di energia specifico e limitato”, evidenziando il legame tra il mondo che sperimentiamo quotidianament
+
+id: https://openalex.org/W2175810161
+year: 2016
+source: Progress of Theoretical and Experimental Physics
+title: Nambu at work
+abstract: Yoichiro Nambu, whose life and seminal contributions to physics we celebrate here, went in 1952 to the Institute for Advanced Study in Princeton. Shortly after his arrival there, J. Robert Oppenheimer, the Institute's director, put Yoichiro and the other new arrivals on notice that though Albert Einstein was a professor at the Institute, and therefore had an office there, nobody was to disturb the great man without first receiving special permission personally from Oppie. Most people would spend a year or two in the same building with Einstein and then spend a whole lifetime regretting not meeting him. Yoichiro decided that he would meet Einstein, no matter what Oppie said. He knew Bruria Kaufmann, Einstein's assistant at that time, and with her help got to visit the great physicist. Einstein was very friendly and visibly happy that finally one of the young people had bothered to visit him. Einstein asked Yoichiro what was going on in particle physics, and was rather skeptical about separate nucleon and meson fields for which he saw no deeper reason. It is well known that Einstein never learned to drive. Yoichiro offered him a ride, ran to his car to open the door, and from the dri
+
+id: https://openalex.org/W7117418393
+year: 2025
+source: Journal for Research in Applied Sciences and Biotechnology
+title: Applications of Quantum Mechanics in Modern Theoretical Physics Studies
+abstract: Quantum mechanics is considered to be one of the most successful as well as revolutionary theories in the history of physics. It gives the conceptual and mathematical basis of the behavior of matter and energy at atomic and subatomic level. In the course of time quantum mechanics has grown out of a theory that was created to cover experimental anomalies to a comprehensive theory that forms the basis of theoretical physics as known today. Its use is much broader to the early atomic models and now it is central to quantum field theory, particle physics and condensed matter physics, cosmology, and new theories of quantum gravity. Quantum mechanics has a significant impact on the philosophical concept of physical reality because of its abstract nature, the probabilistic nature of its interpretations, wave functions and non-local correlations. The classical physics, in contrast to quantum mechanics, presupposes the determinism and exact predictability of the phenomena; quantum mechanics regards the unpredictability of phenomena as the natural law. This change of thought has enabled physicists to develop a set of theoretical frameworks, which better capture experimental data, especially 
+
+id: https://openalex.org/W3092353977
+year: 2020
+source: Biographical Memoirs of Fellows of the Royal Society
+title: Editorial: Biographical Memoirs, Volume 69
+abstract: You have accessMoreSectionsView PDF ToolsAdd to favoritesDownload CitationsTrack Citations ShareShare onFacebookTwitterLinked InRedditEmail Cite this article Longair Malcolm 2020Editorial: Biographical Memoirs, Volume 69Biogr. Mems Fell. R. Soc.691–7http://doi.org/10.1098/rsbm.2020.0033SectionYou have accessEditorialEditorial: Biographical Memoirs, Volume 69 Malcolm Longair Malcolm Longair Google Scholar Find this author on PubMed Search for more papers by this author Malcolm Longair Malcolm Longair Google Scholar Find this author on PubMed Search for more papers by this author Published:07 October 2020https://doi.org/10.1098/rsbm.2020.0033WelcomeThe outstanding Memoirs in this, Volume 69 of Biographical Memoirs, demonstrate yet again the huge variety of personalities involved and the science they pursued. These include a President of the Society (Michael Atiyah), a Nobel Prize winner (Sydney Brenner) and two Foreign Members (Fotis Kafatos and Walter Munk). Without any prompting on the part of the editorial team, certain disciplines are prominently represented in this volume – five mathematicians, four geophysicists and three astrophysicists.Diversity and ExtensibilityWhat is strik
+
+id: https://openalex.org/W2048381560
+year: 2002
+source: Nonlinear Analysis Real World Applications
+title: Mathematical models on the way from superstring to photon
+abstract: 
+
+id: https://openalex.org/W251364542
+year: 2005
+source: The Science Teacher
+title: Reading Refreshment: NSTA Recommends Reviewers and Journal Editors Share Summer Reading Suggestions for Teachers
+abstract: Your top three reasons for teaching? punch line to that old joke says: June, July, and August. Teaching allows us the chance to be lifelong learners and the summer months provide the window of opportunity to catch up, reflect, and refresh. A decade ago, the National Science Education Standards told us what the best professional development should be: Becoming an effective science teacher is a continuous process ... teachers require the opportunity to study and engage in research on science teaching and learning, and to share with colleagues what they have learned (NRC 1996, p. 55). Endorsing a move from the one-shot inservice day to a thoughtful, personal program, the Standards provide teachers with ammunition: The conventional view of professional development for teachers needs to shift from technical training for specific skills to opportunities for intellectual professional growth (NRC 1996, p. 57). In translation, this means that one of your best professional development options may just be a beach chair and a good book. At NSTA, we review books all year long. Some are strictly for students, but many are valuable and thoroughly enjoyable reads for adults, too. This article prov
+
+id: https://openalex.org/W2149101519
+year: 2000
+source: Sociology
+title: Sokal, Chaos and the Way Forward?
+abstract: David Byrne, Complexity Theory and the Social Sciences: An Introduction. London: Routledge, 1999, £45.00 (£:15.99 paperback), viii+206 pp. (ISBN 0-415-16296-3)Raymond A. Eve, Sara Horsfall and Mary E. Lee (eds.), Chaos, Complexity and Sociology: Myths, Models and Theories). Thousand Oaks, Calif.: Sage, 1997, £37.00 (£16.99 paperback), xxxii+328pp. (ISBN 0-7619-0890-0 pbk)Alan Sokal and Jean Bricmont, Intellectual Impostures. London: Profile, 1998, £9.99 paperback, xiii£274pp. (ISBN 1 86197 074 9)Natural scientists and their lawyers in the philosophy of science, can often be heard to complain that sociologists (and social scientists in general) misunderstand science, their methods are not methodical and their conclusions often unwarranted. Few, however, have actually gone out of their way to present systematic evidence of the failure of social science to live up to the rigour they feel obtains in their own disciplines. An exception was Alan Sokal, a Professor of Physics at New York University, who submitted a spoof paper entitled ‘Trangressing the boundaries: Toward a Transformative Hermeneutics of Quantum Gravity’ to the journal Social Text. This paper, Sokal and Bricmont admit, in
+
+id: https://openalex.org/W2301775158
+year: 2015
+source: School science review
+title: "String theory" in science lessons: the investigation of a notoriously knotty problem
+abstract: Conveying the scope and power of the scientific method in an engaging and accessible way is a major challenge in science education. I show how the well-known (and irksome) phenomenon of the knotting of flex, cord and similarly stringy objects provides an unusual opportunity for students to gain experience with cutting-edge mathematics, experimental design and data analysis. I describe a nationwide schools project to investigate the phenomenon which led to confirmation of the so-called Loop Conjecture, and give suggestions for further investigations.
+
+id: https://openalex.org/W2037872316
+year: 2005
+source: Physics-Uspekhi
+title: Matvei Bronstein and quantum gravity: 70th anniversary of the unsolved problem
+abstract: Matvei Bronstein's 1935 work on quantum gravity, the first in-depth study of the problem, is analyzed in the context of the history of physics and the scientist's career. Bronstein's analysis of measurability revealed an essential difference between quantum electrodynamics and the quantum theory of the gravitational field and showed that general relativity and quantum theory are fundamentally difficult to unify. Featured in the story are Planck, Einstein, Heisenberg, Pauli, Rosenfeld, Landau, and Bohr. The methodological uniqueness of the quantum gravity problem is discussed.
+
+id: https://openalex.org/W2315651439
+year: 2000
+source: Contemporary Sociology A Journal of Reviews
+title: Constructing the Centrality of Culture-and Deconstructing Sociology?
+abstract: SHA1RON HAYS University of Virginia Best, Joel. 1990. Threatened Children: Rhetoric and Concerrl about Child Victims. Chicago: University of Chicago Press. Churchill, Ward.1999. Review of Inventing the Savage. Contemporary Sociology 28: 350-51. Duneier, Mitchell. 1999. Talking City Trouble: Interactional Vandalism, Social Inequality, and the 'Urban Interaction Problem.' American Journal of Sociology 104: 1263-96. Ehrenreich, Barbara. 1999. Farewell to a Fad. Progressive (March): 17-18. Ferber, Abby. 1998. White Man Falling: Race, Gender, and White Supremacy. Lanham, MD: Rowman & Littlefield. . 1999. What White Supremacists Taught a Jewish Scholar About Identity. Chronicle of Higher Education, May 7, p. B6. Glassner, Barry. 1999. Culture of Fear: Why Americans Are Afraid of the Wrong Things. New York: Basic Books. Goffman, Erving. 1986. Frame Analysis: An Essay on the Organization of Experience. Boston: Northeastern University Press. Goode, David. 1994. A World Without Words: Social Construction of Children Born Deaf and Blind. Philadelphia: Temple University Press. Hacking, Ian. 1998. On Being More Literal About Construction. Pp. 49-68 in Politics of Constructionism, edited by Irvi
+
+id: https://openalex.org/W1657814053
+year: 2006
+source: AIP conference proceedings
+title: Further Development of the Mie-de Broglie Theory of Quantum Gravity and the Implications for the General Theory of Relativity
+abstract: The Mie‐de Broglie theory of quantum gravity, derived in a previous paper by the author, had a restricted value because it seemed rather disconnected from main stream modern physics, due to the circumstance that both Mie’s and de Broglie’s theories have become “losing” or forgotten theories in the history of physics. But the Mie‐de Broglie QG, incorporating a unification at the level of electrons, atoms and nuclei, is less isolated than it seems. With the use of von Laue’s relativistic tensor dynamics I will connect the Mie‐de Broglie QG to modern physics. A relation derived by Yarman will prove to be a key ingredient. As a result, we claim that one of the basic axioms of General Theory of Relativity, the principle of equivalence, is incompatible with the existence of de Broglie’s wave‐lengths in Quantum Mechanics. So GTR and QM, as based on the wavelength postulate, are non‐unifiable. If we choose de Broglie’s phase harmony as fundamental, a new theory of gravity is needed. The Mie‐Yarman theory of gravity seems to qualify as such.
+
+id: https://openalex.org/W774200747
+year: 2014
+source: The Science Teacher
+title: Choose Controversies Wisely: When Teaching Scientific Argumentation, Selecting the Wrong Topic Can Impair-Rather Than Increase-Student Understanding
+abstract: Articles in last summer's issue of The Science Teacher (introduced by Metz 2013), and other articles like them, tout the benefits of using scientific argumentation in scientific inquiry. As science education professor Jonathan Osborne says: Argumentation is the means that scientists use to make their case for new ideas (2010a). Indeed, understanding scientific practice is, in part, understanding scientific argumentation. The Next Generation Science Standards (NGSS Lead States 2013) recognize engaging in argument from evidence as one of eight essential scientific and engineering practices. But be cautious in introducing students to scientific argumentation, especially in choosing a topic. It's tempting to choose controversial topics to teach the skill of arguing from evidence. Controversies, after all, are what people argue about. But controversial topics also pose a risk: Choosing the wrong controversial topic can result in a net loss, rather than a gain, in student understanding. So how can educators choose appropriate controversial topics? Based on our work at the National Center for Science Education (NCSE) to protect the of evolution (and more recently climate change science) i
+
+id: https://openalex.org/W263845283
+year: 1997
+source: Demokratizatsiya The Journal of Post-Soviet Democratization
+title: Russia, Science, and Social Constructivism
+abstract: Why do I find the study of natural science in Russia to be of compelling interest? First, because it presents so many insights different from those usually offered by Russian area specialists. Take the question (almost never asked by Western specialists on Russia today), Was there anything good about the Soviet Union? Even the most devoted anti-Communist among us, if he or she thinks about the evidence, will have to admit that the Soviet scientific and educational system produced some remarkably strong products. After all, many, if not most, American universities today employ scientists produced by the Soviet system, including tenured professors at Harvard, Princeton, California, MIT, Minnesota, and many other leading universities. Much of the research of Western specialists on Russia and the Soviet Union reveals stories of oppression, corruption, and disaster; it is refreshing to do research on an area of Soviet culture where one meets products that demand respect. Science is certainly one of these areas of Soviet culture, and the performing arts is another. Another reason that I find the study of science in Russia and the Soviet Union to be of compelling interest is that it sheds
+
+id: https://openalex.org/W4240491691
+year: 2014
+source: Isis
+title: Notes on Contributors
+abstract: Previous article FreeNotes on ContributorsPDFPDF PLUSFull Text Add to favoritesDownload CitationTrack CitationsPermissionsReprints Share onFacebookTwitterLinked InRedditEmailQR Code SectionsMoreJanet Abbate is Associate Professor of Science and Technology in Society at Virginia Tech. Her books include Inventing the Internet and Recoding Gender: Women's Changing Participation in Computing. Her current research investigates the historical emergence of computer science as an intellectual discipline, an academic institution, and a professional identity.Garland E. Allen is Professor of Biology at Washington University in St. Louis, where he teaches both biology and history of science. His research interests are in the area of history and philosophy of biology, particularly genetics, development, evolution, and eugenics. He is a member of the History of Science Society, a Fellow of the American Association for the Advancement of Science, and former President of the International Society for the History, Philosophy, and Social Studies of Biology.Warwick Anderson is an Australian Research Council Laureate Fellow and Professor in the Department of History and the Centre for Values, Ethics, 
+
+id: https://openalex.org/W4249114955
+year: 2001
+source: Physics Education
+title: NEWS
+abstract: YOUR NEWS WANTED The news section gives updates on what has been happening in physics education worldwide. Items included show how events in one country could be relevant to good practice elsewhere in the world. Contributions are welcome from all our readers and should be about 200 to 300 words and can include a picture. Please send your news items for the May issue of Physics Education to ped@iop.org before 19 March 2001. PHYSICS AT ASE Warm welcome for new-look Physics Education The new-look Physics Education was successfully launched with a reception at the annual meeting of the Association for Science Education in Guildford. In the exhibition hall the more colourful, user-friendly format proved attractive, not only to the many physics teachers at the conference, but also to general science, biology and chemistry teachers. 'This is really essential stuff for all of us physics teachers' said one delegate, impressed. Pictured here are Jerry Cowhig, Managing Director of Institute of Physics Publishing, and Andrea Pomroy, Publisher. KP TEACHING COMMUNITY Conference in the Netherlands For many years about 400 physics teachers from the Netherlands have gathered near Amsterdam for a tw
+
+id: https://openalex.org/W64801209
+year: 2013
+source: Journal for Early Modern Cultural Studies
+title: The Mystery of Matter
+abstract: The Mystery of Matter Erica Da Costa (bio) Vital Matters: Eighteenth-Century Views of Conception, Life, and Death. Ed. Helen Deutsch and Mary Terrall Toronto: University of Toronto Press in association with UCLA Center for Seventeenth- and Eighteenth-Century Studies and the William Andrews Clark Memorial Library, 2012. 333 pages. $70.00. The larger question framing Helen Deutsch and Mary Terrall's Vital Matters: Eighteenth-Century Views of Conception, Life, and Death is this: is it possible to historicize matter itself? This problem is a stirring one in our own era marked by the upheaval of conceptions of the nature of matter and its correlate, space-time, including the puzzles of observer-influence, of dark matter, and of string theory. The history of physics, however, is to be distinguished from what this book is designed to consider: the history of matter, meaning the study of the quality of temporality found in the object itself rather than the history of the development of a discipline. In the introduction, Deutsch and Terrall position their primary inquiry in relation to the immaterialism of George Berkeley, whose radical claim was that matter did not fundamentally exist. Sam

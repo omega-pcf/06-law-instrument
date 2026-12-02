@@ -1,0 +1,188 @@
+{
+ "ronda": 2,
+ "fecha": "2026-10-30",
+ "fuente_candidatos": "sintagmas >=3 docs en título, resumen y palabras clave de los registros R de la ronda 1; filtro: nombra un objeto del género matemático, no cubierto por las semillas, no genérico ni técnico de la física",
+ "excluidos": "cubiertos (multiple zeta values, Selberg zeta, mock/Siegel modular forms, higher category theory, noncommutative torus, random matrix ensembles); genéricos o técnicos (special values, heat kernel, black hole entropy, Fourier coefficients, spin foam, topological field theory, double scaling limit)",
+ "candidatos": {
+  "automorfas_langlands|Eisenstein series": {
+   "incremento_revista": 35,
+   "n": 20,
+   "R": 16,
+   "T": 4,
+   "N": 0,
+   "R_est": 28,
+   "retenido": true,
+   "T_ids": [
+    "W1998284926",
+    "W4313680050",
+    "W1973863214",
+    "W2773181804"
+   ],
+   "N_ids": []
+  },
+  "automorfas_langlands|theta functions": {
+   "incremento_revista": 36,
+   "n": 20,
+   "R": 14,
+   "T": 5,
+   "N": 1,
+   "R_est": 25,
+   "retenido": true,
+   "T_ids": [
+    "W2080677132",
+    "W2086509710",
+    "W2079930485",
+    "W2269666171",
+    "W2149954766"
+   ],
+   "N_ids": [
+    "W2266098907"
+   ]
+  },
+  "automorfas_langlands|elliptic genus": {
+   "incremento_revista": 51,
+   "n": 20,
+   "R": 14,
+   "T": 6,
+   "N": 0,
+   "R_est": 36,
+   "retenido": true,
+   "T_ids": [
+    "W2950691641",
+    "W3177495511",
+    "W4230279483",
+    "W4360980742",
+    "W2751919849",
+    "W4205877693"
+   ],
+   "N_ids": []
+  },
+  "gnc_F1|spectral triples": {
+   "incremento_revista": 10,
+   "n": 10,
+   "R": 10,
+   "T": 0,
+   "N": 0,
+   "R_est": 10,
+   "retenido": true,
+   "T_ids": [],
+   "N_ids": []
+  },
+  "gnc_F1|spectral triple": {
+   "incremento_revista": 11,
+   "n": 11,
+   "R": 10,
+   "T": 1,
+   "N": 0,
+   "R_est": 10,
+   "retenido": true,
+   "T_ids": [
+    "W1994852350"
+   ],
+   "N_ids": []
+  },
+  "categorias_topos|higher structures": {
+   "incremento_revista": 9,
+   "n": 9,
+   "R": 6,
+   "T": 3,
+   "N": 0,
+   "R_est": 6,
+   "retenido": true,
+   "T_ids": [
+    "W4415309391",
+    "W2136118893",
+    "W4233824978"
+   ],
+   "N_ids": []
+  },
+  "matrices_aleatorias|orthogonal polynomials": {
+   "incremento_revista": 23,
+   "n": 20,
+   "R": 10,
+   "T": 10,
+   "N": 0,
+   "R_est": 12,
+   "retenido": true,
+   "T_ids": [
+    "W2120458341",
+    "W2087868883",
+    "W2085857546",
+    "W7203840194",
+    "W1992978094",
+    "W7211947179",
+    "W2081322245",
+    "W1607916491",
+    "W2167717375",
+    "W4250818057"
+   ],
+   "N_ids": []
+  },
+  "matrices_aleatorias|matrix models": {
+   "incremento_revista": 872,
+   "n": 20,
+   "R": 17,
+   "T": 3,
+   "N": 0,
+   "R_est": 741,
+   "retenido": true,
+   "T_ids": [
+    "W3121666941",
+    "W2164229833",
+    "W2033641169"
+   ],
+   "N_ids": []
+  }
+ },
+ "saturacion": {
+  "zeta_L": {
+   "R_est_base": 82,
+   "incremento_R_est": 0,
+   "pct": 0.0,
+   "satura": true
+  },
+  "primos": {
+   "R_est_base": 20,
+   "incremento_R_est": 0,
+   "pct": 0.0,
+   "satura": true
+  },
+  "automorfas_langlands": {
+   "R_est_base": 113,
+   "incremento_R_est": 89,
+   "pct": 78.8,
+   "satura": false
+  },
+  "gnc_F1": {
+   "R_est_base": 145,
+   "incremento_R_est": 10,
+   "pct": 6.9,
+   "satura": false
+  },
+  "categorias_topos": {
+   "R_est_base": 26,
+   "incremento_R_est": 6,
+   "pct": 23.1,
+   "satura": false
+  },
+  "matrices_aleatorias": {
+   "R_est_base": 93,
+   "incremento_R_est": 753,
+   "pct": 809.7,
+   "satura": false
+  },
+  "razon_aurea": {
+   "R_est_base": 2,
+   "incremento_R_est": 0,
+   "pct": 0.0,
+   "satura": true
+  },
+  "separaciones": {
+   "R_est_base": 7,
+   "incremento_R_est": 0,
+   "pct": 0.0,
+   "satura": true
+  }
+ },
+ "nota": "R codificado por título y resumen; «lados» asignado provisionalmente por revista (física/matemática) para el segundo codificador; motivo: el título del registro en OpenAlex. spectral triple y spectral triples se solapan: se cuenta solo el plural."
+}

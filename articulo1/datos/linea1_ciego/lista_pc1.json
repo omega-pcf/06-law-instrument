@@ -1,0 +1,13 @@
+{
+ "cadena_SUR": "(\"string theory\" OR \"quantum gravity\") AND (unification OR unified OR \"theory of everything\") AND (\"scientific representation\" OR \"representation-as\" OR \"inferential conception\" OR \"mathematical explanation\" OR \"explanatory indispensability\" OR \"mathematical models\" OR idealization OR \"mathematical structure\" OR \"applicability of mathematics\" OR \"unreasonable effectiveness\" OR \"mathematical representation\" OR \"physical mathematics\" OR \"role of mathematics\" OR \"mathematics and physics\" OR \"language of physics\" OR Wigner OR \"mathematical formalism\" OR \"physical interpretation\" OR \"mathematical description\" OR \"formal structure\")",
+ "muestras": [
+  {
+   "nombre": "pc1_n20",
+   "params": "sample=20&seed=7&per_page=20"
+  },
+  {
+   "nombre": "top25_citados",
+   "params": "sort=cited_by_count:desc&per_page=25"
+  }
+ ]
+}

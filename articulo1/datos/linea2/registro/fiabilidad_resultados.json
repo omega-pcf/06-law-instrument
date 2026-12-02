@@ -1,0 +1,29 @@
+{
+ "muestras": {
+  "n": 317,
+  "acuerdo_clase": 0.833,
+  "alfa_clase": 0.685,
+  "alfa_R_vs_noR": 0.7,
+  "n_ambos_R": 99,
+  "alfa_lados": 0.584,
+  "alfa_uso": 0.658
+ },
+ "recod_S": {
+  "n": 100,
+  "acuerdo_clase": 0.97,
+  "alfa_clase": 0.947,
+  "alfa_R_vs_noR": 0.938,
+  "n_ambos_R": 38,
+  "alfa_lados": 0.561,
+  "alfa_uso": 0.609
+ },
+ "todos": {
+  "n": 417,
+  "acuerdo_clase": 0.866,
+  "alfa_clase": 0.751,
+  "alfa_R_vs_noR": 0.757,
+  "n_ambos_R": 137,
+  "alfa_lados": 0.577,
+  "alfa_uso": 0.686
+ }
+}

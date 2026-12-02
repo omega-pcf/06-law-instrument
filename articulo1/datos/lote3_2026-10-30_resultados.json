@@ -1,0 +1,2251 @@
+{
+ "fecha": "2026-10-30",
+ "fuente": "API de OpenAlex, sin clave",
+ "definiciones_finales": {
+  "metodologica": "(falsifiability OR falsifiable OR testability OR \"non-empirical\" OR \"scientific method\" OR Popper OR Kuhn OR Lakatos OR \"theory choice\" OR naturalness OR beauty OR elegance)",
+  "ontologica": "(ontology OR ontological OR \"background independence\" OR \"problem of time\" OR \"hole argument\" OR substantivalism OR \"spacetime functionalism\" OR \"physical reality\" OR ontic OR \"many worlds\" OR multiverse OR \"measurement problem\" OR \"emergent spacetime\")",
+  "metafisica": "(metaphysics OR metaphysical OR \"a priori\" OR Kant OR Kantian OR \"symmetry principle\" OR \"self-reference\" OR undecidable OR \"logical consistency\")",
+  "epistemologica": "(epistemology OR epistemological OR epistemic OR underdetermination OR \"theory assessment\")",
+  "representacional": "(\"mathematical structure\" OR \"applicability of mathematics\" OR \"unreasonable effectiveness\" OR \"mathematical representation\" OR \"physical mathematics\" OR \"role of mathematics\" OR \"mathematics and physics\" OR \"language of physics\" OR Wigner)",
+  "formativa": "(\"history of physics\" OR \"sociology of science\" OR \"physics education\" OR curriculum OR textbook OR \"scientific community\" OR \"peer review\")",
+  "seleccion_vacio": "(landscape OR anthropic OR multiverse OR \"vacuum selection\" OR swampland)"
+ },
+ "ronda3": {
+  "metodologica": "(\"empirical adequacy\" OR \"predictive power\" OR \"theory appraisal\" OR verificationism)",
+  "ontologica": "(\"ontological status\" OR fundamentality OR \"spacetime ontology\" OR \"wave function realism\")",
+  "metafisica": "(transcendental OR \"conditions of possibility\" OR \"metaphysical foundations\")",
+  "epistemologica": "(\"theoretical virtues\" OR \"scientific realism\" OR \"inference to the best explanation\")",
+  "representacional": "(\"mathematical formalism\" OR \"physical interpretation\" OR \"mathematical description\" OR \"formal structure\")",
+  "formativa": "(\"history of science\" OR \"philosophy of science\" OR \"physics community\")",
+  "seleccion_vacio": "(vacua OR \"string landscape\" OR \"anthropic principle\" OR \"flux compactification\")"
+ },
+ "consultas": [
+  {
+   "etiqueta": "final metodologica revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28falsifiability%20OR%20falsifiable%20OR%20testability%20OR%20%22non-empirical%22%20OR%20%22scientific%20method%22%20OR%20Popper%20OR%20Kuhn%20OR%20Lakatos%20OR%20%22theory%20choice%22%20OR%20naturalness%20OR%20beauty%20OR%20elegance%29&per_page=1&select=id",
+   "total": 1876
+  },
+  {
+   "etiqueta": "final metodologica todos",
+   "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28falsifiability%20OR%20falsifiable%20OR%20testability%20OR%20%22non-empirical%22%20OR%20%22scientific%20method%22%20OR%20Popper%20OR%20Kuhn%20OR%20Lakatos%20OR%20%22theory%20choice%22%20OR%20naturalness%20OR%20beauty%20OR%20elegance%29&per_page=1&select=id",
+   "total": 6563
+  },
+  {
+   "etiqueta": "final metodologica serie",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28falsifiability%20OR%20falsifiable%20OR%20testability%20OR%20%22non-empirical%22%20OR%20%22scientific%20method%22%20OR%20Popper%20OR%20Kuhn%20OR%20Lakatos%20OR%20%22theory%20choice%22%20OR%20naturalness%20OR%20beauty%20OR%20elegance%29&group_by=publication_year",
+   "total": 1876,
+   "grupos": [
+    {
+     "key": "2025",
+     "count": 183
+    },
+    {
+     "key": "2026",
+     "count": 151
+    },
+    {
+     "key": "2024",
+     "count": 98
+    },
+    {
+     "key": "2023",
+     "count": 91
+    },
+    {
+     "key": "2017",
+     "count": 80
+    },
+    {
+     "key": "2021",
+     "count": 79
+    },
+    {
+     "key": "2020",
+     "count": 77
+    },
+    {
+     "key": "2018",
+     "count": 76
+    },
+    {
+     "key": "2019",
+     "count": 74
+    },
+    {
+     "key": "2022",
+     "count": 64
+    },
+    {
+     "key": "2014",
+     "count": 63
+    },
+    {
+     "key": "2009",
+     "count": 62
+    },
+    {
+     "key": "2012",
+     "count": 60
+    },
+    {
+     "key": "2005",
+     "count": 56
+    },
+    {
+     "key": "2007",
+     "count": 56
+    },
+    {
+     "key": "2016",
+     "count": 55
+    },
+    {
+     "key": "2008",
+     "count": 53
+    },
+    {
+     "key": "2015",
+     "count": 52
+    },
+    {
+     "key": "2011",
+     "count": 51
+    },
+    {
+     "key": "2013",
+     "count": 47
+    },
+    {
+     "key": "2010",
+     "count": 46
+    },
+    {
+     "key": "2006",
+     "count": 45
+    },
+    {
+     "key": "2004",
+     "count": 40
+    },
+    {
+     "key": "2003",
+     "count": 34
+    },
+    {
+     "key": "2000",
+     "count": 30
+    },
+    {
+     "key": "1999",
+     "count": 23
+    },
+    {
+     "key": "2001",
+     "count": 22
+    },
+    {
+     "key": "1998",
+     "count": 20
+    },
+    {
+     "key": "2002",
+     "count": 20
+    },
+    {
+     "key": "1996",
+     "count": 10
+    },
+    {
+     "key": "1997",
+     "count": 9
+    },
+    {
+     "key": "1992",
+     "count": 8
+    },
+    {
+     "key": "1994",
+     "count": 7
+    },
+    {
+     "key": "1995",
+     "count": 7
+    },
+    {
+     "key": "1991",
+     "count": 6
+    },
+    {
+     "key": "1990",
+     "count": 5
+    },
+    {
+     "key": "1986",
+     "count": 3
+    },
+    {
+     "key": "1989",
+     "count": 3
+    },
+    {
+     "key": "1993",
+     "count": 3
+    },
+    {
+     "key": "1981",
+     "count": 2
+    },
+    {
+     "key": "1988",
+     "count": 2
+    },
+    {
+     "key": "1959",
+     "count": 1
+    },
+    {
+     "key": "1967",
+     "count": 1
+    },
+    {
+     "key": "1985",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "etiqueta": "saturacion metodologica incremento revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22empirical%20adequacy%22%20OR%20%22predictive%20power%22%20OR%20%22theory%20appraisal%22%20OR%20verificationism%29%20AND%20NOT%20%28falsifiability%20OR%20falsifiable%20OR%20testability%20OR%20%22non-empirical%22%20OR%20%22scientific%20method%22%20OR%20Popper%20OR%20Kuhn%20OR%20Lakatos%20OR%20%22theory%20choice%22%20OR%20naturalness%20OR%20beauty%20OR%20elegance%29&per_page=1&select=id",
+   "total": 23
+  },
+  {
+   "etiqueta": "saturacion metodologica incremento muestra",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22empirical%20adequacy%22%20OR%20%22predictive%20power%22%20OR%20%22theory%20appraisal%22%20OR%20verificationism%29%20AND%20NOT%20%28falsifiability%20OR%20falsifiable%20OR%20testability%20OR%20%22non-empirical%22%20OR%20%22scientific%20method%22%20OR%20Popper%20OR%20Kuhn%20OR%20Lakatos%20OR%20%22theory%20choice%22%20OR%20naturalness%20OR%20beauty%20OR%20elegance%29&sample=20&seed=7&per_page=20&select=title,publication_year",
+   "total": 20,
+   "registros": [
+    {
+     "title": "FERMIONIC SUBSPACES OF THE BOSONIC STRING",
+     "publication_year": 2004
+    },
+    {
+     "title": "LOOKING BACK IN TIME BEYOND THE BIG BANG",
+     "publication_year": 1999
+    },
+    {
+     "title": "Predictive power of grand unification from quantum gravity",
+     "publication_year": 2020
+    },
+    {
+     "title": "Eclectic flavor scheme from ten-dimensional string theory – I. Basic results",
+     "publication_year": 2020
+    },
+    {
+     "title": "Fermionic subspaces of the bosonic string",
+     "publication_year": 2003
+    },
+    {
+     "title": "Derivation of Multiverse from Universal Wave Function Interpretation of String Theory",
+     "publication_year": 2017
+    },
+    {
+     "title": "On the quantum origin of the seeds of cosmic structure",
+     "publication_year": 2006
+    },
+    {
+     "title": "Next Step in Gravity and Cosmology: Fundamental Theory or Data-Driven Models?",
+     "publication_year": 2020
+    },
+    {
+     "title": "Asymptotically Safe Gravity-Fermion Systems on Curved Backgrounds",
+     "publication_year": 2021
+    },
+    {
+     "title": "Landscape of polymer quantum cosmology",
+     "publication_year": 2023
+    },
+    {
+     "title": "On Characterizing the Quantum Geometry Underlying Asymptotic Safety",
+     "publication_year": 2020
+    },
+    {
+     "title": "What can we do with string theory?",
+     "publication_year": 1994
+    },
+    {
+     "title": "Potential fate of local model building",
+     "publication_year": 2011
+    },
+    {
+     "title": "Remarks on the origin of almost-Gaussian scaling in asymptotically safe quantum gravity",
+     "publication_year": 2024
+    },
+    {
+     "title": "Calculable nonrenormalizable terms in string theory: A guide for the practitioner",
+     "publication_year": 1991
+    },
+    {
+     "title": "Nonperturbative quantum gravity in Fock representations",
+     "publication_year": 2024
+    },
+    {
+     "title": "Scales and Hierachies in Asymptotically Safe Quantum Gravity: A Review",
+     "publication_year": 2019
+    },
+    {
+     "title": "The statistics of string/M theory vacua",
+     "publication_year": 2003
+    },
+    {
+     "title": "Gravity in the quantum lab",
+     "publication_year": 2017
+    },
+    {
+     "title": "Derivation of Complex Phenomena from a Unified Theory Based on the Holographic Principle",
+     "publication_year": 2026
+    }
+   ]
+  },
+  {
+   "etiqueta": "final ontologica revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28ontology%20OR%20ontological%20OR%20%22background%20independence%22%20OR%20%22problem%20of%20time%22%20OR%20%22hole%20argument%22%20OR%20substantivalism%20OR%20%22spacetime%20functionalism%22%20OR%20%22physical%20reality%22%20OR%20ontic%20OR%20%22many%20worlds%22%20OR%20multiverse%20OR%20%22measurement%20problem%22%20OR%20%22emergent%20spacetime%22%29&per_page=1&select=id",
+   "total": 571
+  },
+  {
+   "etiqueta": "final ontologica todos",
+   "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28ontology%20OR%20ontological%20OR%20%22background%20independence%22%20OR%20%22problem%20of%20time%22%20OR%20%22hole%20argument%22%20OR%20substantivalism%20OR%20%22spacetime%20functionalism%22%20OR%20%22physical%20reality%22%20OR%20ontic%20OR%20%22many%20worlds%22%20OR%20multiverse%20OR%20%22measurement%20problem%22%20OR%20%22emergent%20spacetime%22%29&per_page=1&select=id",
+   "total": 3236
+  },
+  {
+   "etiqueta": "final ontologica serie",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28ontology%20OR%20ontological%20OR%20%22background%20independence%22%20OR%20%22problem%20of%20time%22%20OR%20%22hole%20argument%22%20OR%20substantivalism%20OR%20%22spacetime%20functionalism%22%20OR%20%22physical%20reality%22%20OR%20ontic%20OR%20%22many%20worlds%22%20OR%20multiverse%20OR%20%22measurement%20problem%22%20OR%20%22emergent%20spacetime%22%29&group_by=publication_year",
+   "total": 571,
+   "grupos": [
+    {
+     "key": "2025",
+     "count": 53
+    },
+    {
+     "key": "2026",
+     "count": 51
+    },
+    {
+     "key": "2024",
+     "count": 41
+    },
+    {
+     "key": "2020",
+     "count": 39
+    },
+    {
+     "key": "2023",
+     "count": 29
+    },
+    {
+     "key": "2019",
+     "count": 27
+    },
+    {
+     "key": "2022",
+     "count": 27
+    },
+    {
+     "key": "2015",
+     "count": 25
+    },
+    {
+     "key": "2021",
+     "count": 24
+    },
+    {
+     "key": "2009",
+     "count": 22
+    },
+    {
+     "key": "2012",
+     "count": 19
+    },
+    {
+     "key": "2014",
+     "count": 19
+    },
+    {
+     "key": "2013",
+     "count": 18
+    },
+    {
+     "key": "2016",
+     "count": 18
+    },
+    {
+     "key": "2018",
+     "count": 18
+    },
+    {
+     "key": "2006",
+     "count": 17
+    },
+    {
+     "key": "2007",
+     "count": 14
+    },
+    {
+     "key": "2011",
+     "count": 14
+    },
+    {
+     "key": "2017",
+     "count": 13
+    },
+    {
+     "key": "2004",
+     "count": 11
+    },
+    {
+     "key": "2008",
+     "count": 10
+    },
+    {
+     "key": "2010",
+     "count": 10
+    },
+    {
+     "key": "2005",
+     "count": 9
+    },
+    {
+     "key": "1994",
+     "count": 5
+    },
+    {
+     "key": "1995",
+     "count": 5
+    },
+    {
+     "key": "1996",
+     "count": 5
+    },
+    {
+     "key": "1997",
+     "count": 5
+    },
+    {
+     "key": "2000",
+     "count": 4
+    },
+    {
+     "key": "2001",
+     "count": 4
+    },
+    {
+     "key": "2003",
+     "count": 4
+    },
+    {
+     "key": "1998",
+     "count": 3
+    },
+    {
+     "key": "1991",
+     "count": 2
+    },
+    {
+     "key": "2002",
+     "count": 2
+    },
+    {
+     "key": "1986",
+     "count": 1
+    },
+    {
+     "key": "1990",
+     "count": 1
+    },
+    {
+     "key": "1993",
+     "count": 1
+    },
+    {
+     "key": "1999",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "etiqueta": "saturacion ontologica incremento revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22ontological%20status%22%20OR%20fundamentality%20OR%20%22spacetime%20ontology%22%20OR%20%22wave%20function%20realism%22%29%20AND%20NOT%20%28ontology%20OR%20ontological%20OR%20%22background%20independence%22%20OR%20%22problem%20of%20time%22%20OR%20%22hole%20argument%22%20OR%20substantivalism%20OR%20%22spacetime%20functionalism%22%20OR%20%22physical%20reality%22%20OR%20ontic%20OR%20%22many%20worlds%22%20OR%20multiverse%20OR%20%22measurement%20problem%22%20OR%20%22emergent%20spacetime%22%29&per_page=1&select=id",
+   "total": 2080
+  },
+  {
+   "etiqueta": "saturacion ontologica incremento muestra",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22ontological%20status%22%20OR%20fundamentality%20OR%20%22spacetime%20ontology%22%20OR%20%22wave%20function%20realism%22%29%20AND%20NOT%20%28ontology%20OR%20ontological%20OR%20%22background%20independence%22%20OR%20%22problem%20of%20time%22%20OR%20%22hole%20argument%22%20OR%20substantivalism%20OR%20%22spacetime%20functionalism%22%20OR%20%22physical%20reality%22%20OR%20ontic%20OR%20%22many%20worlds%22%20OR%20multiverse%20OR%20%22measurement%20problem%22%20OR%20%22emergent%20spacetime%22%29&sample=20&seed=7&per_page=20&select=title,publication_year",
+   "total": 20,
+   "registros": [
+    {
+     "title": "Maximal green sequences for string algebras",
+     "publication_year": 2022
+    },
+    {
+     "title": "String Theory",
+     "publication_year": 2007
+    },
+    {
+     "title": "Yoga Sutra and World Peace",
+     "publication_year": 2018
+    },
+    {
+     "title": "Where are the black-hole entropy degrees of freedom?",
+     "publication_year": 2007
+    },
+    {
+     "title": "Baryogenesis from gravitational decay of TeV particles in theories with low scale gravity",
+     "publication_year": 2007
+    },
+    {
+     "title": "CATEGORICAL FOUNDATION OF QUANTUM MECHANICS AND STRING THEORY",
+     "publication_year": 2009
+    },
+    {
+     "title": "Dannie Heineman Prize for Mathematical Physics: Fundamental Lessons From String Theory",
+     "publication_year": 2016
+    },
+    {
+     "title": "Why the Road to Unification Likely Goes through Krogdahl’s Relativity",
+     "publication_year": 2017
+    },
+    {
+     "title": "Dynamical string tension in string theory with spacetime Weyl invariance",
+     "publication_year": 2014
+    },
+    {
+     "title": "The Cosmological Constant From Planckian Fluctuations and the Averaging Procedure",
+     "publication_year": 2019
+    },
+    {
+     "title": "Neutrinos, ultra-high-energy cosmic rays and fundamental physics",
+     "publication_year": 2001
+    },
+    {
+     "title": "Heterotic matrix string theory",
+     "publication_year": 1997
+    },
+    {
+     "title": "Entanglement entropy in critical phenomena and analog models of quantum gravity",
+     "publication_year": 2006
+    },
+    {
+     "title": "A fresh view on string orbifolds",
+     "publication_year": 2023
+    },
+    {
+     "title": "On the universality of string theory",
+     "publication_year": 2002
+    },
+    {
+     "title": "Infinitely Large New Dimensions",
+     "publication_year": 2000
+    },
+    {
+     "title": "On the phenomenological implications of a Pati-Salam model spontaneously broken by Higgs fields in fundamental representations",
+     "publication_year": 2025
+    },
+    {
+     "title": "Hunting Quantum Gravity with Analogs: The Case of High-Energy Particle Physics",
+     "publication_year": 2022
+    },
+    {
+     "title": "VI Mexican School on Gravitation and Mathematical Physics",
+     "publication_year": 2005
+    },
+    {
+     "title": "Unification of Fundamental Forces: Strengths and Limitations of Leading Quantum Gravity Approaches",
+     "publication_year": 2020
+    }
+   ]
+  },
+  {
+   "etiqueta": "final metafisica revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28metaphysics%20OR%20metaphysical%20OR%20%22a%20priori%22%20OR%20Kant%20OR%20Kantian%20OR%20%22symmetry%20principle%22%20OR%20%22self-reference%22%20OR%20undecidable%20OR%20%22logical%20consistency%22%29&per_page=1&select=id",
+   "total": 208
+  },
+  {
+   "etiqueta": "final metafisica todos",
+   "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28metaphysics%20OR%20metaphysical%20OR%20%22a%20priori%22%20OR%20Kant%20OR%20Kantian%20OR%20%22symmetry%20principle%22%20OR%20%22self-reference%22%20OR%20undecidable%20OR%20%22logical%20consistency%22%29&per_page=1&select=id",
+   "total": 758
+  },
+  {
+   "etiqueta": "final metafisica serie",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28metaphysics%20OR%20metaphysical%20OR%20%22a%20priori%22%20OR%20Kant%20OR%20Kantian%20OR%20%22symmetry%20principle%22%20OR%20%22self-reference%22%20OR%20undecidable%20OR%20%22logical%20consistency%22%29&group_by=publication_year",
+   "total": 208,
+   "grupos": [
+    {
+     "key": "2025",
+     "count": 22
+    },
+    {
+     "key": "2026",
+     "count": 16
+    },
+    {
+     "key": "2020",
+     "count": 15
+    },
+    {
+     "key": "2013",
+     "count": 10
+    },
+    {
+     "key": "2022",
+     "count": 10
+    },
+    {
+     "key": "2015",
+     "count": 9
+    },
+    {
+     "key": "2016",
+     "count": 9
+    },
+    {
+     "key": "2019",
+     "count": 9
+    },
+    {
+     "key": "2021",
+     "count": 9
+    },
+    {
+     "key": "2024",
+     "count": 9
+    },
+    {
+     "key": "2003",
+     "count": 8
+    },
+    {
+     "key": "2017",
+     "count": 8
+    },
+    {
+     "key": "2018",
+     "count": 8
+    },
+    {
+     "key": "2011",
+     "count": 7
+    },
+    {
+     "key": "2012",
+     "count": 7
+    },
+    {
+     "key": "2014",
+     "count": 6
+    },
+    {
+     "key": "2023",
+     "count": 6
+    },
+    {
+     "key": "2002",
+     "count": 5
+    },
+    {
+     "key": "2007",
+     "count": 5
+    },
+    {
+     "key": "2001",
+     "count": 4
+    },
+    {
+     "key": "2009",
+     "count": 4
+    },
+    {
+     "key": "2010",
+     "count": 4
+    },
+    {
+     "key": "2005",
+     "count": 3
+    },
+    {
+     "key": "2008",
+     "count": 3
+    },
+    {
+     "key": "2006",
+     "count": 2
+    },
+    {
+     "key": "1985",
+     "count": 1
+    },
+    {
+     "key": "1986",
+     "count": 1
+    },
+    {
+     "key": "1987",
+     "count": 1
+    },
+    {
+     "key": "1990",
+     "count": 1
+    },
+    {
+     "key": "1991",
+     "count": 1
+    },
+    {
+     "key": "1993",
+     "count": 1
+    },
+    {
+     "key": "1995",
+     "count": 1
+    },
+    {
+     "key": "1998",
+     "count": 1
+    },
+    {
+     "key": "1999",
+     "count": 1
+    },
+    {
+     "key": "2000",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "etiqueta": "saturacion metafisica incremento revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28transcendental%20OR%20%22conditions%20of%20possibility%22%20OR%20%22metaphysical%20foundations%22%29%20AND%20NOT%20%28metaphysics%20OR%20metaphysical%20OR%20%22a%20priori%22%20OR%20Kant%20OR%20Kantian%20OR%20%22symmetry%20principle%22%20OR%20%22self-reference%22%20OR%20undecidable%20OR%20%22logical%20consistency%22%29&per_page=1&select=id",
+   "total": 25
+  },
+  {
+   "etiqueta": "saturacion metafisica incremento muestra",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28transcendental%20OR%20%22conditions%20of%20possibility%22%20OR%20%22metaphysical%20foundations%22%29%20AND%20NOT%20%28metaphysics%20OR%20metaphysical%20OR%20%22a%20priori%22%20OR%20Kant%20OR%20Kantian%20OR%20%22symmetry%20principle%22%20OR%20%22self-reference%22%20OR%20undecidable%20OR%20%22logical%20consistency%22%29&sample=20&seed=7&per_page=20&select=title,publication_year",
+   "total": 20,
+   "registros": [
+    {
+     "title": "Yoga Sutra and World Peace",
+     "publication_year": 2018
+    },
+    {
+     "title": "Soft theorems from anomalous symmetries",
+     "publication_year": 2015
+    },
+    {
+     "title": "Backbone Exponent and Annulus Crossing Probability for Planar Percolation",
+     "publication_year": 2025
+    },
+    {
+     "title": "Computational Aspects of Three-Term Recurrence Relations",
+     "publication_year": 1967
+    },
+    {
+     "title": "Integrability and transcendentality",
+     "publication_year": 2006
+    },
+    {
+     "title": "Yang-Mills flux tube in AdS. Part II. Effective String Theory",
+     "publication_year": 2026
+    },
+    {
+     "title": "Comments on ABJM free energy on S3 at large N and perturbative expansions in M-theory and string theory",
+     "publication_year": 2023
+    },
+    {
+     "title": "On the Convergence of the 11D M-Theory Action and Ramanujan Modular Symmetries: The Geometric Origin of the Nardelli Seventh-Root TOE Operator",
+     "publication_year": 2026
+    },
+    {
+     "title": "Integrable deformations of hat c = 1 strings in flux backgrounds",
+     "publication_year": 2006
+    },
+    {
+     "title": "Новейшие аспекты методологии познания сложных саморазвивающихся систем (на материале результатов современной физики элементарных частиц)",
+     "publication_year": 2012
+    },
+    {
+     "title": "The Lorentz-Invariant Solutions of the Klein-Gordon Equation",
+     "publication_year": 1967
+    },
+    {
+     "title": "The Root of Indian Communication Theory in the Ṛig Veda: Practical Vedānta",
+     "publication_year": 2019
+    },
+    {
+     "title": "The Quantum Paradox of Truthiness: Satire, Activism, and the Postmodern Condition",
+     "publication_year": 2016
+    },
+    {
+     "title": "Coaction and double-copy properties of configuration-space integrals at genus zero",
+     "publication_year": 2021
+    },
+    {
+     "title": "Exact flux vacua, symmetries, and the structure of the landscape",
+     "publication_year": 2025
+    },
+    {
+     "title": "Why are special functions special?",
+     "publication_year": 2001
+    },
+    {
+     "title": "American physics implosion",
+     "publication_year": 2007
+    },
+    {
+     "title": "Transcendentality violation in type IIB string amplitudes",
+     "publication_year": 2020
+    },
+    {
+     "title": "A preface to the 70&70 Gravity Fest",
+     "publication_year": 2017
+    },
+    {
+     "title": "Transcendentality and crossing",
+     "publication_year": 2007
+    }
+   ]
+  },
+  {
+   "etiqueta": "final epistemologica revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28epistemology%20OR%20epistemological%20OR%20epistemic%20OR%20underdetermination%20OR%20%22theory%20assessment%22%29&per_page=1&select=id",
+   "total": 82
+  },
+  {
+   "etiqueta": "final epistemologica todos",
+   "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28epistemology%20OR%20epistemological%20OR%20epistemic%20OR%20underdetermination%20OR%20%22theory%20assessment%22%29&per_page=1&select=id",
+   "total": 445
+  },
+  {
+   "etiqueta": "final epistemologica serie",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28epistemology%20OR%20epistemological%20OR%20epistemic%20OR%20underdetermination%20OR%20%22theory%20assessment%22%29&group_by=publication_year",
+   "total": 82,
+   "grupos": [
+    {
+     "key": "2026",
+     "count": 8
+    },
+    {
+     "key": "2018",
+     "count": 7
+    },
+    {
+     "key": "2020",
+     "count": 7
+    },
+    {
+     "key": "2025",
+     "count": 7
+    },
+    {
+     "key": "2015",
+     "count": 6
+    },
+    {
+     "key": "2024",
+     "count": 6
+    },
+    {
+     "key": "2013",
+     "count": 5
+    },
+    {
+     "key": "2022",
+     "count": 4
+    },
+    {
+     "key": "2006",
+     "count": 3
+    },
+    {
+     "key": "2008",
+     "count": 3
+    },
+    {
+     "key": "2011",
+     "count": 3
+    },
+    {
+     "key": "2019",
+     "count": 3
+    },
+    {
+     "key": "2003",
+     "count": 2
+    },
+    {
+     "key": "2009",
+     "count": 2
+    },
+    {
+     "key": "2010",
+     "count": 2
+    },
+    {
+     "key": "2016",
+     "count": 2
+    },
+    {
+     "key": "2021",
+     "count": 2
+    },
+    {
+     "key": "2023",
+     "count": 2
+    },
+    {
+     "key": "1986",
+     "count": 1
+    },
+    {
+     "key": "1992",
+     "count": 1
+    },
+    {
+     "key": "1998",
+     "count": 1
+    },
+    {
+     "key": "2001",
+     "count": 1
+    },
+    {
+     "key": "2005",
+     "count": 1
+    },
+    {
+     "key": "2007",
+     "count": 1
+    },
+    {
+     "key": "2012",
+     "count": 1
+    },
+    {
+     "key": "2014",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "etiqueta": "saturacion epistemologica incremento revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22theoretical%20virtues%22%20OR%20%22scientific%20realism%22%20OR%20%22inference%20to%20the%20best%20explanation%22%29%20AND%20NOT%20%28epistemology%20OR%20epistemological%20OR%20epistemic%20OR%20underdetermination%20OR%20%22theory%20assessment%22%29&per_page=1&select=id",
+   "total": 1
+  },
+  {
+   "etiqueta": "saturacion epistemologica incremento muestra",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22theoretical%20virtues%22%20OR%20%22scientific%20realism%22%20OR%20%22inference%20to%20the%20best%20explanation%22%29%20AND%20NOT%20%28epistemology%20OR%20epistemological%20OR%20epistemic%20OR%20underdetermination%20OR%20%22theory%20assessment%22%29&sample=20&seed=7&per_page=20&select=title,publication_year",
+   "total": 1,
+   "registros": [
+    {
+     "title": "New books",
+     "publication_year": 2017
+    }
+   ]
+  },
+  {
+   "etiqueta": "final representacional revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22mathematical%20structure%22%20OR%20%22applicability%20of%20mathematics%22%20OR%20%22unreasonable%20effectiveness%22%20OR%20%22mathematical%20representation%22%20OR%20%22physical%20mathematics%22%20OR%20%22role%20of%20mathematics%22%20OR%20%22mathematics%20and%20physics%22%20OR%20%22language%20of%20physics%22%20OR%20Wigner%29&per_page=1&select=id",
+   "total": 166
+  },
+  {
+   "etiqueta": "final representacional todos",
+   "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22mathematical%20structure%22%20OR%20%22applicability%20of%20mathematics%22%20OR%20%22unreasonable%20effectiveness%22%20OR%20%22mathematical%20representation%22%20OR%20%22physical%20mathematics%22%20OR%20%22role%20of%20mathematics%22%20OR%20%22mathematics%20and%20physics%22%20OR%20%22language%20of%20physics%22%20OR%20Wigner%29&per_page=1&select=id",
+   "total": 709
+  },
+  {
+   "etiqueta": "final representacional serie",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22mathematical%20structure%22%20OR%20%22applicability%20of%20mathematics%22%20OR%20%22unreasonable%20effectiveness%22%20OR%20%22mathematical%20representation%22%20OR%20%22physical%20mathematics%22%20OR%20%22role%20of%20mathematics%22%20OR%20%22mathematics%20and%20physics%22%20OR%20%22language%20of%20physics%22%20OR%20Wigner%29&group_by=publication_year",
+   "total": 167,
+   "grupos": [
+    {
+     "key": "2022",
+     "count": 14
+    },
+    {
+     "key": "2014",
+     "count": 11
+    },
+    {
+     "key": "2026",
+     "count": 9
+    },
+    {
+     "key": "2008",
+     "count": 8
+    },
+    {
+     "key": "2025",
+     "count": 8
+    },
+    {
+     "key": "2003",
+     "count": 7
+    },
+    {
+     "key": "2005",
+     "count": 7
+    },
+    {
+     "key": "2021",
+     "count": 7
+    },
+    {
+     "key": "2023",
+     "count": 7
+    },
+    {
+     "key": "2013",
+     "count": 6
+    },
+    {
+     "key": "2024",
+     "count": 6
+    },
+    {
+     "key": "1997",
+     "count": 5
+    },
+    {
+     "key": "2009",
+     "count": 5
+    },
+    {
+     "key": "2011",
+     "count": 5
+    },
+    {
+     "key": "2012",
+     "count": 5
+    },
+    {
+     "key": "2015",
+     "count": 5
+    },
+    {
+     "key": "2006",
+     "count": 4
+    },
+    {
+     "key": "2017",
+     "count": 4
+    },
+    {
+     "key": "2018",
+     "count": 4
+    },
+    {
+     "key": "2019",
+     "count": 4
+    },
+    {
+     "key": "2020",
+     "count": 4
+    },
+    {
+     "key": "1994",
+     "count": 3
+    },
+    {
+     "key": "2002",
+     "count": 3
+    },
+    {
+     "key": "2004",
+     "count": 3
+    },
+    {
+     "key": "2007",
+     "count": 3
+    },
+    {
+     "key": "1989",
+     "count": 2
+    },
+    {
+     "key": "1995",
+     "count": 2
+    },
+    {
+     "key": "1996",
+     "count": 2
+    },
+    {
+     "key": "1999",
+     "count": 2
+    },
+    {
+     "key": "2001",
+     "count": 2
+    },
+    {
+     "key": "2016",
+     "count": 2
+    },
+    {
+     "key": "1969",
+     "count": 1
+    },
+    {
+     "key": "1986",
+     "count": 1
+    },
+    {
+     "key": "1987",
+     "count": 1
+    },
+    {
+     "key": "1992",
+     "count": 1
+    },
+    {
+     "key": "1993",
+     "count": 1
+    },
+    {
+     "key": "1998",
+     "count": 1
+    },
+    {
+     "key": "2000",
+     "count": 1
+    },
+    {
+     "key": "2010",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "etiqueta": "saturacion representacional incremento revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22mathematical%20formalism%22%20OR%20%22physical%20interpretation%22%20OR%20%22mathematical%20description%22%20OR%20%22formal%20structure%22%29%20AND%20NOT%20%28%22mathematical%20structure%22%20OR%20%22applicability%20of%20mathematics%22%20OR%20%22unreasonable%20effectiveness%22%20OR%20%22mathematical%20representation%22%20OR%20%22physical%20mathematics%22%20OR%20%22role%20of%20mathematics%22%20OR%20%22mathematics%20and%20physics%22%20OR%20%22language%20of%20physics%22%20OR%20Wigner%29&per_page=1&select=id",
+   "total": 146
+  },
+  {
+   "etiqueta": "saturacion representacional incremento muestra",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22mathematical%20formalism%22%20OR%20%22physical%20interpretation%22%20OR%20%22mathematical%20description%22%20OR%20%22formal%20structure%22%29%20AND%20NOT%20%28%22mathematical%20structure%22%20OR%20%22applicability%20of%20mathematics%22%20OR%20%22unreasonable%20effectiveness%22%20OR%20%22mathematical%20representation%22%20OR%20%22physical%20mathematics%22%20OR%20%22role%20of%20mathematics%22%20OR%20%22mathematics%20and%20physics%22%20OR%20%22language%20of%20physics%22%20OR%20Wigner%29&sample=20&seed=7&per_page=20&select=title,publication_year",
+   "total": 20,
+   "registros": [
+    {
+     "title": "Quantum gravity at spatial infinity?",
+     "publication_year": 1989
+    },
+    {
+     "title": "Twist quantization of string andBfield background",
+     "publication_year": 2009
+    },
+    {
+     "title": "BPS algebras, genus zero and the heterotic Monster",
+     "publication_year": 2017
+    },
+    {
+     "title": "Switching Internal Times and a New Perspective on the ‘Wave Function of the Universe’",
+     "publication_year": 2019
+    },
+    {
+     "title": "Dyonic black hole degeneracies in $$ \\mathcal{N} $$ = 4 string theory from Dabholkar-Harvey degeneracies",
+     "publication_year": 2020
+    },
+    {
+     "title": "FIRST-ORDER QUANTUM-GRAVITATIONAL CORRECTION TO FRIEDMANNIAN COSMOLOGY FROM COVARIANT, HOLOMORPHIC SPINFOAM COSMOLOGY",
+     "publication_year": 2013
+    },
+    {
+     "title": "The universe is not a lie, but actually an Hopf, algebra",
+     "publication_year": 2025
+    },
+    {
+     "title": "Ultraviolet dimensional reduction of spacetime with zero-point length",
+     "publication_year": 2022
+    },
+    {
+     "title": "A physical interpretation of gravitational instantons",
+     "publication_year": 1989
+    },
+    {
+     "title": "An introduction to gauge-gravity duality and its application in condensed matter",
+     "publication_year": 2013
+    },
+    {
+     "title": "String theory in a nutshell, 2nd edition",
+     "publication_year": 2021
+    },
+    {
+     "title": "The weaving of curved geometries",
+     "publication_year": 1993
+    },
+    {
+     "title": "On gravitational defects, particles and strings",
+     "publication_year": 2008
+    },
+    {
+     "title": "Confining properties of Abelian-projected theories",
+     "publication_year": 2000
+    },
+    {
+     "title": "On Einstein–Born–Infeld conformally invariant theory",
+     "publication_year": 2023
+    },
+    {
+     "title": "A loop representation for the quantum Maxwell field",
+     "publication_year": 1992
+    },
+    {
+     "title": "Quantum geometry and microscopic black hole entropy",
+     "publication_year": 2006
+    },
+    {
+     "title": "Knots and gravity",
+     "publication_year": 1999
+    },
+    {
+     "title": "Parametrized post-Newtonian expansion of Chern-Simons gravity",
+     "publication_year": 2007
+    },
+    {
+     "title": "Geometric tachyon to universal open string tachyon",
+     "publication_year": 2007
+    }
+   ]
+  },
+  {
+   "etiqueta": "final formativa revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22history%20of%20physics%22%20OR%20%22sociology%20of%20science%22%20OR%20%22physics%20education%22%20OR%20curriculum%20OR%20textbook%20OR%20%22scientific%20community%22%20OR%20%22peer%20review%22%29&per_page=1&select=id",
+   "total": 105
+  },
+  {
+   "etiqueta": "final formativa todos",
+   "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22history%20of%20physics%22%20OR%20%22sociology%20of%20science%22%20OR%20%22physics%20education%22%20OR%20curriculum%20OR%20textbook%20OR%20%22scientific%20community%22%20OR%20%22peer%20review%22%29&per_page=1&select=id",
+   "total": 433
+  },
+  {
+   "etiqueta": "final formativa serie",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22history%20of%20physics%22%20OR%20%22sociology%20of%20science%22%20OR%20%22physics%20education%22%20OR%20curriculum%20OR%20textbook%20OR%20%22scientific%20community%22%20OR%20%22peer%20review%22%29&group_by=publication_year",
+   "total": 103,
+   "grupos": [
+    {
+     "key": "2007",
+     "count": 8
+    },
+    {
+     "key": "2011",
+     "count": 7
+    },
+    {
+     "key": "2010",
+     "count": 6
+    },
+    {
+     "key": "2025",
+     "count": 6
+    },
+    {
+     "key": "2006",
+     "count": 5
+    },
+    {
+     "key": "2001",
+     "count": 4
+    },
+    {
+     "key": "2005",
+     "count": 4
+    },
+    {
+     "key": "2008",
+     "count": 4
+    },
+    {
+     "key": "2016",
+     "count": 4
+    },
+    {
+     "key": "2018",
+     "count": 4
+    },
+    {
+     "key": "2021",
+     "count": 4
+    },
+    {
+     "key": "2023",
+     "count": 4
+    },
+    {
+     "key": "2024",
+     "count": 4
+    },
+    {
+     "key": "1989",
+     "count": 3
+    },
+    {
+     "key": "2002",
+     "count": 3
+    },
+    {
+     "key": "2009",
+     "count": 3
+    },
+    {
+     "key": "2013",
+     "count": 3
+    },
+    {
+     "key": "2022",
+     "count": 3
+    },
+    {
+     "key": "1988",
+     "count": 2
+    },
+    {
+     "key": "1995",
+     "count": 2
+    },
+    {
+     "key": "1996",
+     "count": 2
+    },
+    {
+     "key": "2004",
+     "count": 2
+    },
+    {
+     "key": "2012",
+     "count": 2
+    },
+    {
+     "key": "2017",
+     "count": 2
+    },
+    {
+     "key": "1962",
+     "count": 1
+    },
+    {
+     "key": "1983",
+     "count": 1
+    },
+    {
+     "key": "1994",
+     "count": 1
+    },
+    {
+     "key": "1997",
+     "count": 1
+    },
+    {
+     "key": "1998",
+     "count": 1
+    },
+    {
+     "key": "1999",
+     "count": 1
+    },
+    {
+     "key": "2003",
+     "count": 1
+    },
+    {
+     "key": "2014",
+     "count": 1
+    },
+    {
+     "key": "2015",
+     "count": 1
+    },
+    {
+     "key": "2019",
+     "count": 1
+    },
+    {
+     "key": "2020",
+     "count": 1
+    },
+    {
+     "key": "2026",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "etiqueta": "saturacion formativa incremento revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22history%20of%20science%22%20OR%20%22philosophy%20of%20science%22%20OR%20%22physics%20community%22%29%20AND%20NOT%20%28%22history%20of%20physics%22%20OR%20%22sociology%20of%20science%22%20OR%20%22physics%20education%22%20OR%20curriculum%20OR%20textbook%20OR%20%22scientific%20community%22%20OR%20%22peer%20review%22%29&per_page=1&select=id",
+   "total": 61
+  },
+  {
+   "etiqueta": "saturacion formativa incremento muestra",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22history%20of%20science%22%20OR%20%22philosophy%20of%20science%22%20OR%20%22physics%20community%22%29%20AND%20NOT%20%28%22history%20of%20physics%22%20OR%20%22sociology%20of%20science%22%20OR%20%22physics%20education%22%20OR%20curriculum%20OR%20textbook%20OR%20%22scientific%20community%22%20OR%20%22peer%20review%22%29&sample=20&seed=7&per_page=20&select=title,publication_year",
+   "total": 20,
+   "registros": [
+    {
+     "title": "Philosophical Analysis About String Theory",
+     "publication_year": 2011
+    },
+    {
+     "title": "The Quantum Universe",
+     "publication_year": 2007
+    },
+    {
+     "title": "Focus on Spacetime 100 Years Later",
+     "publication_year": 2005
+    },
+    {
+     "title": "What Is Time in Some Modern Physics Theories: Interpretation Problems",
+     "publication_year": 2016
+    },
+    {
+     "title": "FeynGrav 3.0",
+     "publication_year": 2025
+    },
+    {
+     "title": "First Mediterranean Conference on Classical and Quantum Gravity (MCCQG 2009)",
+     "publication_year": 2010
+    },
+    {
+     "title": "New books",
+     "publication_year": 2005
+    },
+    {
+     "title": "String theory and general methodology: A mutual evaluation",
+     "publication_year": 2011
+    },
+    {
+     "title": "Incubating a future metaphysics: quantum gravity",
+     "publication_year": 2017
+    },
+    {
+     "title": "Ontological Study on Time in Terms of Contemporary Physics",
+     "publication_year": 2023
+    },
+    {
+     "title": "Fundamental physics and its justifications, 1945-1993",
+     "publication_year": 2003
+    },
+    {
+     "title": "What Do String Dualities Bring About for Philosophy of Science",
+     "publication_year": 2013
+    },
+    {
+     "title": "Publish or Perish? [Microwave Surfing",
+     "publication_year": 2010
+    },
+    {
+     "title": "Percolation and connectivity formation in the dynamics of data citation networks in high energy physics",
+     "publication_year": 2025
+    },
+    {
+     "title": "Adrian Nicolae Patrascioiu",
+     "publication_year": 2002
+    },
+    {
+     "title": "Dynamics with infinitely many derivatives: the initial value problem",
+     "publication_year": 2008
+    },
+    {
+     "title": "Brilliant Blunders",
+     "publication_year": 2014
+    },
+    {
+     "title": "Editorial: Quasi-normal modes, non-selfadjoint operators and pseudospectrum: an interdisciplinary approach",
+     "publication_year": 2026
+    },
+    {
+     "title": "Кант и новая математика сто лет спустя",
+     "publication_year": 2015
+    },
+    {
+     "title": "Duality and ontology",
+     "publication_year": 2018
+    }
+   ]
+  },
+  {
+   "etiqueta": "final seleccion_vacio revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28landscape%20OR%20anthropic%20OR%20multiverse%20OR%20%22vacuum%20selection%22%20OR%20swampland%29&per_page=1&select=id",
+   "total": 816
+  },
+  {
+   "etiqueta": "final seleccion_vacio todos",
+   "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28landscape%20OR%20anthropic%20OR%20multiverse%20OR%20%22vacuum%20selection%22%20OR%20swampland%29&per_page=1&select=id",
+   "total": 2143
+  },
+  {
+   "etiqueta": "final seleccion_vacio serie",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28landscape%20OR%20anthropic%20OR%20multiverse%20OR%20%22vacuum%20selection%22%20OR%20swampland%29&group_by=publication_year",
+   "total": 817,
+   "grupos": [
+    {
+     "key": "2024",
+     "count": 74
+    },
+    {
+     "key": "2019",
+     "count": 73
+    },
+    {
+     "key": "2020",
+     "count": 66
+    },
+    {
+     "key": "2025",
+     "count": 58
+    },
+    {
+     "key": "2021",
+     "count": 54
+    },
+    {
+     "key": "2023",
+     "count": 53
+    },
+    {
+     "key": "2026",
+     "count": 50
+    },
+    {
+     "key": "2022",
+     "count": 47
+    },
+    {
+     "key": "2006",
+     "count": 44
+    },
+    {
+     "key": "2007",
+     "count": 37
+    },
+    {
+     "key": "2018",
+     "count": 34
+    },
+    {
+     "key": "2010",
+     "count": 25
+    },
+    {
+     "key": "2015",
+     "count": 24
+    },
+    {
+     "key": "2012",
+     "count": 23
+    },
+    {
+     "key": "2008",
+     "count": 22
+    },
+    {
+     "key": "2005",
+     "count": 18
+    },
+    {
+     "key": "2013",
+     "count": 18
+    },
+    {
+     "key": "2017",
+     "count": 18
+    },
+    {
+     "key": "2009",
+     "count": 14
+    },
+    {
+     "key": "2011",
+     "count": 13
+    },
+    {
+     "key": "2004",
+     "count": 12
+    },
+    {
+     "key": "2014",
+     "count": 11
+    },
+    {
+     "key": "2016",
+     "count": 11
+    },
+    {
+     "key": "2001",
+     "count": 4
+    },
+    {
+     "key": "2003",
+     "count": 4
+    },
+    {
+     "key": "1994",
+     "count": 2
+    },
+    {
+     "key": "1995",
+     "count": 2
+    },
+    {
+     "key": "1998",
+     "count": 2
+    },
+    {
+     "key": "1967",
+     "count": 1
+    },
+    {
+     "key": "1990",
+     "count": 1
+    },
+    {
+     "key": "1997",
+     "count": 1
+    },
+    {
+     "key": "2002",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "etiqueta": "saturacion seleccion_vacio incremento revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28vacua%20OR%20%22string%20landscape%22%20OR%20%22anthropic%20principle%22%20OR%20%22flux%20compactification%22%29%20AND%20NOT%20%28landscape%20OR%20anthropic%20OR%20multiverse%20OR%20%22vacuum%20selection%22%20OR%20swampland%29&per_page=1&select=id",
+   "total": 718
+  },
+  {
+   "etiqueta": "saturacion seleccion_vacio incremento muestra",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28vacua%20OR%20%22string%20landscape%22%20OR%20%22anthropic%20principle%22%20OR%20%22flux%20compactification%22%29%20AND%20NOT%20%28landscape%20OR%20anthropic%20OR%20multiverse%20OR%20%22vacuum%20selection%22%20OR%20swampland%29&sample=20&seed=7&per_page=20&select=title,publication_year",
+   "total": 20,
+   "registros": [
+    {
+     "title": "UV finite brane decay",
+     "publication_year": 2003
+    },
+    {
+     "title": "Conifold Vacua with Small Flux Superpotential",
+     "publication_year": 2020
+    },
+    {
+     "title": "N = 4 Supersymmetric (Dyonic) Hypermultiplets in String Theory",
+     "publication_year": 2002
+    },
+    {
+     "title": "Open Strings in Magnetic Background Fields",
+     "publication_year": 2001
+    },
+    {
+     "title": "Finite complexity of the de Sitter vacuum",
+     "publication_year": 2025
+    },
+    {
+     "title": "Towards a complete mass spectrum of type-IIB flux vacua at large complex structure",
+     "publication_year": 2021
+    },
+    {
+     "title": "dS Supergravity from 10d",
+     "publication_year": 2018
+    },
+    {
+     "title": "Supersymmetry breaking branes on solvmanifolds and de Sitter vacua in string theory",
+     "publication_year": 2011
+    },
+    {
+     "title": "Non-perturbative effects in matrix models and vacua of two dimensional gravity",
+     "publication_year": 1993
+    },
+    {
+     "title": "KKLT compactifications ex nihilo",
+     "publication_year": 2026
+    },
+    {
+     "title": "Extremal Black Holes and Strings in Linear Dilaton Vacua",
+     "publication_year": 1993
+    },
+    {
+     "title": "Nonperturbative de Sitter vacua via α′ corrections",
+     "publication_year": 2019
+    },
+    {
+     "title": "Systematics of string loop corrections in type IIB Calabi-Yau flux compactifications",
+     "publication_year": 2008
+    },
+    {
+     "title": "Flux-induced SUSY-breaking soft terms",
+     "publication_year": 2004
+    },
+    {
+     "title": "de Sitter minima from M-theory and string theory",
+     "publication_year": 2020
+    },
+    {
+     "title": "Discrete symmetries, weak coupling conjecture and scale separation in AdS vacua",
+     "publication_year": 2020
+    },
+    {
+     "title": "Errata",
+     "publication_year": 1987
+    },
+    {
+     "title": "Matrix perturbation theory for M-theory on a PP-wave",
+     "publication_year": 2002
+    },
+    {
+     "title": "Prospects for constraining quantum gravity dispersion with near term observations",
+     "publication_year": 2009
+    },
+    {
+     "title": "Orientifold limit of F-theory vacua",
+     "publication_year": 1998
+    }
+   ]
+  },
+  {
+   "etiqueta": "final seleccion_vacio muestra",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28landscape%20OR%20anthropic%20OR%20multiverse%20OR%20%22vacuum%20selection%22%20OR%20swampland%29&sample=20&seed=7&per_page=20&select=title,publication_year",
+   "total": 20,
+   "registros": [
+    {
+     "title": "Linking light scalar modes with a small positive cosmological constant in string theory",
+     "publication_year": 2017
+    },
+    {
+     "title": "Moduli self-fixing",
+     "publication_year": 2026
+    },
+    {
+     "title": null,
+     "publication_year": 2010
+    },
+    {
+     "title": "Universe and Multiverse Transportation Possibilities Using Consciousness and Thought Travelling",
+     "publication_year": 2022
+    },
+    {
+     "title": "Exploring a simple sector of the Einstein-Maxwell landscape",
+     "publication_year": 2013
+    },
+    {
+     "title": "134 billion intersecting brane models",
+     "publication_year": 2022
+    },
+    {
+     "title": "CFT constraints on the weak gravity conjecture",
+     "publication_year": 2026
+    },
+    {
+     "title": "VI Mexican School on Gravitation and Mathematical Physics",
+     "publication_year": 2005
+    },
+    {
+     "title": "R symmetries and a heterotic MSSM",
+     "publication_year": 2014
+    },
+    {
+     "title": "Quantum horizons of the standard model landscape",
+     "publication_year": 2007
+    },
+    {
+     "title": "The String Theory Landscape",
+     "publication_year": 2004
+    },
+    {
+     "title": "The Cosmic Black Hole",
+     "publication_year": 2024
+    },
+    {
+     "title": "de Sitter Space as a Glauber‐Sudarshan State: II",
+     "publication_year": 2021
+    },
+    {
+     "title": "Supersymmetry breaking by fluxes",
+     "publication_year": 2018
+    },
+    {
+     "title": "The intermediate scale branch of the landscape",
+     "publication_year": 2006
+    },
+    {
+     "title": "Testing String Theory with Combined Cosmological Probes: A Case Study for Dark Matter Gravitons",
+     "publication_year": 2026
+    },
+    {
+     "title": "Energy transfer between throats from a 10D perspective",
+     "publication_year": 2007
+    },
+    {
+     "title": "Compactness of brane moduli and the String Lamppost Principle in d > 6",
+     "publication_year": 2022
+    },
+    {
+     "title": "A queery of everything: queer-conscious casting and multiverse dramaturgy",
+     "publication_year": 2025
+    },
+    {
+     "title": "Refining the boundaries of the classical de Sitter landscape",
+     "publication_year": 2017
+    }
+   ]
+  },
+  {
+   "etiqueta": "final epistemologica muestra",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28epistemology%20OR%20epistemological%20OR%20epistemic%20OR%20underdetermination%20OR%20%22theory%20assessment%22%29&sample=20&seed=7&per_page=20&select=title,publication_year",
+   "total": 20,
+   "registros": [
+    {
+     "title": "Philosophical Analysis About String Theory",
+     "publication_year": 2011
+    },
+    {
+     "title": "Spacetime emergence in quantum gravity: functionalism and the hard problem",
+     "publication_year": 2019
+    },
+    {
+     "title": "The philosophy of quantum gravity – lessons from Nicolai Hartmann",
+     "publication_year": 2015
+    },
+    {
+     "title": "The Measurement Problem and the Sebens-Carroll Derivation of the Born Rule",
+     "publication_year": 2025
+    },
+    {
+     "title": "The Unbearable Indefiniteness of Spacetime",
+     "publication_year": 2025
+    },
+    {
+     "title": "“Science” in Huayan Buddhism: The Apologetic Discourse of Zhong Maosen (b. 1973)",
+     "publication_year": 2026
+    },
+    {
+     "title": "Undecidability of States and Epistemic Horizons as Quantum Gravity",
+     "publication_year": 2020
+    },
+    {
+     "title": "Newtonian quantum gravity",
+     "publication_year": 2020
+    },
+    {
+     "title": "Underdetermination and Theory Succession from the Perspective of String Theory",
+     "publication_year": 2006
+    },
+    {
+     "title": "Subjectifying objectivity: Delineating tastes in theoretical quantum gravity research",
+     "publication_year": 2020
+    },
+    {
+     "title": "Light, Ontology, and Analogy: A Non-Concordist Reading of Qur’an 24:35 in Dialogue with Philosophy and Physics",
+     "publication_year": 2026
+    },
+    {
+     "title": "Problems with String Theory in Quantum Gravity",
+     "publication_year": 2023
+    },
+    {
+     "title": "Методологический анализ и основания принципа унификации",
+     "publication_year": 2013
+    },
+    {
+     "title": "Is Knowledge of Physical Reality Still Kantian? Some Remarks About the Transcendental Character of Loop Quantum Gravity",
+     "publication_year": 2018
+    },
+    {
+     "title": "Causal nonseparability and its implications for spatiotemporal relations",
+     "publication_year": 2022
+    },
+    {
+     "title": "Where’s the Rhetoric? Imagining a Unified Field",
+     "publication_year": 2024
+    },
+    {
+     "title": "Doing CAD on a personal computer",
+     "publication_year": 1986
+    },
+    {
+     "title": "What Do String Dualities Bring About for Philosophy of Science",
+     "publication_year": 2013
+    },
+    {
+     "title": "Dewey and Husserl on Natural Science and Values: Learning from the Sokal Debate",
+     "publication_year": 2001
+    },
+    {
+     "title": "Peter Gabriel Bergmann",
+     "publication_year": 2003
+    }
+   ]
+  },
+  {
+   "etiqueta": "final metodologica muestra",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28falsifiability%20OR%20falsifiable%20OR%20testability%20OR%20%22non-empirical%22%20OR%20%22scientific%20method%22%20OR%20Popper%20OR%20Kuhn%20OR%20Lakatos%20OR%20%22theory%20choice%22%20OR%20naturalness%20OR%20beauty%20OR%20elegance%29&sample=20&seed=7&per_page=20&select=title,publication_year",
+   "total": 20,
+   "registros": [
+    {
+     "title": "Fonooni Temporal Field Theory: Unification and Phenomenology from Heterotic String Theory with Theory Extension, Predictions, and Experimental Validation",
+     "publication_year": 2025
+    },
+    {
+     "title": "Quantum Gauge General Relativity",
+     "publication_year": 2004
+    },
+    {
+     "title": "Practical Tests for an 'Untestable' Theory of Everything?",
+     "publication_year": 1998
+    },
+    {
+     "title": "TESTING κ-POINCARÉ WITH NEUTRAL KAONS",
+     "publication_year": 2000
+    },
+    {
+     "title": "Considering Barrow cosmology with its relevant GO cutoff as two concerns of BHDE model",
+     "publication_year": 2025
+    },
+    {
+     "title": "Searches for Lorentz Invariance Violation at the Pierre Auger Observatory",
+     "publication_year": 2023
+    },
+    {
+     "title": "The Confrontation between General Relativity and Experiment",
+     "publication_year": 2006
+    },
+    {
+     "title": "Testing gauge/gravity duality on a quantum black hole",
+     "publication_year": 2014
+    },
+    {
+     "title": "Quantum gravity effects on telecommunication systems: Generalized uncertainty principle-induced distortions and interference-based correction",
+     "publication_year": 2026
+    },
+    {
+     "title": "Exponential fading to white of black holes in quantum gravity",
+     "publication_year": 2017
+    },
+    {
+     "title": "Extreme- and intermediate-mass ratio inspirals in dynamical Chern-Simons modified gravity",
+     "publication_year": 2009
+    },
+    {
+     "title": "Correction terms for propagators and d’Alembertians due to spacetime discreteness",
+     "publication_year": 2015
+    },
+    {
+     "title": "Neutrinos, ultra-high-energy cosmic rays and fundamental physics",
+     "publication_year": 2001
+    },
+    {
+     "title": "Ultraviolet complete quantum field theory and particle model",
+     "publication_year": 2019
+    },
+    {
+     "title": "Diamagnetic microchip traps for levitated nanoparticle entanglement experiments",
+     "publication_year": 2025
+    },
+    {
+     "title": "Finite complexity of the de Sitter vacuum",
+     "publication_year": 2025
+    },
+    {
+     "title": "The spectral problem of the ABJ Fermi gas",
+     "publication_year": 2015
+    },
+    {
+     "title": "Entanglement Entropy and TT¯ Deformation",
+     "publication_year": 2018
+    },
+    {
+     "title": "Unification of Fundamental Forces: Strengths and Limitations of Leading Quantum Gravity Approaches",
+     "publication_year": 2020
+    },
+    {
+     "title": "Improving interferometers by quantum light: toward testing quantum gravity on an optical bench",
+     "publication_year": 2016
+    }
+   ]
+  },
+  {
+   "etiqueta": "base serie",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29&group_by=publication_year",
+   "total": 26543,
+   "grupos": [
+    {
+     "key": "2025",
+     "count": 1232
+    },
+    {
+     "key": "2024",
+     "count": 1106
+    },
+    {
+     "key": "2023",
+     "count": 985
+    },
+    {
+     "key": "2021",
+     "count": 949
+    },
+    {
+     "key": "2026",
+     "count": 934
+    },
+    {
+     "key": "2022",
+     "count": 878
+    },
+    {
+     "key": "2020",
+     "count": 873
+    },
+    {
+     "key": "2019",
+     "count": 828
+    },
+    {
+     "key": "2017",
+     "count": 796
+    },
+    {
+     "key": "2006",
+     "count": 794
+    },
+    {
+     "key": "2016",
+     "count": 793
+    },
+    {
+     "key": "2018",
+     "count": 793
+    },
+    {
+     "key": "2009",
+     "count": 761
+    },
+    {
+     "key": "2007",
+     "count": 750
+    },
+    {
+     "key": "2015",
+     "count": 738
+    },
+    {
+     "key": "2010",
+     "count": 736
+    },
+    {
+     "key": "2008",
+     "count": 730
+    },
+    {
+     "key": "2013",
+     "count": 728
+    },
+    {
+     "key": "2012",
+     "count": 721
+    },
+    {
+     "key": "2011",
+     "count": 714
+    },
+    {
+     "key": "2014",
+     "count": 711
+    },
+    {
+     "key": "2005",
+     "count": 686
+    },
+    {
+     "key": "2004",
+     "count": 648
+    },
+    {
+     "key": "2003",
+     "count": 593
+    },
+    {
+     "key": "2002",
+     "count": 564
+    },
+    {
+     "key": "2000",
+     "count": 547
+    },
+    {
+     "key": "2001",
+     "count": 529
+    },
+    {
+     "key": "1999",
+     "count": 512
+    },
+    {
+     "key": "1998",
+     "count": 486
+    },
+    {
+     "key": "1997",
+     "count": 455
+    },
+    {
+     "key": "1992",
+     "count": 406
+    },
+    {
+     "key": "1996",
+     "count": 383
+    },
+    {
+     "key": "1995",
+     "count": 374
+    },
+    {
+     "key": "1994",
+     "count": 368
+    },
+    {
+     "key": "1993",
+     "count": 342
+    },
+    {
+     "key": "1991",
+     "count": 327
+    },
+    {
+     "key": "1990",
+     "count": 306
+    },
+    {
+     "key": "1988",
+     "count": 276
+    },
+    {
+     "key": "1989",
+     "count": 267
+    },
+    {
+     "key": "1987",
+     "count": 260
+    },
+    {
+     "key": "1986",
+     "count": 195
+    },
+    {
+     "key": "1985",
+     "count": 76
+    },
+    {
+     "key": "1982",
+     "count": 69
+    },
+    {
+     "key": "1983",
+     "count": 65
+    },
+    {
+     "key": "1984",
+     "count": 63
+    },
+    {
+     "key": "1981",
+     "count": 34
+    },
+    {
+     "key": "1977",
+     "count": 25
+    },
+    {
+     "key": "1980",
+     "count": 24
+    },
+    {
+     "key": "1979",
+     "count": 23
+    },
+    {
+     "key": "1978",
+     "count": 17
+    },
+    {
+     "key": "1975",
+     "count": 16
+    },
+    {
+     "key": "1974",
+     "count": 13
+    },
+    {
+     "key": "1976",
+     "count": 12
+    },
+    {
+     "key": "1970",
+     "count": 5
+    },
+    {
+     "key": "1973",
+     "count": 5
+    },
+    {
+     "key": "1967",
+     "count": 4
+    },
+    {
+     "key": "1966",
+     "count": 3
+    },
+    {
+     "key": "1962",
+     "count": 2
+    },
+    {
+     "key": "1969",
+     "count": 2
+    },
+    {
+     "key": "1972",
+     "count": 2
+    },
+    {
+     "key": "1897",
+     "count": 1
+    },
+    {
+     "key": "1918",
+     "count": 1
+    },
+    {
+     "key": "1926",
+     "count": 1
+    },
+    {
+     "key": "1946",
+     "count": 1
+    },
+    {
+     "key": "1953",
+     "count": 1
+    },
+    {
+     "key": "1954",
+     "count": 1
+    },
+    {
+     "key": "1959",
+     "count": 1
+    },
+    {
+     "key": "1964",
+     "count": 1
+    },
+    {
+     "key": "1968",
+     "count": 1
+    }
+   ]
+  }
+ ]
+}

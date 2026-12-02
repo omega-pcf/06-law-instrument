@@ -1,0 +1,32 @@
+{
+ "fecha": "2026-10-30",
+ "fuente": "API de OpenAlex, sin clave",
+ "consultas": [
+  {
+   "etiqueta": "saturacion ontologica sin fundamentality incremento revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22ontological%20status%22%20OR%20%22spacetime%20ontology%22%20OR%20%22wave%20function%20realism%22%29%20AND%20NOT%20%28ontology%20OR%20ontological%20OR%20%22background%20independence%22%20OR%20%22problem%20of%20time%22%20OR%20%22hole%20argument%22%20OR%20substantivalism%20OR%20%22spacetime%20functionalism%22%20OR%20%22physical%20reality%22%20OR%20ontic%20OR%20%22many%20worlds%22%20OR%20multiverse%20OR%20%22measurement%20problem%22%20OR%20%22emergent%20spacetime%22%29&per_page=1&select=id",
+   "total": 1
+  },
+  {
+   "etiqueta": "saturacion ontologica sin fundamentality incremento muestra",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22ontological%20status%22%20OR%20%22spacetime%20ontology%22%20OR%20%22wave%20function%20realism%22%29%20AND%20NOT%20%28ontology%20OR%20ontological%20OR%20%22background%20independence%22%20OR%20%22problem%20of%20time%22%20OR%20%22hole%20argument%22%20OR%20substantivalism%20OR%20%22spacetime%20functionalism%22%20OR%20%22physical%20reality%22%20OR%20ontic%20OR%20%22many%20worlds%22%20OR%20multiverse%20OR%20%22measurement%20problem%22%20OR%20%22emergent%20spacetime%22%29&sample=20&seed=7&per_page=20&select=title,publication_year",
+   "total": 1,
+   "registros": [
+    {
+     "title": "Space Emergence in Contemporary Physics: Why We Do Not Need Fundamentality, Layers of Reality and Emergence",
+     "publication_year": 2018
+    }
+   ]
+  },
+  {
+   "etiqueta": "formativa con ronda3 revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22history%20of%20physics%22%20OR%20%22sociology%20of%20science%22%20OR%20%22physics%20education%22%20OR%20curriculum%20OR%20textbook%20OR%20%22scientific%20community%22%20OR%20%22peer%20review%22%20OR%20%22history%20of%20science%22%20OR%20%22philosophy%20of%20science%22%20OR%20%22physics%20community%22%29&per_page=1&select=id",
+   "total": 164
+  },
+  {
+   "etiqueta": "seleccion_vacio con ronda3 revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28landscape%20OR%20anthropic%20OR%20multiverse%20OR%20%22vacuum%20selection%22%20OR%20swampland%20OR%20vacua%20OR%20%22string%20landscape%22%20OR%20%22anthropic%20principle%22%20OR%20%22flux%20compactification%22%29&per_page=1&select=id",
+   "total": 1534
+  }
+ ]
+}

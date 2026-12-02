@@ -1,0 +1,1266 @@
+{
+ "version": "r1",
+ "libro": "libro_de_codigos.md v1",
+ "registros": [
+  {
+   "id": "https://openalex.org/W4383373618",
+   "dimension": "seleccion_vacio",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Cosmología en teoría de campos de grupo; el ajuste fino aparece solo como observación técnica.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W4410397701",
+   "dimension": "seleccion_vacio",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Modelo de energía oscura holográfica; tema técnico de cosmología.",
+   "solo_titulo": true,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2018512683",
+   "dimension": "seleccion_vacio",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Reseña de actas de un congreso de física matemática; tema general.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2902086799",
+   "dimension": "seleccion_vacio",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Teoría cuántica de campos y modelo de partículas; tema técnico.",
+   "solo_titulo": true,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W3093992443",
+   "dimension": "seleccion_vacio",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Geodésicas en gravedad cuántica de Liouville; matemática técnica.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W3174367435",
+   "dimension": "seleccion_vacio",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Matrices S factorizables y transición de Hagedorn; tema técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W4386906941",
+   "dimension": "seleccion_vacio",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Realizaciones de expansión acelerada en modelos de cuerdas; construcción técnica, no el paisaje como problema.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2796931293",
+   "dimension": "seleccion_vacio",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Paradoja de la información en gravedad cuántica de lazos; tema distinto.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W4250492365",
+   "dimension": "seleccion_vacio",
+   "ronda": 1,
+   "clase": "N",
+   "motivo": "Texto de portada sobre el paisaje de cuerdas, sin aparato académico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W4294253358",
+   "dimension": "seleccion_vacio",
+   "ronda": 1,
+   "clase": "N",
+   "motivo": "Viaje por el multiverso mediante la consciencia; especulativo y ajeno al campo.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W4214863678",
+   "dimension": "seleccion_vacio",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Presentación de una escuela de gravitación; tema general.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2037336083",
+   "dimension": "seleccion_vacio",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Estabilidad de perturbaciones en gravedad de derivadas superiores; técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2068517017",
+   "dimension": "seleccion_vacio",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Gravedad cuántica en retículo; tema técnico.",
+   "solo_titulo": true,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W4395115246",
+   "dimension": "seleccion_vacio",
+   "ronda": 1,
+   "clase": "N",
+   "motivo": "Hipótesis cosmológica de la \"T-Consciousness\"; especulativa, sin aparato académico reconocible.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2755988264",
+   "dimension": "seleccion_vacio",
+   "ronda": 1,
+   "clase": "P",
+   "motivo": "Discute la existencia de vacíos estáticos en los modelos del paisaje de cuerdas y su relación con los teoremas no-go de de Sitter.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2024150701",
+   "dimension": "seleccion_vacio",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Inflación híbrida acoplada a módulos; el ajuste fino es un parámetro técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W1976139694",
+   "dimension": "seleccion_vacio",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Identificación del inflatón con el Higgs del MSSM; modelo técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W4380995089",
+   "dimension": "seleccion_vacio",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Energía oscura temprana en cuerdas IIB; el ajuste fino es técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2884685325",
+   "dimension": "seleccion_vacio",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Funciones armónicas en mapas aleatorios; matemática técnica.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2109694952",
+   "dimension": "seleccion_vacio",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Anomalía del Tevatron en modelos de cuerdas; fenomenología técnica.",
+   "solo_titulo": true,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2781700274",
+   "dimension": "metodologica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Modelos fenomenológicos de violación CPT; la falsación se menciona de paso.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2727736605",
+   "dimension": "metodologica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Propone un experimento para detectar gravedad cuántica; propuesta física, no evaluación de teorías como tema.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2002422570",
+   "dimension": "metodologica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Ensayo sobre agnotología y la ignorancia; tema distinto.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2144658339",
+   "dimension": "metodologica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Obstrucción infrarroja a completitudes ultravioleta; criterio técnico de física.",
+   "solo_titulo": true,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2050048188",
+   "dimension": "metodologica",
+   "ronda": 1,
+   "clase": "P",
+   "motivo": "El título indica que trata la teoría de cuerdas frente al método científico.",
+   "solo_titulo": true,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W3017125634",
+   "dimension": "metodologica",
+   "ronda": 1,
+   "clase": "P",
+   "motivo": "Estudia los criterios subjetivos de evaluación de teorías en gravedad cuántica sin falsación empírica.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2563200896",
+   "dimension": "metodologica",
+   "ronda": 1,
+   "clase": "P",
+   "motivo": "Discute la validez del método científico frente a la teoría de cuerdas y el multiverso.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W1991863890",
+   "dimension": "metodologica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Física del fondo cósmico de microondas; tema técnico.",
+   "solo_titulo": true,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W4376873556",
+   "dimension": "metodologica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Extensión de la QED con dispersión temporal; la falsabilidad se menciona de paso.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W4400623800",
+   "dimension": "metodologica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Inflación y programa swampland; tema técnico.",
+   "solo_titulo": true,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W1999645332",
+   "dimension": "metodologica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Ciencia natural y valores a partir del caso Sokal; no trata la evaluación de teorías.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2991932870",
+   "dimension": "metodologica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Verdad en la ciencia y posverdad; tema distinto de la evaluación de teorías.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W4250026073",
+   "dimension": "metodologica",
+   "ronda": 1,
+   "clase": "N",
+   "motivo": "Nota de corrección editorial sin aparato académico.",
+   "solo_titulo": true,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2776863435",
+   "dimension": "metodologica",
+   "ronda": 1,
+   "clase": "P",
+   "motivo": "Analiza la confirmación no empírica y los límites de la subdeterminación.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2318378080",
+   "dimension": "metodologica",
+   "ronda": 1,
+   "clase": "P",
+   "motivo": "Reseña académica del libro de Dawid sobre evaluación no empírica de teorías.",
+   "solo_titulo": true,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W4300809536",
+   "dimension": "metodologica",
+   "ronda": 1,
+   "clase": "P",
+   "motivo": "Reseña del libro de Dawid sobre la teoría de cuerdas y el método científico.",
+   "solo_titulo": true,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W1975437531",
+   "dimension": "metodologica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Modelo de cuerda para neumáticos de avión; el término se usa en otro sentido.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W1995073162",
+   "dimension": "metodologica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Espuma espacio-temporal y violación de Lorentz; la falsación se menciona de paso.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W4416254791",
+   "dimension": "metodologica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Conjetura termodinámica en gravedad cuántica; propuesta física.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W3120729893",
+   "dimension": "metodologica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Agujeros negros de un universo previo; tema técnico de cosmología.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W4403893382",
+   "dimension": "ontologica",
+   "ronda": 1,
+   "clase": "N",
+   "motivo": "Predicción numerológica de la temperatura del fondo cósmico; especulativo.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W4400311329",
+   "dimension": "ontologica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Cuantización del tetraedro curvo; técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2069045393",
+   "dimension": "ontologica",
+   "ronda": 1,
+   "clase": "C",
+   "motivo": "Estudia el problema del tiempo mediante la integral de camino de una teoría parametrizada, con métodos de la física.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W3022617949",
+   "dimension": "ontologica",
+   "ronda": 1,
+   "clase": "P",
+   "motivo": "Discute filosóficamente el funcionalismo espacio-temporal y la brecha espacio-temporal en gravedad cuántica.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W4380149214",
+   "dimension": "ontologica",
+   "ronda": 1,
+   "clase": "C",
+   "motivo": "Modelos de juguete para el problema del tiempo y la invariancia por difeomorfismos, con métodos de la física.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W4367333034",
+   "dimension": "ontologica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Búsqueda observacional de violación de Lorentz; técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W3124803296",
+   "dimension": "ontologica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Dinámica cosmológica efectiva en gravedad cuántica de lazos; técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2164229833",
+   "dimension": "ontologica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Fundamentación categorial de la mecánica cuántica; propuesta formal, no discusión ontológica.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2050785146",
+   "dimension": "ontologica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Gravedad tridimensional a partir del invariante de Turaev-Viro; técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2096425578",
+   "dimension": "ontologica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Integral de camino para espumas de espín; técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2082767552",
+   "dimension": "ontologica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Cuantización con torsión de la cuerda; técnico.",
+   "solo_titulo": true,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W3092806491",
+   "dimension": "ontologica",
+   "ronda": 1,
+   "clase": "C",
+   "motivo": "El título indica que trata el problema del tiempo en gravedad cuántica dentro de la física.",
+   "solo_titulo": true,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W1790582186",
+   "dimension": "ontologica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Conteo de instantones de cuerdas; técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W4309790843",
+   "dimension": "ontologica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Universo con rebote en gravedad cuántica de lazos; técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2117420199",
+   "dimension": "ontologica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Entropía de entrelazamiento y modelos análogos; técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2026117667",
+   "dimension": "ontologica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Branas abiertas y cuerdas pequeñas; técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2593841873",
+   "dimension": "ontologica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Simetrías de la teoría de cuerdas en K3; técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2089516201",
+   "dimension": "ontologica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Materia quiral acoplada a gravedad bidimensional; técnico.",
+   "solo_titulo": true,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2017387104",
+   "dimension": "ontologica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Cuantización de lazos de un modelo BF; la independencia de fondo es solo el marco técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W4385494973",
+   "dimension": "ontologica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Interferencia y modos fantasma en la teoría cuántica de campos; técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W4223520247",
+   "dimension": "metafisica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Propagadores en la teoría de líneas de universo correlacionadas; técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2159005811",
+   "dimension": "metafisica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Bariogénesis con gravedad a baja escala; técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2138129133",
+   "dimension": "metafisica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Señales observacionales de la cosmología cuántica de lazos; lo metafísico se menciona de paso.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2165386569",
+   "dimension": "metafisica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Agujeros negros, qubits y octoniones; técnico.",
+   "solo_titulo": true,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2898894554",
+   "dimension": "metafisica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Cambio de tiempos internos en cosmología cuántica; tema físico, no metafísico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2075371179",
+   "dimension": "metafisica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Microestados de agujeros negros en cuerdas; técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2975572150",
+   "dimension": "metafisica",
+   "ronda": 1,
+   "clase": "P",
+   "motivo": "Defiende el ficcionalismo temporal ante teorías sin tiempo; metafísica de la ciencia.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2967539649",
+   "dimension": "metafisica",
+   "ronda": 1,
+   "clase": "N",
+   "motivo": "Derivación especulativa de la función de onda a partir de cuerdas, sin aparato reconocible.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W4392957393",
+   "dimension": "metafisica",
+   "ronda": 1,
+   "clase": "P",
+   "motivo": "Proyecto sobre la relación entre la metafísica y la cosmología a la luz de la gravedad cuántica.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2894598551",
+   "dimension": "metafisica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Independencia de fondo; tema conceptual y ontológico, no kantiano ni metafísico en sentido del libro.",
+   "solo_titulo": true,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2052730955",
+   "dimension": "metafisica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Dualidad holográfica y metales extraños; técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W7126183076",
+   "dimension": "metafisica",
+   "ronda": 1,
+   "clase": "N",
+   "motivo": "Teoría alternativa de la gravedad cuántica, especulativa.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2375079388",
+   "dimension": "metafisica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Análisis filosófico de la teoría de cuerdas centrado en cuestiones epistemológicas, no en lo a priori.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2104260463",
+   "dimension": "metafisica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Paredes de dominio en gluodinámica supersimétrica; técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2160024236",
+   "dimension": "metafisica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Simetrías R en unificación supersimétrica; técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2097367366",
+   "dimension": "metafisica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Pruebas de simetría CPT en kaones; técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W4417424157",
+   "dimension": "metafisica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Funcionalismo espacio-temporal; tema ontológico, no metafísico-kantiano.",
+   "solo_titulo": true,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2170762707",
+   "dimension": "metafisica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Cuerda de Polyakov; técnico.",
+   "solo_titulo": true,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2088223915",
+   "dimension": "metafisica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Radiación de Hawking con corte de Planck; técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2109573413",
+   "dimension": "metafisica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Reseña de la gravedad cuántica de lazos; técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2375079388",
+   "dimension": "epistemologica",
+   "ronda": 1,
+   "clase": "P",
+   "motivo": "Analiza la subdeterminación, la contrastabilidad y el realismo científico a propósito de la teoría de cuerdas.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2987929563",
+   "dimension": "epistemologica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Emergencia del espacio-tiempo y funcionalismo; tema ontológico.",
+   "solo_titulo": true,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2051892478",
+   "dimension": "epistemologica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "El título indica una filosofía de la gravedad cuántica desde la ontología de Hartmann, no el conocimiento como objeto.",
+   "solo_titulo": true,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W4413233069",
+   "dimension": "epistemologica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Derivación de la regla de Born; fundamentos de la mecánica cuántica.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W4407271146",
+   "dimension": "epistemologica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Indeterminación ontológica del espacio-tiempo; tema ontológico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W7133223365",
+   "dimension": "epistemologica",
+   "ronda": 1,
+   "clase": "N",
+   "motivo": "Apologética budista que usa la física; ajeno al campo (religión).",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W7220502422",
+   "dimension": "epistemologica",
+   "ronda": 1,
+   "clase": "N",
+   "motivo": "Texto especulativo sin aparato académico reconocible.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W3040022822",
+   "dimension": "epistemologica",
+   "ronda": 1,
+   "clase": "N",
+   "motivo": "Teoría alternativa especulativa de la gravedad.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W1977044431",
+   "dimension": "epistemologica",
+   "ronda": 1,
+   "clase": "P",
+   "motivo": "Investiga la subdeterminación y la confirmación de teorías a partir de la teoría de cuerdas.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W3017125634",
+   "dimension": "epistemologica",
+   "ronda": 1,
+   "clase": "P",
+   "motivo": "Estudia la objetividad científica y las virtudes epistémicas en la investigación en gravedad cuántica.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W4414219909",
+   "dimension": "epistemologica",
+   "ronda": 1,
+   "clase": "P",
+   "motivo": "Defiende una forma de realismo estructural óntico modal a partir de los observables relacionales.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W7126393898",
+   "dimension": "epistemologica",
+   "ronda": 1,
+   "clase": "N",
+   "motivo": "Lectura del Corán en diálogo con la física; ajeno al campo (religión).",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W4386804796",
+   "dimension": "epistemologica",
+   "ronda": 1,
+   "clase": "P",
+   "motivo": "Examina la epistemología de la teoría de cuerdas como candidata a gravedad cuántica.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W87730891",
+   "dimension": "epistemologica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Análisis del principio de unificación; tema metodológico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2806328736",
+   "dimension": "epistemologica",
+   "ronda": 1,
+   "clase": "P",
+   "motivo": "El título indica que trata si el conocimiento de la realidad física sigue siendo kantiano.",
+   "solo_titulo": true,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W4291820769",
+   "dimension": "epistemologica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "No separabilidad causal y relaciones espacio-temporales; tema ontológico.",
+   "solo_titulo": true,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W4403636602",
+   "dimension": "epistemologica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Materialismo en la retórica; tema distinto.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2329825373",
+   "dimension": "epistemologica",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Diseño asistido por computadora; tema distinto.",
+   "solo_titulo": true,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2374458954",
+   "dimension": "epistemologica",
+   "ronda": 1,
+   "clase": "P",
+   "motivo": "Trata la subdeterminación, la confirmación no empírica y el realismo estructural a propósito de las dualidades.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W1999645332",
+   "dimension": "epistemologica",
+   "ronda": 1,
+   "clase": "P",
+   "motivo": "Discute el estatus del conocimiento científico frente a los valores a partir del caso Sokal.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2164229833",
+   "dimension": "representacional",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Propuesta categorial para fundamentar la física; no trata la representación como problema.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2065624891",
+   "dimension": "representacional",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Modelo cuántico de la correspondencia AdS/CFT; técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2996177681",
+   "dimension": "representacional",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Unitaridad e información en gravedad cuántica; técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W3145623030",
+   "dimension": "representacional",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Pruebas ópticas de la física de Planck; técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2160511150",
+   "dimension": "representacional",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Horizontes aislados y dinámicos; técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W7214772775",
+   "dimension": "representacional",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Campo gravitatorio terrestre por satélite; tema distinto.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2067053856",
+   "dimension": "representacional",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Clasificación de gravitones de borde; técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2063347561",
+   "dimension": "representacional",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Teoría de representaciones de un álgebra; el término es técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2084568014",
+   "dimension": "representacional",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Espacio de configuración de la cosmología cuántica de lazos; técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2914063372",
+   "dimension": "representacional",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Espacio de fases reducido y coordenadas; técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W4414460978",
+   "dimension": "representacional",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Observables en gravedad cuántica y su estructura algebraica; técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W3217658432",
+   "dimension": "representacional",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Marcos de referencia cuánticos internos; técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W4281399797",
+   "dimension": "representacional",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Funciones beta en gravedad de seis derivadas; técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2806425306",
+   "dimension": "representacional",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Localización de la información en gravedad; técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2078515528",
+   "dimension": "representacional",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Asimetría temporal; tema distinto.",
+   "solo_titulo": true,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W1977804412",
+   "dimension": "representacional",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Estabilización de volumen en cuerdas; técnico.",
+   "solo_titulo": true,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W7223384780",
+   "dimension": "representacional",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Espacio-tiempo GMGHS; técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2011614052",
+   "dimension": "representacional",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Obituario de Julius Wess; tema distinto.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2129971399",
+   "dimension": "representacional",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Max-flow/min-cut cuántico; técnico.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2061118028",
+   "dimension": "representacional",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Propone un marco para la gravedad cuántica; la crítica a los modelos es secundaria.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W4388467903",
+   "dimension": "formativa",
+   "ronda": 1,
+   "clase": "N",
+   "motivo": "Teoría especulativa del color, sin aparato académico reconocible.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2596008647",
+   "dimension": "formativa",
+   "ronda": 1,
+   "clase": "P",
+   "motivo": "Ensayo sobre la historiografía de la ciencia del siglo XX como disciplina.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2016029258",
+   "dimension": "formativa",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Modelado del caos y la turbulencia; técnico.",
+   "solo_titulo": true,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W4234669524",
+   "dimension": "formativa",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Lista de libros nuevos; no trata la disciplina como tema.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W4225680067",
+   "dimension": "formativa",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Reflexión sobre la teoría del todo; tema conceptual de física.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2175810161",
+   "dimension": "formativa",
+   "ronda": 1,
+   "clase": "P",
+   "motivo": "Recuerdo histórico de la carrera de Nambu en la comunidad de la física.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W7117418393",
+   "dimension": "formativa",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Panorama general de la mecánica cuántica; tema distinto.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W3092353977",
+   "dimension": "formativa",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Editorial de memorias biográficas; no trata la disciplina como tema.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2048381560",
+   "dimension": "formativa",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Modelos matemáticos de la supercuerda al fotón; técnico.",
+   "solo_titulo": true,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W251364542",
+   "dimension": "formativa",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Lecturas para docentes de ciencias; no trata la disciplina física.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2149101519",
+   "dimension": "formativa",
+   "ronda": 1,
+   "clase": "P",
+   "motivo": "Reseña sobre la relación entre la física y la sociología a partir del caso Sokal.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2301775158",
+   "dimension": "formativa",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Experimentos escolares sobre nudos; el término cuerda se usa en otro sentido.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2037872316",
+   "dimension": "formativa",
+   "ronda": 1,
+   "clase": "P",
+   "motivo": "Historia del trabajo de Bronstein sobre la gravedad cuántica en su contexto disciplinar.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W2315651439",
+   "dimension": "formativa",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Reseña sobre la cultura en la sociología; tema distinto.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W1657814053",
+   "dimension": "formativa",
+   "ronda": 1,
+   "clase": "N",
+   "motivo": "Teoría alternativa especulativa de la gravedad cuántica.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W774200747",
+   "dimension": "formativa",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Elección de controversias en la enseñanza de las ciencias; tema distinto.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W263845283",
+   "dimension": "formativa",
+   "ronda": 1,
+   "clase": "P",
+   "motivo": "Historia y sociología de la ciencia en Rusia y la Unión Soviética.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W4240491691",
+   "dimension": "formativa",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Notas sobre colaboradores de una revista; tema distinto.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W4249114955",
+   "dimension": "formativa",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Noticias de la enseñanza de la física; texto informativo sin tema disciplinar.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  },
+  {
+   "id": "https://openalex.org/W64801209",
+   "dimension": "formativa",
+   "ronda": 1,
+   "clase": "T",
+   "motivo": "Reseña sobre la historia de la materia; tema distinto.",
+   "solo_titulo": false,
+   "codificador": "Claude (codificador 1)"
+  }
+ ]
+}

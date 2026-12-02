@@ -1,0 +1,86 @@
+{
+ "ciego_vs_ciego": {
+  "n": 170,
+  "acuerdo": 0.941,
+  "alfa_clase": 0.9,
+  "alfa_P_vs_noP": 0.937,
+  "epistemologica": {
+   "n": 2,
+   "alfa_P": null
+  },
+  "formativa": {
+   "n": 25,
+   "alfa_P": 0.708
+  },
+  "metafisica": {
+   "n": 21,
+   "alfa_P": 0.65
+  },
+  "metodologica": {
+   "n": 25,
+   "alfa_P": 1.0
+  },
+  "ontologica": {
+   "n": 38,
+   "alfa_P": 1.0
+  },
+  "representacional": {
+   "n": 22,
+   "alfa_P": 1.0
+  },
+  "seleccion_vacio": {
+   "n": 37,
+   "alfa_P": 0.947
+  }
+ },
+ "claude_vs_ciego": {
+  "n": 851,
+  "acuerdo": 0.865,
+  "alfa_clase": 0.755,
+  "alfa_P_vs_noP": 0.738,
+  "P_claude": 155,
+  "P_ciego": 208,
+  "epistemologica": {
+   "n": 30,
+   "P_claude": 11,
+   "P_ciego": 16,
+   "alfa_P": 0.669
+  },
+  "formativa": {
+   "n": 120,
+   "P_claude": 17,
+   "P_ciego": 22,
+   "alfa_P": 0.665
+  },
+  "metafisica": {
+   "n": 116,
+   "P_claude": 12,
+   "P_ciego": 14,
+   "alfa_P": 0.741
+  },
+  "metodologica": {
+   "n": 145,
+   "P_claude": 22,
+   "P_ciego": 22,
+   "alfa_P": 0.893
+  },
+  "ontologica": {
+   "n": 188,
+   "P_claude": 45,
+   "P_ciego": 49,
+   "alfa_P": 0.859
+  },
+  "representacional": {
+   "n": 100,
+   "P_claude": 5,
+   "P_ciego": 5,
+   "alfa_P": 0.791
+  },
+  "seleccion_vacio": {
+   "n": 152,
+   "P_claude": 43,
+   "P_ciego": 80,
+   "alfa_P": 0.496
+  }
+ }
+}

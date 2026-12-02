@@ -1,0 +1,18 @@
+[
+ {
+  "etiqueta": "ONT sin -ismos ni emergence rev",
+  "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28ontology%20OR%20ontological%20OR%20%22background%20independence%22%20OR%20%22problem%20of%20time%22%20OR%20%22hole%20argument%22%20OR%20substantivalism%20OR%20%22spacetime%20functionalism%22%20OR%20%22physical%20reality%22%20OR%20ontic%20OR%20%22many%20worlds%22%20OR%20multiverse%20OR%20%22measurement%20problem%22%20OR%20%22emergent%20spacetime%22%29&per_page=1&select=id"
+ },
+ {
+  "etiqueta": "ONT sin -ismos ni emergence muestra",
+  "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28ontology%20OR%20ontological%20OR%20%22background%20independence%22%20OR%20%22problem%20of%20time%22%20OR%20%22hole%20argument%22%20OR%20substantivalism%20OR%20%22spacetime%20functionalism%22%20OR%20%22physical%20reality%22%20OR%20ontic%20OR%20%22many%20worlds%22%20OR%20multiverse%20OR%20%22measurement%20problem%22%20OR%20%22emergent%20spacetime%22%29&sample=20&seed=7&per_page=20&select=title,publication_year"
+ },
+ {
+  "etiqueta": "MET sin conventionalism rev",
+  "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28metaphysics%20OR%20metaphysical%20OR%20%22a%20priori%22%20OR%20Kant%20OR%20Kantian%20OR%20%22symmetry%20principle%22%20OR%20%22self-reference%22%20OR%20undecidable%20OR%20%22logical%20consistency%22%29&per_page=1&select=id"
+ },
+ {
+  "etiqueta": "MET sin conventionalism muestra",
+  "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28metaphysics%20OR%20metaphysical%20OR%20%22a%20priori%22%20OR%20Kant%20OR%20Kantian%20OR%20%22symmetry%20principle%22%20OR%20%22self-reference%22%20OR%20undecidable%20OR%20%22logical%20consistency%22%29&sample=20&seed=7&per_page=20&select=title,publication_year"
+ }
+]

@@ -1,0 +1,178 @@
+{
+ "definiciones_finales": {
+  "metodologica": "(falsifiability OR falsifiable OR testability OR \"non-empirical\" OR \"scientific method\" OR Popper OR Kuhn OR Lakatos OR \"theory choice\" OR naturalness OR beauty OR elegance)",
+  "ontologica": "(ontology OR ontological OR \"background independence\" OR \"problem of time\" OR \"hole argument\" OR substantivalism OR \"spacetime functionalism\" OR \"physical reality\" OR ontic OR \"many worlds\" OR multiverse OR \"measurement problem\" OR \"emergent spacetime\")",
+  "metafisica": "(metaphysics OR metaphysical OR \"a priori\" OR Kant OR Kantian OR \"symmetry principle\" OR \"self-reference\" OR undecidable OR \"logical consistency\")",
+  "epistemologica": "(epistemology OR epistemological OR epistemic OR underdetermination OR \"theory assessment\")",
+  "representacional": "(\"mathematical structure\" OR \"applicability of mathematics\" OR \"unreasonable effectiveness\" OR \"mathematical representation\" OR \"physical mathematics\" OR \"role of mathematics\" OR \"mathematics and physics\" OR \"language of physics\" OR Wigner)",
+  "formativa": "(\"history of physics\" OR \"sociology of science\" OR \"physics education\" OR curriculum OR textbook OR \"scientific community\" OR \"peer review\")",
+  "seleccion_vacio": "(landscape OR anthropic OR multiverse OR \"vacuum selection\" OR swampland)"
+ },
+ "ronda3": {
+  "metodologica": "(\"empirical adequacy\" OR \"predictive power\" OR \"theory appraisal\" OR verificationism)",
+  "ontologica": "(\"ontological status\" OR fundamentality OR \"spacetime ontology\" OR \"wave function realism\")",
+  "metafisica": "(transcendental OR \"conditions of possibility\" OR \"metaphysical foundations\")",
+  "epistemologica": "(\"theoretical virtues\" OR \"scientific realism\" OR \"inference to the best explanation\")",
+  "representacional": "(\"mathematical formalism\" OR \"physical interpretation\" OR \"mathematical description\" OR \"formal structure\")",
+  "formativa": "(\"history of science\" OR \"philosophy of science\" OR \"physics community\")",
+  "seleccion_vacio": "(vacua OR \"string landscape\" OR \"anthropic principle\" OR \"flux compactification\")"
+ },
+ "consultas": [
+  {
+   "etiqueta": "final metodologica revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28falsifiability%20OR%20falsifiable%20OR%20testability%20OR%20%22non-empirical%22%20OR%20%22scientific%20method%22%20OR%20Popper%20OR%20Kuhn%20OR%20Lakatos%20OR%20%22theory%20choice%22%20OR%20naturalness%20OR%20beauty%20OR%20elegance%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "final metodologica todos",
+   "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28falsifiability%20OR%20falsifiable%20OR%20testability%20OR%20%22non-empirical%22%20OR%20%22scientific%20method%22%20OR%20Popper%20OR%20Kuhn%20OR%20Lakatos%20OR%20%22theory%20choice%22%20OR%20naturalness%20OR%20beauty%20OR%20elegance%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "final metodologica serie",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28falsifiability%20OR%20falsifiable%20OR%20testability%20OR%20%22non-empirical%22%20OR%20%22scientific%20method%22%20OR%20Popper%20OR%20Kuhn%20OR%20Lakatos%20OR%20%22theory%20choice%22%20OR%20naturalness%20OR%20beauty%20OR%20elegance%29&group_by=publication_year"
+  },
+  {
+   "etiqueta": "saturacion metodologica incremento revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22empirical%20adequacy%22%20OR%20%22predictive%20power%22%20OR%20%22theory%20appraisal%22%20OR%20verificationism%29%20AND%20NOT%20%28falsifiability%20OR%20falsifiable%20OR%20testability%20OR%20%22non-empirical%22%20OR%20%22scientific%20method%22%20OR%20Popper%20OR%20Kuhn%20OR%20Lakatos%20OR%20%22theory%20choice%22%20OR%20naturalness%20OR%20beauty%20OR%20elegance%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "saturacion metodologica incremento muestra",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22empirical%20adequacy%22%20OR%20%22predictive%20power%22%20OR%20%22theory%20appraisal%22%20OR%20verificationism%29%20AND%20NOT%20%28falsifiability%20OR%20falsifiable%20OR%20testability%20OR%20%22non-empirical%22%20OR%20%22scientific%20method%22%20OR%20Popper%20OR%20Kuhn%20OR%20Lakatos%20OR%20%22theory%20choice%22%20OR%20naturalness%20OR%20beauty%20OR%20elegance%29&sample=20&seed=7&per_page=20&select=title,publication_year"
+  },
+  {
+   "etiqueta": "final ontologica revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28ontology%20OR%20ontological%20OR%20%22background%20independence%22%20OR%20%22problem%20of%20time%22%20OR%20%22hole%20argument%22%20OR%20substantivalism%20OR%20%22spacetime%20functionalism%22%20OR%20%22physical%20reality%22%20OR%20ontic%20OR%20%22many%20worlds%22%20OR%20multiverse%20OR%20%22measurement%20problem%22%20OR%20%22emergent%20spacetime%22%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "final ontologica todos",
+   "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28ontology%20OR%20ontological%20OR%20%22background%20independence%22%20OR%20%22problem%20of%20time%22%20OR%20%22hole%20argument%22%20OR%20substantivalism%20OR%20%22spacetime%20functionalism%22%20OR%20%22physical%20reality%22%20OR%20ontic%20OR%20%22many%20worlds%22%20OR%20multiverse%20OR%20%22measurement%20problem%22%20OR%20%22emergent%20spacetime%22%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "final ontologica serie",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28ontology%20OR%20ontological%20OR%20%22background%20independence%22%20OR%20%22problem%20of%20time%22%20OR%20%22hole%20argument%22%20OR%20substantivalism%20OR%20%22spacetime%20functionalism%22%20OR%20%22physical%20reality%22%20OR%20ontic%20OR%20%22many%20worlds%22%20OR%20multiverse%20OR%20%22measurement%20problem%22%20OR%20%22emergent%20spacetime%22%29&group_by=publication_year"
+  },
+  {
+   "etiqueta": "saturacion ontologica incremento revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22ontological%20status%22%20OR%20fundamentality%20OR%20%22spacetime%20ontology%22%20OR%20%22wave%20function%20realism%22%29%20AND%20NOT%20%28ontology%20OR%20ontological%20OR%20%22background%20independence%22%20OR%20%22problem%20of%20time%22%20OR%20%22hole%20argument%22%20OR%20substantivalism%20OR%20%22spacetime%20functionalism%22%20OR%20%22physical%20reality%22%20OR%20ontic%20OR%20%22many%20worlds%22%20OR%20multiverse%20OR%20%22measurement%20problem%22%20OR%20%22emergent%20spacetime%22%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "saturacion ontologica incremento muestra",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22ontological%20status%22%20OR%20fundamentality%20OR%20%22spacetime%20ontology%22%20OR%20%22wave%20function%20realism%22%29%20AND%20NOT%20%28ontology%20OR%20ontological%20OR%20%22background%20independence%22%20OR%20%22problem%20of%20time%22%20OR%20%22hole%20argument%22%20OR%20substantivalism%20OR%20%22spacetime%20functionalism%22%20OR%20%22physical%20reality%22%20OR%20ontic%20OR%20%22many%20worlds%22%20OR%20multiverse%20OR%20%22measurement%20problem%22%20OR%20%22emergent%20spacetime%22%29&sample=20&seed=7&per_page=20&select=title,publication_year"
+  },
+  {
+   "etiqueta": "final metafisica revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28metaphysics%20OR%20metaphysical%20OR%20%22a%20priori%22%20OR%20Kant%20OR%20Kantian%20OR%20%22symmetry%20principle%22%20OR%20%22self-reference%22%20OR%20undecidable%20OR%20%22logical%20consistency%22%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "final metafisica todos",
+   "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28metaphysics%20OR%20metaphysical%20OR%20%22a%20priori%22%20OR%20Kant%20OR%20Kantian%20OR%20%22symmetry%20principle%22%20OR%20%22self-reference%22%20OR%20undecidable%20OR%20%22logical%20consistency%22%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "final metafisica serie",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28metaphysics%20OR%20metaphysical%20OR%20%22a%20priori%22%20OR%20Kant%20OR%20Kantian%20OR%20%22symmetry%20principle%22%20OR%20%22self-reference%22%20OR%20undecidable%20OR%20%22logical%20consistency%22%29&group_by=publication_year"
+  },
+  {
+   "etiqueta": "saturacion metafisica incremento revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28transcendental%20OR%20%22conditions%20of%20possibility%22%20OR%20%22metaphysical%20foundations%22%29%20AND%20NOT%20%28metaphysics%20OR%20metaphysical%20OR%20%22a%20priori%22%20OR%20Kant%20OR%20Kantian%20OR%20%22symmetry%20principle%22%20OR%20%22self-reference%22%20OR%20undecidable%20OR%20%22logical%20consistency%22%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "saturacion metafisica incremento muestra",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28transcendental%20OR%20%22conditions%20of%20possibility%22%20OR%20%22metaphysical%20foundations%22%29%20AND%20NOT%20%28metaphysics%20OR%20metaphysical%20OR%20%22a%20priori%22%20OR%20Kant%20OR%20Kantian%20OR%20%22symmetry%20principle%22%20OR%20%22self-reference%22%20OR%20undecidable%20OR%20%22logical%20consistency%22%29&sample=20&seed=7&per_page=20&select=title,publication_year"
+  },
+  {
+   "etiqueta": "final epistemologica revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28epistemology%20OR%20epistemological%20OR%20epistemic%20OR%20underdetermination%20OR%20%22theory%20assessment%22%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "final epistemologica todos",
+   "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28epistemology%20OR%20epistemological%20OR%20epistemic%20OR%20underdetermination%20OR%20%22theory%20assessment%22%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "final epistemologica serie",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28epistemology%20OR%20epistemological%20OR%20epistemic%20OR%20underdetermination%20OR%20%22theory%20assessment%22%29&group_by=publication_year"
+  },
+  {
+   "etiqueta": "saturacion epistemologica incremento revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22theoretical%20virtues%22%20OR%20%22scientific%20realism%22%20OR%20%22inference%20to%20the%20best%20explanation%22%29%20AND%20NOT%20%28epistemology%20OR%20epistemological%20OR%20epistemic%20OR%20underdetermination%20OR%20%22theory%20assessment%22%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "saturacion epistemologica incremento muestra",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22theoretical%20virtues%22%20OR%20%22scientific%20realism%22%20OR%20%22inference%20to%20the%20best%20explanation%22%29%20AND%20NOT%20%28epistemology%20OR%20epistemological%20OR%20epistemic%20OR%20underdetermination%20OR%20%22theory%20assessment%22%29&sample=20&seed=7&per_page=20&select=title,publication_year"
+  },
+  {
+   "etiqueta": "final representacional revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22mathematical%20structure%22%20OR%20%22applicability%20of%20mathematics%22%20OR%20%22unreasonable%20effectiveness%22%20OR%20%22mathematical%20representation%22%20OR%20%22physical%20mathematics%22%20OR%20%22role%20of%20mathematics%22%20OR%20%22mathematics%20and%20physics%22%20OR%20%22language%20of%20physics%22%20OR%20Wigner%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "final representacional todos",
+   "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22mathematical%20structure%22%20OR%20%22applicability%20of%20mathematics%22%20OR%20%22unreasonable%20effectiveness%22%20OR%20%22mathematical%20representation%22%20OR%20%22physical%20mathematics%22%20OR%20%22role%20of%20mathematics%22%20OR%20%22mathematics%20and%20physics%22%20OR%20%22language%20of%20physics%22%20OR%20Wigner%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "final representacional serie",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22mathematical%20structure%22%20OR%20%22applicability%20of%20mathematics%22%20OR%20%22unreasonable%20effectiveness%22%20OR%20%22mathematical%20representation%22%20OR%20%22physical%20mathematics%22%20OR%20%22role%20of%20mathematics%22%20OR%20%22mathematics%20and%20physics%22%20OR%20%22language%20of%20physics%22%20OR%20Wigner%29&group_by=publication_year"
+  },
+  {
+   "etiqueta": "saturacion representacional incremento revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22mathematical%20formalism%22%20OR%20%22physical%20interpretation%22%20OR%20%22mathematical%20description%22%20OR%20%22formal%20structure%22%29%20AND%20NOT%20%28%22mathematical%20structure%22%20OR%20%22applicability%20of%20mathematics%22%20OR%20%22unreasonable%20effectiveness%22%20OR%20%22mathematical%20representation%22%20OR%20%22physical%20mathematics%22%20OR%20%22role%20of%20mathematics%22%20OR%20%22mathematics%20and%20physics%22%20OR%20%22language%20of%20physics%22%20OR%20Wigner%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "saturacion representacional incremento muestra",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22mathematical%20formalism%22%20OR%20%22physical%20interpretation%22%20OR%20%22mathematical%20description%22%20OR%20%22formal%20structure%22%29%20AND%20NOT%20%28%22mathematical%20structure%22%20OR%20%22applicability%20of%20mathematics%22%20OR%20%22unreasonable%20effectiveness%22%20OR%20%22mathematical%20representation%22%20OR%20%22physical%20mathematics%22%20OR%20%22role%20of%20mathematics%22%20OR%20%22mathematics%20and%20physics%22%20OR%20%22language%20of%20physics%22%20OR%20Wigner%29&sample=20&seed=7&per_page=20&select=title,publication_year"
+  },
+  {
+   "etiqueta": "final formativa revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22history%20of%20physics%22%20OR%20%22sociology%20of%20science%22%20OR%20%22physics%20education%22%20OR%20curriculum%20OR%20textbook%20OR%20%22scientific%20community%22%20OR%20%22peer%20review%22%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "final formativa todos",
+   "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22history%20of%20physics%22%20OR%20%22sociology%20of%20science%22%20OR%20%22physics%20education%22%20OR%20curriculum%20OR%20textbook%20OR%20%22scientific%20community%22%20OR%20%22peer%20review%22%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "final formativa serie",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22history%20of%20physics%22%20OR%20%22sociology%20of%20science%22%20OR%20%22physics%20education%22%20OR%20curriculum%20OR%20textbook%20OR%20%22scientific%20community%22%20OR%20%22peer%20review%22%29&group_by=publication_year"
+  },
+  {
+   "etiqueta": "saturacion formativa incremento revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22history%20of%20science%22%20OR%20%22philosophy%20of%20science%22%20OR%20%22physics%20community%22%29%20AND%20NOT%20%28%22history%20of%20physics%22%20OR%20%22sociology%20of%20science%22%20OR%20%22physics%20education%22%20OR%20curriculum%20OR%20textbook%20OR%20%22scientific%20community%22%20OR%20%22peer%20review%22%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "saturacion formativa incremento muestra",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28%22history%20of%20science%22%20OR%20%22philosophy%20of%20science%22%20OR%20%22physics%20community%22%29%20AND%20NOT%20%28%22history%20of%20physics%22%20OR%20%22sociology%20of%20science%22%20OR%20%22physics%20education%22%20OR%20curriculum%20OR%20textbook%20OR%20%22scientific%20community%22%20OR%20%22peer%20review%22%29&sample=20&seed=7&per_page=20&select=title,publication_year"
+  },
+  {
+   "etiqueta": "final seleccion_vacio revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28landscape%20OR%20anthropic%20OR%20multiverse%20OR%20%22vacuum%20selection%22%20OR%20swampland%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "final seleccion_vacio todos",
+   "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28landscape%20OR%20anthropic%20OR%20multiverse%20OR%20%22vacuum%20selection%22%20OR%20swampland%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "final seleccion_vacio serie",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28landscape%20OR%20anthropic%20OR%20multiverse%20OR%20%22vacuum%20selection%22%20OR%20swampland%29&group_by=publication_year"
+  },
+  {
+   "etiqueta": "saturacion seleccion_vacio incremento revista",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28vacua%20OR%20%22string%20landscape%22%20OR%20%22anthropic%20principle%22%20OR%20%22flux%20compactification%22%29%20AND%20NOT%20%28landscape%20OR%20anthropic%20OR%20multiverse%20OR%20%22vacuum%20selection%22%20OR%20swampland%29&per_page=1&select=id"
+  },
+  {
+   "etiqueta": "saturacion seleccion_vacio incremento muestra",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28vacua%20OR%20%22string%20landscape%22%20OR%20%22anthropic%20principle%22%20OR%20%22flux%20compactification%22%29%20AND%20NOT%20%28landscape%20OR%20anthropic%20OR%20multiverse%20OR%20%22vacuum%20selection%22%20OR%20swampland%29&sample=20&seed=7&per_page=20&select=title,publication_year"
+  },
+  {
+   "etiqueta": "final seleccion_vacio muestra",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28landscape%20OR%20anthropic%20OR%20multiverse%20OR%20%22vacuum%20selection%22%20OR%20swampland%29&sample=20&seed=7&per_page=20&select=title,publication_year"
+  },
+  {
+   "etiqueta": "final epistemologica muestra",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28epistemology%20OR%20epistemological%20OR%20epistemic%20OR%20underdetermination%20OR%20%22theory%20assessment%22%29&sample=20&seed=7&per_page=20&select=title,publication_year"
+  },
+  {
+   "etiqueta": "final metodologica muestra",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29%20AND%20%28falsifiability%20OR%20falsifiable%20OR%20testability%20OR%20%22non-empirical%22%20OR%20%22scientific%20method%22%20OR%20Popper%20OR%20Kuhn%20OR%20Lakatos%20OR%20%22theory%20choice%22%20OR%20naturalness%20OR%20beauty%20OR%20elegance%29&sample=20&seed=7&per_page=20&select=title,publication_year"
+  },
+  {
+   "etiqueta": "base serie",
+   "url": "https://api.openalex.org/works?filter=primary_location.source.type:journal,title_and_abstract.search:%28%22string%20theory%22%20OR%20%22quantum%20gravity%22%29&group_by=publication_year"
+  }
+ ]
+}
