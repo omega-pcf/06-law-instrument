@@ -61,8 +61,10 @@ per-row table below.
 - **Candidate DOI rejected as a different artefact (16):** `alamoudi2015`, `archer1988`, `bhaskar2008`, `boethius1867`, `cassirer1910`, `durer1528`, `foucault1966`, `foucault1975`, `frege1884`, `kaplan1964`, `krippendorff2004`, `lawson1997`, `lawson2003`, `steiner1998`, `tarski1951`, `traweek1988`
 - **No authority confirms the row (5):** `programa`, `hermite1858`, `hurwitz1898`, `sierra2009`, `tamayo2009`
 
-`programa` and `hessen351` carry `issued` as `{"literal": "n.d."}`: no
-authority states a year for them and none was invented.
+`programa` and `hessen351` carry no `issued` field at all: neither the
+bibitem nor any authority states a year for them, none was invented, and
+an undated reference carries no date — the shape the siblings already use
+for their own undated entries.
 
 ## Gates
 
