@@ -54,10 +54,10 @@ estimates and stay outside the mechanism.
 
 ## Shared files
 
-Most of the build pipeline is shared by **byte, not by copy**: the five
+Most of the build pipeline is shared by **byte, not by copy**: the
 repositories of the family (`01-hilbert-polya`, `02-odd-zeta`,
-`03-crystalline-worldsheet`, `04-mersenne-cr`, `05-kk-golden-throat`) carry the
-same `scripts/tasks/*.ts`, `scripts/types*`, `scripts/schemas/*`,
+`03-crystalline-worldsheet`, `04-mersenne-cr`, `05-kkgt`,
+`06-law-instrument`) carry the same `scripts/tasks/*.ts`, `scripts/types*`, `scripts/schemas/*`,
 `scripts/utils/git.ts`, `tsconfig.json`, `.latexmkrc` and the toolchain pins.
 What must stay identical is pinned in
 [`scripts/shared-files.json`](../scripts/shared-files.json) — one SHA-256 per
@@ -90,7 +90,7 @@ The design follows the checksum-manifest pattern (`sha256sum -c` over a
 versioned list) and the lockfile philosophy — pin the bytes, fail loudly on
 drift, update the pin in the same commit as the change — rather than a runtime
 integrity layer: background and sources are recorded in
-[`specs/20261120_SPEC-004_family_build_alignment_and_version_scheme.md`](specs/20261120_SPEC-004_family_build_alignment_and_version_scheme.md)
+[`specs/20261120_SPEC-004_family_build_alignment_and_version_scheme.md`](https://github.com/omega-pcf/05-kkgt/blob/main/docs/specs/20261120_SPEC-004_family_build_alignment_and_version_scheme.md)
 §3.1.
 
 ## Commits

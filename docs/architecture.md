@@ -72,7 +72,8 @@ Every generated file has exactly one editable origin: edit the origin, run
 `pnpm run build`, and a hand edit of a derived file is overwritten by the
 next build. This table states where each chain **starts** and what it
 **writes**; the detail behind rows 1–4 lives in
-[`citations.md`](citations.md) §1–§2, behind row 7 in [`figures.md`](figures.md),
+[`citations.md`](citations.md) §1–§2, behind row 7 in the family
+[`figures.md`](https://github.com/omega-pcf/05-kkgt/blob/main/docs/figures.md),
 behind row 8 in [`usage.md`](usage.md) §Counts, behind row 9 in
 [`usage.md`](usage.md) §Shared files, and
 the release side of rows 5–6 in [`usage.md`](usage.md) §Versioning — it
@@ -86,9 +87,9 @@ links them instead of repeating them.
 | 4 | README self-citation regions | `CITATION.cff` + `package.json` `metadata.citationKey` | `scripts/tasks/selfcitations.ts` (idempotent: `f(f(x)) = f(x)`) | the `badge` and `citation` regions of `README.md` |
 | 5 | Printed version | `package.json` `version`, clean `X.Y.Z` | `selfcitations.ts` writes the token between the `id="version"` markers of `main.tex`; `scripts/build.ts` injects `vX.Y.Z-dev@<shortsha>` for the render and restores the source bytes; `@release-it/bumper` copies the value on release | `CITATION.cff` `version`, `pyproject.toml` `project.version`, the `Version:` token of the page-1 footnote |
 | 6 | Dates | the commit (`git log -1 --pretty=%ct`) read in the project's fixed zone | `scripts/utils/git.ts` → `SOURCE_DATE_EPOCH` plus `TZ=CST6` for latexmk in Docker; `citation.ts` pins `process.env.TZ = 'CST6'` and formats with `todayInProjectZone()` | `CITATION.cff` `date-released`, `.zenodo.json` `publication_date`, the `\today` of the PDF |
-| 7 | Figures | the generators of `scripts/figures/` | `pnpm run figures` (`uv run python scripts/figures/main.py`) | the five `images/fig_*.pdf`, byte-stable and pinned by `FIGURE_MD5` |
-| 8 | Counts | the measurements of the working tree (no editable origin: `pytest --collect-only`, `main.tex`, the Lean sources, the `TestSection<N>` classes, `images/`) | `scripts/tasks/counts.ts` (idempotent: `f(f(x)) = f(x)`) — `pnpm run counts`, `pnpm run counts:check` inside `validate`, and `build.ts` `syncCounts()` before every render | the marked regions of `README.md`, `tests/README.md` and `main.tex` (the `% counts:begin` block of `\newcommand{\Count…}{…}` plus the prose that quotes those macros) and `docs/counts.md` |
-| 9 | Shared files | `scripts/shared-files.json` — the family's byte-identity manifest: every file the five repositories must carry unchanged, pinned with its SHA-256 (SPEC-004 §3) | `scripts/tasks/manifest.ts` — `pnpm run manifest` rewrites the hashes from the working tree, `pnpm run manifest:check` runs inside `validate` after `counts:check` | the pinned hashes themselves; a listed file edited in one repository only fails `manifest:check`, naming the file and both digests |
+| 7 | Figures | the generators registered in `scripts/figures/` — none yet: the manuscript carries no external figure | `pnpm run figures` (`uv run python scripts/figures/main.py`) | the `images/*.pdf` of the registered generators, byte-stable across runs |
+| 8 | Counts | the measurements of the working tree (no editable origin) | `scripts/tasks/counts.ts`, the counter table of this repository by design (SPEC-004 §3.1) — `pnpm run counts`, `pnpm run counts:check` inside `validate`, and `build.ts` `syncCounts()` before every render | the marked regions of the living documents and `docs/counts.md` |
+| 9 | Shared files | `scripts/shared-files.json` — the family's byte-identity manifest: every file the repositories of the family must carry unchanged, pinned with its SHA-256 (SPEC-004 §3) | `scripts/tasks/manifest.ts` — `pnpm run manifest` rewrites the hashes from the working tree, `pnpm run manifest:check` runs inside `validate` after `counts:check` | the pinned hashes themselves; a listed file edited in one repository only fails `manifest:check`, naming the file and both digests |
 
 **A title change belongs in `package.json`, not in the CFF.** Row 2 runs on
 every build, so an edit of the `title` of `CITATION.cff` survives only until
@@ -109,6 +110,5 @@ strings anchored at UTC midnight, and moving them to the project zone would
 shift every reference by a day.
 
 **Tests verify, never generate.** `pnpm run figures` is the only writer of
-`images/`: the tests check that each committed PDF exists, still carries the
-bytes pinned in `FIGURE_MD5` — a test never produces a figure, and the
-caption carries no witness label at all (SPEC-002 §1.1).
+`images/`: a test never produces a figure, and a caption carries no witness
+label at all (SPEC-002 §1.1).

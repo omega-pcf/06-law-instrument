@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it using these metadata.
+title: "The Law of the Instrument in Theoretical Physics: Outline of a research program on the problems of quantum gravity"
+type: software
+version: 0.1.0
+date-released: 2026-12-02
+authors:
+  - family-names: González García
+    given-names: Jorge Armando
+    orcid: https://orcid.org/0009-0000-2845-5486
+    affiliation: TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research & Development
+      Division, Naucalpan de Juárez, State of Mexico, Mexico
+  - family-names: González García
+    given-names: Víctor Manuel
+    orcid: https://orcid.org/0009-0009-0935-2954
+    affiliation: TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research & Development
+      Division, Naucalpan de Juárez, State of Mexico, Mexico
+  - family-names: Dressler Pérez
+    given-names: Itzel Marion
+    affiliation: Independent Researcher
+  - family-names: García Ordóñez
+    given-names: Luz María
+    affiliation: TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research & Development
+      Division, Naucalpan de Juárez, State of Mexico, Mexico
+repository-code: https://github.com/omega-pcf/06-law-instrument
+license: CC-BY-4.0
+keywords:
+  - Quantum gravity
+  - String theory
+  - Representation
+  - Critical realism
+  - Epistemic fallacy
+  - Law of the instrument
+  - Kant
+  - Digital humanities
+abstract: "Could the resolution of the problems of quantum gravity be hindered by
+  the man-with-a-hammer syndrome? That is, could it be the representational
+  limitations of the mathematical tools the discipline uses that make its problems
+  hard to solve? In this article we review the relevant literature qualitatively
+  and quantitatively, and we outline a research program supported by preliminary
+  evidence. The procedure and the data are published so that the analysis can be
+  reproduced."
