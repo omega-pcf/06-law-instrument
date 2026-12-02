@@ -56,85 +56,6 @@ import { execSync } from 'child_process';
 
 /* ------------------------------------------------------------- measurement */
 
-function sh(cmd: string): string {
-  return execSync(`${cmd} 2>&1`, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
-}
-
-/**
- * The output of a `pytest --collect-only` run, memoised by command: several
- * counters ask for the same collection, and the per-class counts below reuse
- * the suite counter's own run, so one `pnpm run counts` (and one build) pays
- * for each distinct collection command once instead of per counter.
- */
-const COLLECT_CACHE = new Map<string, string>();
-
-function collect(cmd: string): string {
-  const cached = COLLECT_CACHE.get(cmd);
-  if (cached !== undefined) return cached;
-  const out = sh(cmd);
-  COLLECT_CACHE.set(cmd, out);
-  return out;
-}
-
-/**
- * The collected count of a `pytest --collect-only` run.  pytest prints either
- * `498 tests collected in 1.27s` or, when a `-m` filter deselected some,
- * `495/498 tests collected (3 deselected) in 0.82s`; the first number is the
- * count the command actually selects, which is what the docs state.
- */
-function collected(cmd: string): number {
-  const out = collect(cmd);
-  const matches = [...out.matchAll(/(\d+)\/(\d+) tests collected|\b(\d+) tests collected/g)];
-  if (matches.length === 0) {
-    throw new Error(`no "N tests collected" summary in: ${cmd}\n${out.slice(-400)}`);
-  }
-  const last = matches[matches.length - 1];
-  return Number(last[1] ?? last[3]);
-}
-
-/**
- * Strip Lean comments (`--` to end of line, nested `/- … -/`) so the
- * declaration counters never count a word that only appears in prose.
- */
-function stripLeanComments(src: string): string {
-  let out = '';
-  let depth = 0;
-  let i = 0;
-  while (i < src.length) {
-    if (depth === 0) {
-      if (src.startsWith('--', i)) {
-        const nl = src.indexOf('\n', i);
-        i = nl === -1 ? src.length : nl;
-        continue;
-      }
-      if (src.startsWith('/-', i)) {
-        depth = 1;
-        i += 2;
-        continue;
-      }
-      out += src[i];
-      i += 1;
-    } else {
-      if (src.startsWith('/-', i)) {
-        depth += 1;
-        i += 2;
-        continue;
-      }
-      if (src.startsWith('-/', i)) {
-        depth -= 1;
-        i += 2;
-        continue;
-      }
-      i += 1;
-    }
-  }
-  return out;
-}
-
-const DECLARATION = /^[ \t]*(?:@\S+[ \t]+)*(?:private[ \t]+|protected[ \t]+|noncomputable[ \t]+|noncommutative[ \t]+)*(?:theorem|lemma)[ \t]/gm;
-const AXIOM = /^[ \t]*(?:@\S+[ \t]+)*axiom[ \t]/gm;
-const SORRY = /\bsorry\b/g;
-
 function matches(text: string, re: RegExp): number {
   return [...text.matchAll(re)].length;
 }
@@ -146,89 +67,8 @@ function countFiles(dir: string): number {
 
 /* ----------------------------------------------------------------- config */
 
-/**
- * The command that collects this repository's suite.  `03-crystalline-worldsheet`
- * needs the `python -m` form (`uv run pytest` fails to spawn there); the
- * repositories without a pytest suite simply declare no pytest counter.
- */
-const PYTEST = 'uv run pytest tests/ -q';
-
-/** The census module whose collected size the docs state. */
-const CENSUS = 'tests/test_section_census.py';
-
-/** Lean sources whose statistics the docs state (comments stripped). */
-const LEAN_FILES = ['lean/TorreKK_LYR_v43.lean'];
-
 /** The manuscript whose `\testref{...}` anchors the docs state. */
 const TEX = 'main.tex';
-
-/**
- * The test modules whose `TestSection<N>` classes are the numbered sections
- * of the package `main.tex` counts ("forty-seven numbered sections"): the
- * section-to-test map of `tests/README.md` is hand-written, so the count is
- * measured from the classes themselves — a section added to the suite without
- * touching the map still moves the number.
- */
-const SECTION_MODULES = /^test_sections_.*\.py$/;
-
-/**
- * The numbers N of the `TestSection<N>…` classes under `tests/` — the
- * numbered sections of the package `main.tex` counts ("forty-seven numbered
- * sections"), one per row of the section -> test map of `tests/README.md`.
- * Measured from the class definitions, so a section added to the suite
- * without touching the map still moves both the manuscript's number and
- * this table of counters and regions.
- */
-const SECTION_NUMBERS: number[] = (() => {
-  const modules = readdirSync('tests').filter((name) => SECTION_MODULES.test(name));
-  const sections = new Set<number>();
-  for (const module of modules) {
-    for (const match of readFileSync(`tests/${module}`, 'utf8').matchAll(/\bclass\s+TestSection(\d+)/g)) {
-      sections.add(Number(match[1]));
-    }
-  }
-  if (sections.size === 0) throw new Error('no `TestSection<N>` class found under tests/');
-  return [...sections].sort((a, b) => a - b);
-})();
-
-/**
- * The collected items of each numbered section class, parsed from the ONE
- * `--collect-only` run the suite counter already pays for (the cache above
- * reuses it): the number in parentheses of each row of the section -> test
- * map of `tests/README.md` is measured, never typed.  A node id reads
- * `tests/test_sections_01_08.py::TestSection1Numbers::test_…`, so the count
- * of ids per class is exactly the "count of collected items of that class"
- * the map documents.
- */
-function sectionItems(): Map<number, number> {
-  const items = new Map<number, number>();
-  // The suite counter's own command: its output lists one node id per item,
-  // and the cache means this parse costs no extra collection.  (A second `-q`
-  // would flip pytest to its per-file summary, which lists no node ids at all.)
-  for (const line of collect(`${PYTEST} --collect-only`).split('\n')) {
-    const match = line.match(/::TestSection(\d+)\w*::/);
-    if (!match) continue;
-    const section = Number(match[1]);
-    items.set(section, (items.get(section) ?? 0) + 1);
-  }
-  for (const section of SECTION_NUMBERS) {
-    if (!items.has(section)) {
-      throw new Error(`no collected item of TestSection${section} in: ${PYTEST} --collect-only`);
-    }
-  }
-  if (items.size === 0) throw new Error(`no TestSection<N> item in: ${PYTEST} --collect-only`);
-  return items;
-}
-
-const SECTION_COUNTERS: Counter[] = SECTION_NUMBERS.map((section) => ({
-  id: `pytest.section.${section}`,
-  source: `collected items of the \`TestSection${section}…\` class (\`${PYTEST} --collect-only\`, the cached suite run)`,
-  measure: () => {
-    const count = sectionItems().get(section);
-    if (count === undefined) throw new Error(`no collected item of TestSection${section}`);
-    return count;
-  },
-}));
 
 interface Counter {
   id: string;
@@ -239,51 +79,15 @@ interface Counter {
 
 const COUNTERS: Counter[] = [
   {
-    id: 'pytest.collected',
-    source: `\`${PYTEST} --collect-only\``,
-    measure: () => collected(`${PYTEST} --collect-only`),
-  },
-  {
-    id: 'pytest.not_slow',
-    source: `\`${PYTEST} -m 'not slow' --collect-only\``,
-    measure: () => collected(`${PYTEST} -m 'not slow' --collect-only`),
-  },
-  {
-    id: 'pytest.census',
-    source: `\`${PYTEST.replace('tests/ -q', `${CENSUS} -q`)} --collect-only\``,
-    measure: () => collected(`${PYTEST.replace('tests/ -q', `${CENSUS} -q`)} --collect-only`),
-  },
-  {
     id: 'testref.occurrences',
-    source: `occurrences of \`\\testref{\` in \`${TEX}\``,
+    source: `occurrences of \`\\testref{\` in \`main.tex\``,
     measure: () => matches(readFileSync(TEX, 'utf8'), /\\testref\{/g),
   },
   {
     id: 'testref.distinct',
-    source: `distinct ids inside \`\\testref{…}\` in \`${TEX}\``,
+    source: `distinct ids inside \`\\testref{…}\` in \`main.tex\``,
     measure: () => new Set([...readFileSync(TEX, 'utf8').matchAll(/\\testref\{([^{}]*)\}/g)].map((m) => m[1])).size,
   },
-  {
-    id: 'lean.theorems',
-    source: `declarations in ${LEAN_FILES.map((f) => `\`${f}\``).join(', ')} (comments stripped)`,
-    measure: () => LEAN_FILES.reduce((n, f) => n + matches(stripLeanComments(readFileSync(f, 'utf8')), DECLARATION), 0),
-  },
-  {
-    id: 'lean.axioms',
-    source: `axioms in ${LEAN_FILES.map((f) => `\`${f}\``).join(', ')} (comments stripped)`,
-    measure: () => LEAN_FILES.reduce((n, f) => n + matches(stripLeanComments(readFileSync(f, 'utf8')), AXIOM), 0),
-  },
-  {
-    id: 'lean.sorry',
-    source: `\`sorry\` in ${LEAN_FILES.map((f) => `\`${f}\``).join(', ')} (comments stripped)`,
-    measure: () => LEAN_FILES.reduce((n, f) => n + matches(stripLeanComments(readFileSync(f, 'utf8')), SORRY), 0),
-  },
-  {
-    id: 'kkgt.sections',
-    source: 'distinct `TestSection<N>` classes in `tests/test_sections_*.py`',
-    measure: () => SECTION_NUMBERS.length,
-  },
-  ...SECTION_COUNTERS,
   {
     id: 'images.files',
     source: 'file inventory of `images/`',
@@ -307,125 +111,13 @@ interface Region {
   render: (c: Counts) => string;
 }
 
-/**
- * One region per row of the section -> test map of `tests/README.md`: the
- * number in parentheses after each class name is rewritten from the measured
- * `pytest.section.N` counter, so a per-class count that moves is corrected by
- * the task instead of by hand (`counts:check` fails with its diff first).
+/*
+ * No marked region yet: this manuscript states none of its numbers as a
+ * measured count, and the suite that will back them does not exist.  The
+ * region table is per-repository by design (SPEC-004 §3.1), so it grows with
+ * the verification wave and not from a donor's manuscript.
  */
-const SECTION_REGIONS: Region[] = SECTION_NUMBERS.map((section) => ({
-  file: 'tests/README.md',
-  id: `section-${section}`,
-  kind: 'inline',
-  uses: [`pytest.section.${section}`],
-  render: (c) => String(c[`pytest.section.${section}`]),
-}));
-
-const REGIONS: Region[] = [
-  {
-    file: 'README.md',
-    id: 'lean',
-    kind: 'inline',
-    uses: ['lean.theorems', 'lean.axioms', 'lean.sorry'],
-    render: (c) => `${c['lean.theorems']} theorems, ${c['lean.axioms']} axioms, ${c['lean.sorry']} \`sorry\``,
-  },
-  {
-    file: 'README.md',
-    id: 'suite',
-    kind: 'inline',
-    uses: ['pytest.collected', 'pytest.not_slow'],
-    render: (c) => `${c['pytest.collected']} tests; ${c['pytest.not_slow']} with \`-m 'not slow'\``,
-  },
-  {
-    file: 'tests/README.md',
-    id: 'commands',
-    kind: 'block',
-    uses: ['pytest.collected', 'pytest.not_slow'],
-    render: (c) =>
-      [
-        `uv run pytest tests/ -q                 # whole suite   (${c['pytest.collected']} tests)`,
-        `uv run pytest tests/ -q -m 'not slow'   # without >10 s (${c['pytest.not_slow']} tests)`,
-      ].join('\n'),
-  },
-  {
-    file: 'tests/README.md',
-    id: 'suite-total',
-    kind: 'inline',
-    uses: ['pytest.collected'],
-    render: (c) => String(c['pytest.collected']),
-  },
-  {
-    // The manuscript's declarations: the single place a count is written into
-    // main.tex.  Everything the prose prints goes through these macros.
-    file: 'main.tex',
-    id: 'macros',
-    kind: 'tex',
-    uses: ['kkgt.sections', 'pytest.collected', 'pytest.not_slow', 'lean.theorems', 'lean.axioms', 'lean.sorry'],
-    render: (c) =>
-      [
-        `\\newcommand{\\CountSections}{${c['kkgt.sections']}}`,
-        `\\newcommand{\\CountTests}{${c['pytest.collected']}}`,
-        `\\newcommand{\\CountNotSlow}{${c['pytest.not_slow']}}`,
-        `\\newcommand{\\CountTheorems}{${c['lean.theorems']}}`,
-        `\\newcommand{\\CountAxioms}{${c['lean.axioms']}}`,
-        `\\newcommand{\\CountSorry}{${c['lean.sorry']}}`,
-      ].join('\n'),
-  },
-  {
-    file: 'main.tex',
-    id: 'sections',
-    kind: 'tex',
-    uses: ['kkgt.sections'],
-    render: () => '\\CountSections{} numbered sections',
-  },
-  {
-    file: 'main.tex',
-    id: 'sections-map',
-    kind: 'tex',
-    uses: ['kkgt.sections'],
-    render: () => '\\CountSections{} sections',
-  },
-  {
-    file: 'main.tex',
-    id: 'suite-total',
-    kind: 'tex',
-    uses: ['pytest.collected'],
-    render: () => '$\\CountTests{}$',
-  },
-  {
-    file: 'main.tex',
-    id: 'suite-not-slow',
-    kind: 'tex',
-    uses: ['pytest.not_slow'],
-    render: () => '$\\CountNotSlow{}$',
-  },
-  {
-    file: 'main.tex',
-    id: 'lean',
-    kind: 'tex',
-    uses: ['lean.theorems', 'lean.axioms', 'lean.sorry'],
-    render: (c) =>
-      c['lean.sorry'] === 0
-        ? '\\CountTheorems{} theorems and \\CountAxioms{} axioms, no \\code{sorry},'
-        : '\\CountTheorems{} theorems and \\CountAxioms{} axioms, \\CountSorry{} occurrences of \\code{sorry},',
-  },
-  {
-    file: 'main.tex',
-    id: 'axioms',
-    kind: 'tex',
-    uses: ['lean.axioms'],
-    render: () => '\\CountAxioms{} axioms,',
-  },
-  {
-    file: 'main.tex',
-    id: 'sorry-claim',
-    kind: 'tex',
-    uses: ['lean.sorry'],
-    render: (c) =>
-      c['lean.sorry'] === 0 ? 'There is no \\code{sorry}.' : 'There are \\CountSorry{} occurrences of \\code{sorry}.',
-  },
-  ...SECTION_REGIONS,
-];
+const REGIONS: Region[] = [];
 
 /* ---------------------------------------------------------------- markers */
 
@@ -527,9 +219,12 @@ function renderLedger(): string {
     '|---|---:|---|---|',
     ...rows,
     '',
-    'The marked regions live in the documents that state the numbers: ' +
-      REGIONS.map((r) => `[\`${r.file}\`](../${r.file}) \`${r.id}\``).join(', ') +
-      '.  Regenerate everything with `pnpm run counts`; `validate` runs `pnpm run counts:check` after `parity`.',
+    REGIONS.length > 0
+      ? 'The marked regions live in the documents that state the numbers: ' +
+        REGIONS.map((r) => `[\`${r.file}\`](../${r.file}) \`${r.id}\``).join(', ') +
+        '.  Regenerate everything with `pnpm run counts`; `validate` runs `pnpm run counts:check` after `parity`.'
+      : 'No document of this repository states a measured number yet, so no region is marked. ' +
+        'Regenerate everything with `pnpm run counts`; `validate` runs `pnpm run counts:check` after `parity`.',
     '',
     '`pnpm run build` re-syncs every region before the render (`syncCounts()` in ' +
       '`scripts/build.ts`), because the numbers the manuscript prints come from them. That makes the suite ' +
