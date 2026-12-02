@@ -99,3 +99,4 @@ evidence and the method.>
 
 | id | title | status | date | file |
 |---|---|---|---|---|
+| `SCF-001` | Scaffold of 06-law-instrument: donor, method, layout and gate status | applied | 2026-12-02 | [20261202_SCF-001_scaffold_and_gate_status.md](20261202_SCF-001_scaffold_and_gate_status.md) |
