@@ -88,6 +88,17 @@ distinct keys and nine entries never cited. Counting every cite form gives
 299 occurrences and 199 distinct keys, equal to the bibitem set; the
 "never cited" list above was an artefact of that regex and is withdrawn.
 
+**Second pass (2026-12-02).** Three of the five rows this report lists as
+unverifiable were reached by a second search and corrected in
+`fix(citation): confirm the three records a second pass could reach`:
+`hermite1858` (the 1858 *Comptes rendus* scan confirms volume 46, pages
+508-515, so its "no authority" note is withdrawn), `hurwitz1898` (the
+Göttingen scan confirms pages 309-316 and the published orthography
+*Variabeln*, so the title is corrected and the note withdrawn) and
+`sierra2009` (ISBN 978-84-92774-04-3 from INSPIRE-HEP and Documat fixes
+the volume year 2009 against the preprint's 2008 header). `programa` and
+`tamayo2009` remain without an authority and are carried to `DEC-001`.
+
 ## Per-row verification (199 rows)
 
 ### Shard 1 — `alamoudi2007` … `dardashti2019` (40 keys)

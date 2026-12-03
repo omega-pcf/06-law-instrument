@@ -2564,8 +2564,7 @@
     },
     "container-title": "Comptes rendus de l'Académie des sciences",
     "volume": "46",
-    "page": "508-515",
-    "note": "No authority consulted confirms the volume and pagination."
+    "page": "508-515"
   },
   {
     "id": "hessen351",
@@ -2718,7 +2717,7 @@
   {
     "id": "hurwitz1898",
     "type": "article-journal",
-    "title": "Über die Composition der quadratischen Formen von beliebig vielen Variablen",
+    "title": "Über die Composition der quadratischen Formen von beliebig vielen Variabeln",
     "author": [
       {
         "given": "A.",
@@ -2733,8 +2732,7 @@
       ]
     },
     "container-title": "Nachr. Ges. Wiss. Göttingen",
-    "page": "309-316",
-    "note": "No authority consulted confirms the pagination; the 1963 Mathematische Werke reprint was rejected as a different artefact."
+    "page": "309-316"
   },
   {
     "id": "jaffequinn1993",
@@ -4237,7 +4235,8 @@
     },
     "container-title": "Julio Abad, in Memoriam",
     "URL": "https://arxiv.org/abs/1012.4264",
-    "note": "arXiv:1012.4264. Venue year unconfirmed: the preprint's running header reads 2008, the volume ISBN record 2009; arXiv posting December 2010."
+    "note": "arXiv:1012.4264; the volume year 2009 is stated by its ISBN 978-84-92774-04-3 (INSPIRE-HEP, Documat), while the preprint's running header reads 2008.",
+    "ISBN": "978-84-92774-04-3"
   },
   {
     "id": "sjolinwirling2021",
