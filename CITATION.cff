@@ -1601,7 +1601,6 @@ references:
     date-published: 1858-01-01
     year: 1858
     journal: Comptes rendus de l'Académie des sciences
-    notes: No authority consulted confirms the volume and pagination.
     start: "508"
     end: "515"
     type: article
@@ -1703,12 +1702,10 @@ references:
   - authors:
       - family-names: Hurwitz
         given-names: A.
-    title: Über die Composition der quadratischen Formen von beliebig vielen Variablen
+    title: Über die Composition der quadratischen Formen von beliebig vielen Variabeln
     date-published: 1898-01-01
     year: 1898
     journal: Nachr. Ges. Wiss. Göttingen
-    notes: No authority consulted confirms the pagination; the 1963 Mathematische
-      Werke reprint was rejected as a different artefact.
     start: "309"
     end: "316"
     type: article
@@ -2660,6 +2657,8 @@ references:
     identifiers:
       - type: url
         value: https://arxiv.org/abs/1012.4264
+      - type: other
+        value: urn:isbn:978-84-92774-04-3
     title: A physics pathway to the Riemann hypothesis
     url: https://arxiv.org/abs/1012.4264
     date-published: 2009-01-01
@@ -2673,9 +2672,11 @@ references:
         given-names: M. F.
       - family-names: Sesma
         given-names: J.
+    isbn: 978-84-92774-04-3
     journal: Julio Abad, in Memoriam
-    notes: "arXiv:1012.4264. Venue year unconfirmed: the preprint's running header
-      reads 2008, the volume ISBN record 2009; arXiv posting December 2010."
+    notes: arXiv:1012.4264; the volume year 2009 is stated by its ISBN
+      978-84-92774-04-3 (INSPIRE-HEP, Documat), while the preprint's running
+      header reads 2008.
     type: generic
   - authors:
       - family-names: Sjölin Wirling
