@@ -1,6 +1,7 @@
 import { spawnSync } from 'child_process';
 import { existsSync, mkdirSync, readFileSync, renameSync, rmSync, statSync } from 'fs';
 import { getSourceEpoch } from '../utils/git.js';
+import { writeBuildDate } from '../utils/builddate.js';
 import type { ReleaseConfig } from '../types.js';
 
 /**
@@ -33,6 +34,8 @@ export interface LatexmkResult {
   status: number | null;
   stdout: string;
   stderr: string;
+  /** Why `status` is null (spawn failure) or who killed the client (signal). */
+  error?: string;
 }
 
 export interface CompileOptions {
@@ -42,6 +45,63 @@ export interface CompileOptions {
    * the swap is exercised without a TeX installation.
    */
   runLatexmk?: () => LatexmkResult;
+}
+
+/** The slice of `spawnSync` the runner needs; the test fakes it. */
+export type SpawnFn = (command: string, args: string[]) => {
+  status: number | null;
+  stdout: string | null;
+  stderr: string | null;
+  error?: Error & { code?: string };
+  signal?: NodeJS.Signals | null;
+};
+
+const spawnDocker: SpawnFn = (command, args) =>
+  spawnSync(command, args, {
+    stdio: 'pipe',
+    encoding: 'utf8',
+    maxBuffer: 10 * 1024 * 1024,
+  });
+
+function waitMs(ms: number): void {
+  Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, ms);
+}
+
+/**
+ * `status: null` means the client itself never ran: the spawn failed (a fork
+ * under load returns EAGAIN, an exhausted cgroup refuses the pid) or it was
+ * killed before reporting. Both causes are transient by nature, so they get
+ * exactly one retry after a short wait; a real latexmk exit code is never
+ * retried, and the cause rides along so the failure names it instead of only
+ * "exit code null".
+ */
+export function spawnLatexmk(args: string[], spawn: SpawnFn = spawnDocker): LatexmkResult {
+  for (let attempt = 0; ; attempt += 1) {
+    // PATH first, then the absolute locations: a shell whose PATH has lost the
+    // system directories must still find the docker CLI (a release run once
+    // failed with `spawnSync docker ENOENT` while /usr/bin/docker was there).
+    let result = spawn('docker', args);
+    for (const bin of ['/usr/bin/docker', '/snap/bin/docker']) {
+      if (result.error?.code !== 'ENOENT') break;
+      result = spawn(bin, args);
+    }
+    const cause =
+      result.error !== undefined
+        ? result.error.message
+        : result.signal !== undefined && result.signal !== null
+          ? `killed by ${result.signal}`
+          : undefined;
+    if (cause !== undefined && attempt === 0) {
+      waitMs(500);
+      continue;
+    }
+    return {
+      status: result.status,
+      stdout: result.stdout ?? '',
+      stderr: result.stderr ?? '',
+      ...(cause !== undefined ? { error: cause } : {}),
+    };
+  }
 }
 
 /**
@@ -83,6 +143,12 @@ export function compilePDF(
 
   console.log(`\n📄 Compiling PDF with SOURCE_DATE_EPOCH=${commitEpoch}...`);
   mkdirSync('build', { recursive: true });
+  // The date the paper prints cannot come from `\today`: pdfTeX honours
+  // SOURCE_DATE_EPOCH for the PDF timestamps but reads `\today` from the wall
+  // clock, which made the render reproducible only on the day it ran. The
+  // frontmatter inputs `build/builddate.tex`, written here from the same epoch
+  // that stamps the PDF, so the printed date and /CreationDate move together.
+  writeBuildDate(commitEpoch);
 
   console.log('  Running latexmk in Docker...');
   const cwd = process.cwd();
@@ -94,31 +160,21 @@ export function compilePDF(
     '-e', `SOURCE_DATE_EPOCH=${commitEpoch}`,
     '-e', 'LC_ALL=C',
     '-e', 'LANG=C',
-    // The paper prints `\today` ("last modified") in its date footnote, so the
-    // calendar date must be the commit's own date as git records it (%ci,
-    // UTC-6) and not the same instant read in UTC, which after 18:00 local
-    // would be the next day.  Still deterministic: the zone is fixed and the
-    // timestamp still comes from SOURCE_DATE_EPOCH, never from the clock.
-    // POSIX form, not America/Mexico_City: the build image carries no
-    // /usr/share/zoneinfo, so a named zone silently falls back to UTC.
+    // The printed date comes from build/builddate.tex, not from `\today`, so
+    // TZ only governs the timestamps of any task that formats a date itself.
+    // It must still be the project zone and not the same instant read in UTC,
+    // which after 18:00 local would be the next day.  POSIX form, not
+    // America/Mexico_City: the build image carries no /usr/share/zoneinfo, so
+    // a named zone silently falls back to UTC.
     '-e', 'TZ=CST6',
     ...DOCKER_TEX_ENV.split(' '),
     DOCKER_IMAGE,
     'latexmk', '-pdf', '-interaction=nonstopmode', sourceTex,
   ];
 
-  const runLatexmk =
-    options.runLatexmk ??
-    ((): LatexmkResult => {
-      const result = spawnSync('docker', args, {
-        stdio: 'pipe',
-        encoding: 'utf8',
-        maxBuffer: 10 * 1024 * 1024,
-      });
-      return { status: result.status, stdout: result.stdout, stderr: result.stderr };
-    });
+  const run = options.runLatexmk ?? ((): LatexmkResult => spawnLatexmk(args));
 
-  const result = runLatexmk();
+  const result = run();
 
   if (result.stdout) process.stdout.write(result.stdout);
   if (result.stderr) process.stderr.write(result.stderr);
@@ -136,9 +192,10 @@ export function compilePDF(
     // Fail loudly: a non-zero latexmk exit must abort the build even if a
     // stale PDF from a previous run is still on disk.
     if (result.status !== 0) {
-      printLogTail(`build/${baseName}.log`);
+      const cause = result.error === undefined ? '' : ` (${result.error})`;
+      if (cause === '') printLogTail(`build/${baseName}.log`);
       throw new Error(
-        `latexmk failed with exit code ${result.status} - see log tail above.`
+        `latexmk failed with exit code ${result.status}${cause} - see log tail above.`
       );
     }
     const bcfPath = `build/${baseName}.bcf`;
