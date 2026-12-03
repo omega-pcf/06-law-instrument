@@ -22,8 +22,8 @@ word does.
 | `MNT-001` | skill split and family documentation | **closed** | the family skill went 99,972 → 83,819 characters with three sections moved to its `references/`; `posted-content` corrected there and in the five siblings; the five-repository cardinal dropped from `docs/usage.md`, `docs/architecture.md`, `docs/citations.md` and `scripts/shared-files.json` of each sibling (commits `37cbf42`, `fc1120a`, `04ada1e`, `793f9e1`, `53be08d`) |
 | `MRG-001` | class conversion | **plan written — awaiting the order** | [20261202_MRG-001_class_conversion_plan.md](20261202_MRG-001_class_conversion_plan.md): eight zones, eight conflict classes, eight waves with gates; W2 is the only wave that edits `main.tex` |
 | `TST-001` | verification suite | **open — reconnaissance landed, harness next** | [20261202_TST-001_reconnaissance_and_port_plan.md](20261202_TST-001_reconnaissance_and_port_plan.md): 15 scripts classified (4 PORT, 6 DEFER, 4 FIGURE, 1 SKIP), the `tests/` layout, the honest gaps and six findings that go to the author; the port does not wait on `MRG-001` — only the `\testref` anchors and the counts regions do |
-| `FIG-001` | figures | **open — skipped for now** | one inline TikZ diagram and no external figure, so the operator skipped the wave; in its place an audit of the adapter's genericness for a repository without figures runs, and a specification follows only if it recommends a change |
-| `LEAN-001` | Lean project | **not applicable today — same treatment as the figures** | the manuscript cites no Lean declaration, so there is no `lean/` directory and no `verify:lean`; the genericness audit covers this shape together with the figure one |
+| `FIG-001` | figures | **open — skipped; audit landed, no change recommended** | [20261202_AUD-001_no_figure_no_lean_genericness.md](20261202_AUD-001_no_figure_no_lean_genericness.md): every figure seam sits in a non-pinned file and every gate is already green, so the recommendation is to change later with the first real figure and propagate nothing now; the files a future change would touch are listed there |
+| `LEAN-001` | Lean project | **not applicable today — audit landed, no change** | the manuscript cites no Lean declaration, so there is no `lean/` directory and no `verify:lean`; `AUD-001` measures the shape as standard against SPEC-004's declared composition and recommends no change on this side |
 | `REL-001` | publication | **open — an order is required** | no remote, no tag, no release, no Zenodo record (the `badge` region of the README is empty by design), no website entry |
 
 ## Carried pendings (measured, not decided)
@@ -32,10 +32,12 @@ word does.
   the manuscript's 199 distinct `\cite` keys are one and the same set; an
   earlier count of nine uncited entries came from an extraction that
   ignored `\cite[…]{…}` and is withdrawn (the note is in `CIT-001`).
-- **Five records no authority confirms** (`programa`, `hermite1858`,
-  `hurwitz1898`, `sierra2009`, `tamayo2009`) keep their shipped metadata
-  and are listed in `CIT-001`; two of them (`programa`, `hessen351`) carry
-  no `issued` date, since none exists.
+- **Two records still have no authority** — `programa` (a work in
+  preparation) and `tamayo2009` (the publisher dates the edition not at
+  all); they ride as **A4** and **A5** of `DEC-001`. The other three of the
+  five were reached by a second pass and corrected (`hermite1858`,
+  `hurwitz1898`, `sierra2009`), each with its scan named in `CIT-001`.
+  `hessen351` carries no `issued` date either, since none exists.
 - **Family wording still says five repositories** in files the manifest
   pins — `scripts/tasks/manifest.ts` (one line, after the family sync of
   2026-12-02 named all six in its own messages), five places of

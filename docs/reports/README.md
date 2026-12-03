@@ -104,3 +104,5 @@ evidence and the method.>
 | `PEND-001` | Wave status: what is closed, what is open, what waits on an order | live list | 2026-12-02 | [20261202_PEND-001_wave_status.md](20261202_PEND-001_wave_status.md) |
 | `MRG-001` | Plan for the conversion of the delivered `article` manuscript to the family's `amsart` and biblatex shape | plan — nothing applied | 2026-12-02 | [20261202_MRG-001_class_conversion_plan.md](20261202_MRG-001_class_conversion_plan.md) |
 | `TST-001` | Reconnaissance of the delivered round and its port plan for the verification suite | report only | 2026-12-02 | [20261202_TST-001_reconnaissance_and_port_plan.md](20261202_TST-001_reconnaissance_and_port_plan.md) |
+| `AUD-001` | Genericness of the adapter without an external figure and without a Lean project | report only | 2026-12-02 | [20261202_AUD-001_no_figure_no_lean_genericness.md](20261202_AUD-001_no_figure_no_lean_genericness.md) |
+| `DEC-001` | Decisions that belong to the principal author: the remnants of the first merge | open — awaiting the principal author | 2026-12-02 | [20261202_DEC-001_open_author_decisions.md](20261202_DEC-001_open_author_decisions.md) |
