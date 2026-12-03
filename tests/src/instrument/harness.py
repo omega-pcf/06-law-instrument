@@ -69,6 +69,7 @@ FIXTURES: tuple[str, ...] = (
     # Line 2 coding, samples, censuses and the registries of A.2
     "datos/linea2/codificacion_l2.json",
     "datos/linea2/l2_separaciones_precisas.json",
+    "datos/linea2/l2_amplitudes_periodos_r1.json",
     "datos/linea2/registro/codificacion_l2_muestras_2026-10-30.json",
     "datos/linea2/registro/lista_muestras.json",
     "datos/linea2/registro/codif_sec20_2026-11-01.json",

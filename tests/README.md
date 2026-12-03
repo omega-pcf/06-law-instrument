@@ -55,6 +55,13 @@ tests/
 
 ## What each module will back
 
+Landed in batch 1 and green: `test_corpus_consultas`,
+`test_dimension_estimates`, `test_acuerdos`, `test_relaciones`,
+`test_territorio` and `test_consultas_l2` — 169 tests together with the
+contract suite. Still planned: `test_periodos_estatus` and
+`test_cruces_l1`. `test_saturacion` is deferred until **A1** of `DEC-001`
+rules on the caption it would start red against.
+
 Each claim test owns the computation that produces its numbers and asserts
 them; no module under `tests/` imports a script of the round or anything
 under `rounds/`, so the port copies the *algorithms* (Wilson, Krippendorff
