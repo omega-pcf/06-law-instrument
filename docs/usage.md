@@ -183,11 +183,12 @@ from these subjects at each release.
   the pipeline detail lives in [architecture.md](architecture.md), and the
   row-by-row chain (source → generator → derived file) in
   [architecture.md §Sources of truth](architecture.md#sources-of-truth).
-- **Two printed forms (SPEC-004, amended 2026-11-20).** The page-1 line prints
+- **Two printed forms (SPEC-004, amended 2026-12-02).** The page-1 line prints
   the *release* identifier `vX.Y.Z` on the release path and a *development*
-  identifier `vX.Y.Z-dev@<shortsha>` (`…-dirty` with uncommitted changes) on
-  every other build. The development string is derived at build time from
-  `git rev-parse --short HEAD` + `git status --porcelain`, is display-only —
+  identifier `vX.Y.Z-dev@<id>` (`…-dirty` while the working-tree source digest
+  differs from HEAD's) on every other build. The id is the leading hex of the
+  same source digest that yields the build epoch (`scripts/utils/git.ts`), so
+  it follows the content, not the commit, and is display-only —
   it never enters `package.json`, `CITATION.cff`, `.zenodo.json`, the
   changelog, any tag, **nor `main.tex` in git**: `scripts/build.ts` injects it
   for the render and restores the original bytes, so the committed token is
