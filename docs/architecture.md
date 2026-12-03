@@ -17,9 +17,12 @@ pnpm run release
 
   → after:bump:
     → pnpm run build: orchestration script
-      → cleanup: removes previous document-v*.pdf
+      → cleanup: clears the build intermediates, preserving the versioned PDFs
       → citation: updates date-released, generates .bib and .zenodo.json
       → compile: Docker latexmk with SOURCE_DATE_EPOCH (git commit timestamp)
+      → swap: verifies the render (exit 0, non-empty file, non-empty pdftotext) and
+        renames it atomically onto build/document-vX.Y.Z.pdf
+      → cleanup: removes previous document-v*.pdf, only after a successful swap
       → checksums: SHA256 of the PDF
 
   → Git: commit + tag v${version} + push
@@ -38,6 +41,8 @@ pnpm run release
 **Docker pinned:** `kjarosh/latex:2024.4-full` (explicit version).
 
 Same commit = same PDF hash (guaranteed).
+
+**Atomic swap:** the versioned PDF is a tracked file, so it is never written in place. latexmk renders `build/main.pdf`, the render is verified (exit 0, non-empty file, non-empty `pdftotext` output) and only then renamed atomically onto `build/document-vX.Y.Z.pdf`; the previous versions are pruned afterwards. A failed build leaves the committed PDF byte-identical and removes its temporaries (`scripts/tasks/compile.ts`, pinned by `scripts/tests/atomic-pdf-swap.test.ts`).
 
 ## Structure
 
