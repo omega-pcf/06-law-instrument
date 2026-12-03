@@ -21,7 +21,7 @@ word does.
 | `BLD-001` | the v0.1.0 artifacts | **closed** | `chore(build): generate the v0.1.0 artifacts`; 59 pages, 0 `!`, 0 undefined citations or references in `build/main.log` |
 | `MNT-001` | skill split and family documentation | **closed** | the family skill went 99,972 → 83,819 characters with three sections moved to its `references/`; `posted-content` corrected there and in the five siblings; the five-repository cardinal dropped from `docs/usage.md`, `docs/architecture.md`, `docs/citations.md` and `scripts/shared-files.json` of each sibling (commits `37cbf42`, `fc1120a`, `04ada1e`, `793f9e1`, `53be08d`) |
 | `MRG-001` | class conversion | **plan written — awaiting the order** | [20261202_MRG-001_class_conversion_plan.md](20261202_MRG-001_class_conversion_plan.md): eight zones, eight conflict classes, eight waves with gates; W2 is the only wave that edits `main.tex` |
-| `TST-001` | verification suite | **open — reconnaissance in flight** | the round's scripts are inventoried against the statements they back; the port itself does not wait on `MRG-001` (the conversion does not touch the body), only the `\testref` anchors and the counts regions do |
+| `TST-001` | verification suite | **open — reconnaissance landed, harness next** | [20261202_TST-001_reconnaissance_and_port_plan.md](20261202_TST-001_reconnaissance_and_port_plan.md): 15 scripts classified (4 PORT, 6 DEFER, 4 FIGURE, 1 SKIP), the `tests/` layout, the honest gaps and six findings that go to the author; the port does not wait on `MRG-001` — only the `\testref` anchors and the counts regions do |
 | `FIG-001` | figures | **open — skipped for now** | one inline TikZ diagram and no external figure, so the operator skipped the wave; in its place an audit of the adapter's genericness for a repository without figures runs, and a specification follows only if it recommends a change |
 | `LEAN-001` | Lean project | **not applicable today — same treatment as the figures** | the manuscript cites no Lean declaration, so there is no `lean/` directory and no `verify:lean`; the genericness audit covers this shape together with the figure one |
 | `REL-001` | publication | **open — an order is required** | no remote, no tag, no release, no Zenodo record (the `badge` region of the README is empty by design), no website entry |
@@ -42,6 +42,12 @@ word does.
   `docs/reports/` of the siblings. A pinned file can only change with the
   port procedure (all repositories at once, then `pnpm run manifest` in
   each), so it is reported and not edited here.
+- **Six findings of the TST-001 reconnaissance belong to the principal
+  author** (a caption contradicted by its own data, a stale shipped output,
+  a script that no longer runs against the delivered data, a fixture trap
+  of ±27 records, the "20 % subsample" measured at 18.4 % and 23.8 %, and
+  a script that reproduces the discarded pass). They ride in `DEC-001`; the
+  manuscript is never edited by us to agree with its data.
 - **`docs/figures.md` joins the tree with the first figure**, and
   `docs/counts.md` grows its counters with `TST-001`; both are named in
   `docs/README.md` as documents that arrive with the work that produces
