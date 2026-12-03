@@ -61,6 +61,7 @@ import re
 from datetime import datetime
 from urllib.parse import parse_qs, urlparse
 
+from instrument.cells import number, row_in
 from instrument.constants import BASE_ALL, BASE_JOURNAL, SEED
 from instrument.harness import FIXTURES, load_fixture, read_manuscript, table_rows
 
@@ -106,21 +107,11 @@ ENDPOINT = "https://api.openalex.org/works?"
 
 # --------------------------------------------------------------------------
 # Local helpers. The harness keeps table cells as raw TeX and offers no
-# number parser, no group-aware reader and no URL reader; assertions live in
-# the tests, so these only parse or raise.
+# group-aware reader and no URL reader; assertions live in the tests, so
+# these only parse or raise. The grouped-integer cell (``number``) and the
+# unique-row match (``row_in``) are shared with test_consultas_l2 through
+# instrument.cells.
 # --------------------------------------------------------------------------
-def _number(cell: str) -> int:
-    """The integer a printed cell carries: ``58,996`` -> 58996.
-
-    Raises ``ValueError`` when the cell is not a plain grouped integer, so a
-    missing or reworded anchor fails loudly instead of skipping a figure.
-    """
-    text = cell.strip()
-    if not re.fullmatch(r"\d{1,3}(?:,\d{3})*", text):
-        raise ValueError(f"not a printed integer: {cell!r}")
-    return int(text.replace(",", ""))
-
-
 def _printed(pattern: str) -> str:
     """The first group ``pattern`` captures out of ``main.tex``."""
     match = re.search(pattern, read_manuscript())
@@ -149,17 +140,9 @@ def _groups() -> tuple[list[list[str]], list[list[str]]]:
     return rows[: cuts[0] + 1], rows[cuts[0] + 1 :]
 
 
-def _row_in(rows: list[list[str]], pattern: str) -> list[str]:
-    """The one row of ``rows`` whose first cell matches ``pattern``."""
-    matches = [cells for cells in rows if re.search(pattern, cells[0])]
-    if len(matches) != 1:
-        raise ValueError(f"{pattern!r}: {len(matches)} matching rows")
-    return matches[0]
-
-
 def _pair(cells: list[str]) -> tuple[int, int]:
     """The (All, Journal) pair a ``tab:consultas`` row prints."""
-    return _number(cells[1]), _number(cells[2])
+    return number(cells[1]), number(cells[2])
 
 
 def _ronda1_total(etiqueta: str) -> int:
@@ -213,7 +196,7 @@ def test_full_corpus_is_the_ronda1_base_total():
     total is the older snapshot of finding F4 and is deliberately not read
     here.
     """
-    printed = _number(_printed(r"No work in the full corpus \(([0-9,]+)\)"))
+    printed = number(_printed(r"No work in the full corpus \(([0-9,]+)\)"))
 
     assert printed == _ronda1_total("base todos")
     assert printed == BASE_ALL
@@ -228,10 +211,10 @@ def test_base_corpus_is_the_ronda1_journal_total():
     value is the ``base revista`` query of ``datos/ronda1_resultados.json``
     and the shared ``BASE_JOURNAL``.
     """
-    caption = _number(
+    caption = number(
         _printed(r"per thousand journal articles of the base corpus \(([0-9,]+)\)")
     )
-    abstract = _number(_printed(r"in the title or abstract \(([0-9,]+)\)"))
+    abstract = number(_printed(r"in the title or abstract \(([0-9,]+)\)"))
 
     assert caption == _ronda1_total("base revista")
     assert abstract == _ronda1_total("base revista")
@@ -251,8 +234,8 @@ def test_the_journal_share_of_the_field_is_48_percent():
     )
     assert match is not None, "the CQ2 share sentence of main.tex"
     journal, total, percent = (
-        _number(match.group(1)),
-        _number(match.group(2)),
+        number(match.group(1)),
+        number(match.group(2)),
         int(match.group(3)),
     )
 
@@ -272,7 +255,7 @@ def test_line1_base_s_row_is_the_ronda1_pair():
     ``BASE_ALL`` / ``BASE_JOURNAL``.
     """
     line1, _ = _groups()
-    printed = _pair(_row_in(line1, r"^\$S\$$"))
+    printed = _pair(row_in(line1, r"^\$S\$$"))
 
     assert printed == (_ronda1_total("base todos"), _ronda1_total("base revista"))
     assert printed == (BASE_ALL, BASE_JOURNAL)
@@ -286,7 +269,7 @@ def test_s_and_r_row_is_the_pc1_count():
     ``datos/pc1_final.json`` (fecha 2026-10-30): ``todos`` / ``revista``.
     """
     line1, _ = _groups()
-    printed = _pair(_row_in(line1, r"^\$S\\wedge R\$"))
+    printed = _pair(row_in(line1, r"^\$S\\wedge R\$"))
     counts = PC1["conteos"]["S_R"]
 
     assert printed == (counts["todos"], counts["revista"])
@@ -300,7 +283,7 @@ def test_s_and_u_row_is_the_pc1_count():
     file finding F4 points at, not the registry's older 6,500 / 1,281.
     """
     line1, _ = _groups()
-    printed = _pair(_row_in(line1, r"^\$S\\wedge U\$"))
+    printed = _pair(row_in(line1, r"^\$S\\wedge U\$"))
     counts = PC1["conteos"]["S_U"]
 
     assert printed == (counts["todos"], counts["revista"])
@@ -313,7 +296,7 @@ def test_s_and_u_and_r_row_is_the_pc1_count():
     Both are ``conteos.S_U_R`` of ``datos/pc1_final.json``.
     """
     line1, _ = _groups()
-    printed = _pair(_row_in(line1, r"^\$S\\wedge U\\wedge R\$"))
+    printed = _pair(row_in(line1, r"^\$S\\wedge U\\wedge R\$"))
     counts = PC1["conteos"]["S_U_R"]
 
     assert printed == (counts["todos"], counts["revista"])
@@ -328,7 +311,7 @@ def test_s_and_t_row_is_the_toy_registry_count_and_date():
     ``registro_toy_2026-11-03.json`` and the date is that file's ``fecha``.
     """
     line1, _ = _groups()
-    cells = _row_in(line1, r"^\$S\\wedge T\$")
+    cells = row_in(line1, r"^\$S\\wedge T\$")
 
     printed = _pair(cells)
     counts = TOY["conteos"]
@@ -349,7 +332,7 @@ def test_ads_cft_row_is_the_discussion_query_total():
     entries of ``consultas_openalex_l2_2026-10-30.json``.
     """
     line1, _ = _groups()
-    printed = _pair(_row_in(line1, r"AdS/CFT"))
+    printed = _pair(row_in(line1, r"AdS/CFT"))
 
     discusion = DEFINICION["consultas_discusion"]["adscft"]
     registry = [
@@ -371,7 +354,7 @@ def test_hilbert_polya_row_is_the_discussion_query_total():
     and the ``disc:hilbert_polya`` entries of the Line-2 registry.
     """
     line1, _ = _groups()
-    printed = _pair(_row_in(line1, r"Hilbert-Polya"))
+    printed = _pair(row_in(line1, r"Hilbert-Polya"))
 
     discusion = DEFINICION["consultas_discusion"]["hilbert_polya"]
     registry = [
@@ -393,7 +376,7 @@ def test_line2_base_s_row_is_the_registry_total():
     ``_res_S_raw.json``'s ``base`` list.
     """
     _, line2 = _groups()
-    printed = _pair(_row_in(line2, r"^\$S\$$"))
+    printed = _pair(row_in(line2, r"^\$S\$$"))
 
     registry = [
         entry["total"]
@@ -416,7 +399,7 @@ def test_black_hole_stratum_row_is_the_registry_difference():
     ``_res_S_raw.json`` already carries.
     """
     _, line2 = _groups()
-    printed = _pair(_row_in(line2, r"^Black-hole stratum"))
+    printed = _pair(row_in(line2, r"^Black-hole stratum"))
 
     def total(stratum: str, journal: bool) -> int:
         hits = [
@@ -450,7 +433,7 @@ def test_separations_row_is_the_precise_separations_count():
     whose ``formato`` is ``[revista, todos]``.
     """
     _, line2 = _groups()
-    printed = _pair(_row_in(line2, r"^Separations: \$S\$ without"))
+    printed = _pair(row_in(line2, r"^Separations: \$S\$ without"))
 
     lawvere = SEPARACIONES["conteos"]["Lawvere fixed point"]
 

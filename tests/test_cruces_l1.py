@@ -47,15 +47,19 @@ Fixtures (paths relative to ``rounds/v1``, read in place through
 
 Local helpers (the harness does not export them): ``_figure``, the
 printed figure of a token — a word («two») or digits with thousands
-separators («1,284») — and the cell parsers ``_estimate_cell`` /
-``_interval_cell``, which raise ``ValueError`` on a cell of the wrong
-shape and never assert.
+separators («1,284») — a shape only this module anchors on. The
+estimate and interval cells of ``tab:dimensiones`` are parsed by
+``instrument.cells.estimate_cell`` / ``interval_cell`` (the pair
+``test_relaciones`` parses the same way), which raise ``ValueError`` on
+a cell of the wrong shape and never assert.
 """
 from __future__ import annotations
 
 import collections
 import re
 
+from instrument.cells import estimate_cell as _estimate_cell
+from instrument.cells import interval_cell as _interval_cell
 from instrument.harness import load_fixture, read_manuscript, row, stratified_estimate
 
 TABLE = "tab:dimensiones"
@@ -99,9 +103,8 @@ _TOY_FOOTNOTE = re.compile(
     r" build or use a toy model"
 )
 
-# The cells of tab:dimensiones the cross-queries own: `$\sim$4`, `1--11`.
-_ESTIMATE = re.compile(r"(?:\$\\sim\$)?(\d+)")
-_INTERVAL = re.compile(r"(\d+)--(\d+)")
+# The cells of tab:dimensiones the cross-queries own: `$\sim$4`, `1--11`
+# — parsed by instrument.cells, the pair test_relaciones reads the same way.
 
 # English numerals of the sample sentence (main.tex prints them as words).
 _WORDS = {
@@ -127,22 +130,6 @@ def _figure(token: str) -> int:
         return _WORDS[token]
     except KeyError:
         raise ValueError(f"not a printed figure: {token!r}") from None
-
-
-def _estimate_cell(cell: str) -> int:
-    r"""The estimate of a cell (``$\sim$4``, ``$\sim$5``)."""
-    match = _ESTIMATE.fullmatch(cell)
-    if match is None:
-        raise ValueError(f"not an estimate cell of {TABLE}: {cell!r}")
-    return int(match.group(1))
-
-
-def _interval_cell(cell: str) -> tuple[int, int]:
-    """The printed 95 % Wilson interval of a sampled stratum."""
-    match = _INTERVAL.fullmatch(cell)
-    if match is None:
-        raise ValueError(f"not an interval cell of {TABLE}: {cell!r}")
-    return int(match.group(1)), int(match.group(2))
 
 
 def _sentence(pattern: re.Pattern) -> re.Match:
@@ -230,8 +217,8 @@ def test_sample_resolves_to_about_four_relevant_works():
     # The same figure and its interval as the tab:dimensiones cell.
     cells = row(TABLE, r"Representation and unification")
     assert cells is not None, "the CQ1 row of tab:dimensiones is missing"
-    assert _estimate_cell(cells[1]) == estimate
-    assert _interval_cell(cells[2]) == (lower, upper)
+    assert _estimate_cell(cells[1], TABLE) == estimate
+    assert _interval_cell(cells[2], TABLE) == (lower, upper)
 
 
 def test_s_u_r_is_38_of_1284_a_3_0_percent_share():
@@ -293,6 +280,6 @@ def test_toy_models_as_an_object_of_study_5_1_26():
     # and the Terms column that names the stratum total.
     cells = row(TABLE, r"Toy models")
     assert cells is not None, "the toy row of tab:dimensiones is missing"
-    assert _estimate_cell(cells[1]) == estimate
-    assert _interval_cell(cells[2]) == (lower, upper)
+    assert _estimate_cell(cells[1], TABLE) == estimate
+    assert _interval_cell(cells[2], TABLE) == (lower, upper)
     assert _figure(cells[4]) == stratum_total

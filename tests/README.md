@@ -24,6 +24,11 @@ tests/
 │   ├── constants.py              # neutral shared numbers: Z=1.96, TOL_ROUND=5,
 │   │                             #   BASE_ALL=55094, BASE_JOURNAL=26546, N_SECTIONS=46,
 │   │                             #   SAMPLE_MIN/MID/MAX=20/50/77, SEED=7
+│   ├── cells.py                  # the table-cell / row helpers the claim tests
+│   │                             #   parse the same way: number(cell),
+│   │                             #   estimate_cell(cell, table),
+│   │                             #   interval_cell(cell, table),
+│   │                             #   row_in(rows, pattern[, scope])
 │   └── harness.py                # REPO_ROOT, MAIN_TEX, read_manuscript(),
 │                                 #   table_rows(label) / row(label, key), load_fixture()
 │                                 #   (+ FIXTURES), wilson(p,n),
@@ -112,9 +117,11 @@ Wilson interval.
   `tests/test_contract.py` over `sys.modules` and over the AST of every
   `.py` under `tests/`. The four FIGURE writers belong to
   `scripts/figures/`; no test may import them or any other script.
-* **No helper asserts or prints.** `instrument.constants` and
-  `instrument.harness` hold values and pure functions only; assertions
-  live in the tests, and the suite's contract is values, not stdout.
+* **No helper asserts or prints.** `instrument.constants`,
+  `instrument.harness` and `instrument.cells` hold values and pure
+  functions only (a malformed cell raises `ValueError`, never an
+  `assert`); assertions live in the tests, and the suite's contract is
+  values, not stdout.
 * **Fixtures are the round's committed data**, read in place under
   `rounds/v1/` through `instrument.harness.load_fixture`; `tests/`
   carries nothing the round does not ship (TST-001 §3), and a script

@@ -36,6 +36,7 @@ from __future__ import annotations
 
 import re
 
+from instrument.cells import number, row_in
 from instrument.harness import load_fixture, read_manuscript, row, table_rows
 
 # The shipped JSON this module reads in place (all declared in
@@ -50,20 +51,6 @@ SEPARACIONES = load_fixture("datos/linea2/l2_separaciones_precisas.json")
 
 # The row label this module anchors on.
 TABLE = "tab:consultas"
-
-
-def _number(cell: str) -> int:
-    """The integer a numeric cell prints: ``58,996`` -> 58996.
-
-    Local to this module: the harness keeps cells as raw TeX and offers no
-    number parser, and its helpers may not assert. Raises ``ValueError``
-    when the cell is not a plain grouped integer (a missing anchor shows
-    up as an error, never as a silently skipped figure).
-    """
-    text = cell.strip()
-    if not re.fullmatch(r"\d{1,3}(?:,\d{3})*", text):
-        raise ValueError(f"not a printed integer: {cell!r}")
-    return int(text.replace(",", ""))
 
 
 def _line2_rows() -> list[list[str]]:
@@ -82,11 +69,12 @@ def _line2_rows() -> list[list[str]]:
 
 
 def _line2_row(pattern: str) -> list[str]:
-    """The single row of the Line-2 group whose first cell matches ``pattern``."""
-    matches = [cells for cells in _line2_rows() if re.search(pattern, cells[0])]
-    if len(matches) != 1:
-        raise ValueError(f"{pattern!r}: {len(matches)} matching Line-2 rows")
-    return matches[0]
+    """The single row of the Line-2 group whose first cell matches ``pattern``.
+
+    The group is this module's to delimit; the unique-row match itself is
+    ``instrument.cells.row_in`` (shared with test_corpus_consultas).
+    """
+    return row_in(_line2_rows(), pattern, scope="Line-2 rows")
 
 
 def _total(query_id: str, stratum: str, journal: bool) -> int:
@@ -117,7 +105,7 @@ def test_line2_base_s_row_equals_the_registry_total():
     ``_res_S_raw.json``.
     """
     printed = _line2_row(r"^\$S\$")
-    printed_all, printed_journal = _number(printed[1]), _number(printed[2])
+    printed_all, printed_journal = number(printed[1]), number(printed[2])
 
     assert printed_all == _total("base", "S", journal=False)
     assert printed_all == RES_S["base"][1]
@@ -133,7 +121,7 @@ def test_black_hole_stratum_all_is_164634_minus_11860():
     ``base``/``BH_y_S`` totals and the raw counts of ``_res_BH_raw.json``
     (format note: estrato BH = col1 − col3 for All).
     """
-    printed = _number(_line2_row(r"^Black-hole stratum")[1])
+    printed = number(_line2_row(r"^Black-hole stratum")[1])
 
     bh_all = _total("base", "BH", journal=False)
     bh_and_s_all = _total("base", "BH_y_S", journal=False)
@@ -151,7 +139,7 @@ def test_black_hole_stratum_journal_is_96161_minus_5792():
     ``90,369``. Same sources as the All cell, on the ``solo_revista`` side
     (``_res_BH_raw.json``: estrato BH = col0 − col2 for journals).
     """
-    printed = _number(_line2_row(r"^Black-hole stratum")[2])
+    printed = number(_line2_row(r"^Black-hole stratum")[2])
 
     bh_journal = _total("base", "BH", journal=True)
     bh_and_s_journal = _total("base", "BH_y_S", journal=True)
@@ -171,7 +159,7 @@ def test_separations_row_is_the_precise_separations_count():
     ``formato`` is ``[revista, todos]``.
     """
     printed = _line2_row(r'^Separations: \$S\$ without .*Lawvere fixed point')
-    printed_all, printed_journal = _number(printed[1]), _number(printed[2])
+    printed_all, printed_journal = number(printed[1]), number(printed[2])
 
     lawvere = SEPARACIONES["conteos"]["Lawvere fixed point"]
 
@@ -188,7 +176,7 @@ def test_adscft_row_equals_the_registry_discusion_total():
     """
     printed = row(TABLE, "AdS/CFT")
     assert printed is not None
-    printed_all, printed_journal = _number(printed[1]), _number(printed[2])
+    printed_all, printed_journal = number(printed[1]), number(printed[2])
 
     discusion = DEFINICION["consultas_discusion"]["adscft"]
 
@@ -206,7 +194,7 @@ def test_hilbert_polya_row_equals_the_registry_discusion_total():
     """
     printed = row(TABLE, "Hilbert-Polya")
     assert printed is not None
-    printed_all, printed_journal = _number(printed[1]), _number(printed[2])
+    printed_all, printed_journal = number(printed[1]), number(printed[2])
 
     discusion = DEFINICION["consultas_discusion"]["hilbert_polya"]
 
@@ -237,7 +225,7 @@ def test_matriz2_separations_union_equals_the_registry():
         r"union in journals: \$S\$ ([\d,]+); black holes ([\d,]+)", headers[0]
     )
     assert printed is not None, headers[0]
-    printed_s, printed_bh = _number(printed.group(1)), _number(printed.group(2))
+    printed_s, printed_bh = number(printed.group(1)), number(printed.group(2))
 
     res_s = RES_S["rel:separaciones"]
     raw = RES_BH["datos"]["rel:separaciones"]

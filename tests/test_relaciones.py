@@ -68,9 +68,12 @@ circularity``), so the anchor convention has nothing to parse and this
 module does not assert it.
 
 Local helpers (the harness does not export them): ``_norm``, the round's
-``norm()`` for the ``separacion`` / ``uso`` fields; the cell parsers
-``_estimate_cell`` / ``_interval_cell`` / ``_of_cell``, which raise
-``ValueError`` on a cell of the wrong shape and never assert.
+``norm()`` for the ``separacion`` / ``uso`` fields, and ``_of_cell``,
+which reads the ``4 of 803`` cell — a shape only this module anchors on.
+The estimate and the interval cells are parsed by
+``instrument.cells.estimate_cell`` / ``interval_cell`` (the pair
+``test_cruces_l1`` parses the same way), which raise ``ValueError`` on a
+cell of the wrong shape and never assert.
 """
 from __future__ import annotations
 
@@ -81,6 +84,8 @@ from typing import Any
 
 import pytest
 
+from instrument.cells import estimate_cell as _estimate_cell
+from instrument.cells import interval_cell as _interval_cell
 from instrument.harness import (
     load_fixture,
     read_manuscript,
@@ -105,9 +110,9 @@ REGISTRY_REL = "datos/linea2/registro/consultas_openalex_l2_2026-10-30.json"
 
 # Anchor grammar: the estimate optionally carries `$\sim$`, the interval is
 # `lo--hi`, the limits row prints `4 of 803`, and the two §-sentences keep
-# their figures between fixed words. Figures here are plain integers.
-_ESTIMATE = re.compile(r"(?:\$\\sim\$)?(\d+)")
-_INTERVAL = re.compile(r"(\d+)--(\d+)")
+# their figures between fixed words. Figures here are plain integers —
+# the estimate and interval cells are parsed by instrument.cells, the
+# `4 of 803` cell by `_of_cell` below.
 _OF = re.compile(r"(\d+) of (\d+)")
 _HP_SENTENCE = re.compile(
     r"in all of OpenAlex only (\d+) journal articles"
@@ -125,22 +130,6 @@ def _norm(value: Any) -> str:
         .encode("ascii", "ignore")
         .decode()
     )
-
-
-def _estimate_cell(cell: str) -> int:
-    r"""The estimate of a cell (``$\sim$815``, ``17``, ``0``, ``38``)."""
-    match = _ESTIMATE.fullmatch(cell)
-    if match is None:
-        raise ValueError(f"not an estimate cell of {TABLE}: {cell!r}")
-    return int(match.group(1))
-
-
-def _interval_cell(cell: str) -> tuple[int, int]:
-    """The printed 95 % Wilson interval of a sampled relation."""
-    match = _INTERVAL.fullmatch(cell)
-    if match is None:
-        raise ValueError(f"not an interval cell of {TABLE}: {cell!r}")
-    return int(match.group(1)), int(match.group(2))
 
 
 def _of_cell(cell: str) -> tuple[int, int]:
@@ -396,11 +385,11 @@ def test_line2_estimate_row(label: str, item: str) -> None:
     _name, estimate_cell, interval_cell = cells
 
     estimate, lower, upper = _estimate(item)
-    assert _estimate_cell(estimate_cell) == estimate, (
+    assert _estimate_cell(estimate_cell, TABLE) == estimate, (
         f"{TABLE}: {label!r} prints estimate {estimate_cell!r}, "
         f"recomputed {estimate}"
     )
-    assert _interval_cell(interval_cell) == (lower, upper), (
+    assert _interval_cell(interval_cell, TABLE) == (lower, upper), (
         f"{TABLE}: {label!r} prints CI {interval_cell!r}, "
         f"recomputed {lower}--{upper}"
     )
@@ -420,7 +409,7 @@ def test_the_census_row_is_the_census_of_the_methods() -> None:
     _name, estimate_cell, interval_cell = cells
 
     estimate, lower, upper = _estimate("rel:metodos_teorias")
-    assert _estimate_cell(estimate_cell) == estimate, (
+    assert _estimate_cell(estimate_cell, TABLE) == estimate, (
         f"{TABLE}: census row prints {estimate_cell!r}, recomputed {estimate}"
     )
     assert interval_cell == "census", (
@@ -443,7 +432,7 @@ def test_absent_object_row_is_zero(label: str, source: str, term: str) -> None:
     _name, estimate_cell, interval_cell = cells
 
     computed = _journal_count(source, term)
-    assert _estimate_cell(estimate_cell) == computed, (
+    assert _estimate_cell(estimate_cell, TABLE) == computed, (
         f"{TABLE}: {label!r} prints {estimate_cell!r}, the {source} fixture "
         f"counts {computed} journal articles for {term!r}"
     )
@@ -462,7 +451,7 @@ def test_the_hilbert_polya_row_counts_all_of_openalex() -> None:
 
     journals, _all_types = _hilbert_polya()
     registry_journals, _registry_all = _hilbert_polya_registry()
-    assert _estimate_cell(estimate_cell) == journals == registry_journals, (
+    assert _estimate_cell(estimate_cell, TABLE) == journals == registry_journals, (
         f"{TABLE}: Hilbert--Pólya row prints {estimate_cell!r}, "
         f"the definition fixture recomputes {journals} and the query "
         f"registry {registry_journals}"
