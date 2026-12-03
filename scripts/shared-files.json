@@ -23,7 +23,7 @@
     "scripts/tasks/csl-validate.ts": "7f239d19b2d8f70343199d63125800504a9833dca6fa78c93052bb3721c7039f",
     "scripts/tasks/manifest.ts": "6ae8c337a28ef181b1a609da2f430f6e50a848df9206f5ae29452c4a586cdf5b",
     "scripts/tasks/parity.ts": "1fbbf9662be25d1aa1864641a5cb2c2351ff03526d2e107bc056cccdd9075147",
-    "scripts/tasks/preprint-notes.ts": "8a67ceee6e42bbfa32ae1f2be4d4d0eea738656bf343c89f41f8dfe428b1d832",
+    "scripts/tasks/preprint-notes.ts": "10fa86a0f2975f2392f8bbf3c92457ed8d725f2e1668d2bf1b631ac8b0091d20",
     "scripts/tasks/selfcitations.ts": "e947f0969357ff1c393b8ef5188dcc76e99a53763821b2d211b74d19999a0aee",
     "scripts/types.ts": "e7fc5ee14bb47d5c6ece4134c03a367f4996196852ebf5caee012506b6156249",
     "scripts/types/global.d.ts": "4db2b226aabceeaeb8044153383732af681c086fca3199b2246b9babde324c39",
