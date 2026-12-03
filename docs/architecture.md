@@ -19,7 +19,7 @@ pnpm run release
     → pnpm run build: orchestration script
       → cleanup: clears the build intermediates, preserving the versioned PDFs
       → citation: updates date-released, generates .bib and .zenodo.json
-      → compile: Docker latexmk with SOURCE_DATE_EPOCH (git commit timestamp)
+      → compile: Docker latexmk with SOURCE_DATE_EPOCH (content-derived epoch)
       → swap: verifies the render (exit 0, non-empty file, non-empty pdftotext) and
         renames it atomically onto build/document-vX.Y.Z.pdf
       → cleanup: removes previous document-v*.pdf, only after a successful swap
@@ -34,13 +34,15 @@ pnpm run release
 
 ## Reproducibility
 
-**SOURCE_DATE_EPOCH:** Extracted from `git log -1 --pretty=%ct`.
+**SOURCE_DATE_EPOCH:** Derived from the content of the sources (`scripts/utils/git.ts`): a SHA-256 over the render's source files, mapped into a fixed two-year window, so the same tree yields the same epoch before and after the commit that records it.
+
+**Printed date:** the page-1 "Last modified" date derives from the content epoch, not the wall clock. `compile.ts` writes `build/builddate.tex` (`\def\builddate{Month D, YYYY}`) from that epoch and the frontmatter prints `\builddate`; `\today` is never rendered. The printed date and `/CreationDate` therefore move together, and a tree rendered two days apart is byte-identical (`scripts/tests/build-date.test.ts`).
 
 **LaTeX primitives:** `\pdfinfoomitdate=1`, `\pdftrailerid{}`, etc. (see `main.tex`).
 
 **Docker pinned:** `kjarosh/latex:2024.4-full` (explicit version).
 
-Same commit = same PDF hash (guaranteed).
+Same source tree = same PDF hash (guaranteed).
 
 **Atomic swap:** the versioned PDF is a tracked file, so it is never written in place. latexmk renders `build/main.pdf`, the render is verified (exit 0, non-empty file, non-empty `pdftotext` output) and only then renamed atomically onto `build/document-vX.Y.Z.pdf`; the previous versions are pruned afterwards. A failed build leaves the committed PDF byte-identical and removes its temporaries (`scripts/tasks/compile.ts`, pinned by `scripts/tests/atomic-pdf-swap.test.ts`).
 
@@ -91,7 +93,7 @@ links them instead of repeating them.
 | 3 | Citation identity and references | `CITATION.cff` — `authors`, `license`, `repository-code` (the identity root); its `references` come from row 1 | `citation.ts` reads the CFF, overwrites only `version`, `date-released`, `title`, `abstract`, `keywords` and `doi`, and rebuilds `references` from `citation.csl.json` via citation-js | `.zenodo.json` (rebuilt from the CFF) |
 | 4 | README self-citation regions | `CITATION.cff` + `package.json` `metadata.citationKey` | `scripts/tasks/selfcitations.ts` (idempotent: `f(f(x)) = f(x)`) | the `badge` and `citation` regions of `README.md` |
 | 5 | Printed version | `package.json` `version`, clean `X.Y.Z` | `selfcitations.ts` writes the token between the `id="version"` markers of `main.tex`; `scripts/build.ts` injects `vX.Y.Z-dev@<shortsha>` for the render and restores the source bytes; `@release-it/bumper` copies the value on release | `CITATION.cff` `version`, `pyproject.toml` `project.version`, the `Version:` token of the page-1 footnote |
-| 6 | Dates | the commit (`git log -1 --pretty=%ct`) read in the project's fixed zone | `scripts/utils/git.ts` → `SOURCE_DATE_EPOCH` plus `TZ=CST6` for latexmk in Docker; `citation.ts` pins `process.env.TZ = 'CST6'` and formats with `todayInProjectZone()` | `CITATION.cff` `date-released`, `.zenodo.json` `publication_date`, the `\today` of the PDF |
+| 6 | Dates | the content of the render's sources (`scripts/utils/git.ts`) read in the project's fixed zone | `git.ts` → `SOURCE_DATE_EPOCH`; `compile.ts` writes `build/builddate.tex` from the same epoch and passes `TZ=CST6` to latexmk; `citation.ts` pins `process.env.TZ = 'CST6'` and formats with `todayInProjectZone()` | `CITATION.cff` `date-released`, `.zenodo.json` `publication_date`, the `\builddate` of the page-1 footnote |
 | 7 | Figures | the generators registered in `scripts/figures/` — none yet: the manuscript carries no external figure | `pnpm run figures` (`uv run python scripts/figures/main.py`) | the `images/*.pdf` of the registered generators, byte-stable across runs |
 | 8 | Counts | the measurements of the working tree (no editable origin) | `scripts/tasks/counts.ts`, the counter table of this repository by design (SPEC-004 §3.1) — `pnpm run counts`, `pnpm run counts:check` inside `validate`, and `build.ts` `syncCounts()` before every render | the marked regions of the living documents and `docs/counts.md` |
 | 9 | Shared files | `scripts/shared-files.json` — the family's byte-identity manifest: every file the repositories of the family must carry unchanged, pinned with its SHA-256 (SPEC-004 §3) | `scripts/tasks/manifest.ts` — `pnpm run manifest` rewrites the hashes from the working tree, `pnpm run manifest:check` runs inside `validate` after `counts:check` | the pinned hashes themselves; a listed file edited in one repository only fails `manifest:check`, naming the file and both digests |

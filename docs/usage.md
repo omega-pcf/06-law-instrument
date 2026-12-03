@@ -18,6 +18,11 @@ versions only afterwards. A failed build therefore leaves the committed PDF
 byte-identical instead of deleting it; `scripts/tests/atomic-pdf-swap.test.ts`
 pins that property (`pnpm run test:build`).
 
+The date printed on page 1 derives from the content epoch, not the wall clock:
+the build writes `build/builddate.tex` from the same epoch that stamps the PDF,
+so the printed date and `/CreationDate` follow the source tree together
+(`scripts/tests/build-date.test.ts`).
+
 ## Counts
 
 The numbers the documentation states about the repository — the pytest suite
