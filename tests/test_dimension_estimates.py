@@ -49,6 +49,12 @@ is ``round`` of the recomputation, an interval the two rounded bounds, a
 per-thousand figure ``round(1000 × that integer / 26,546, 1)`` — the
 round's own rule (its ``por mil (del estimado publicado)``), whose
 denominator the caption states and this module pins to ``BASE_JOURNAL``.
+The five figures whose printed integer is *not* the recomputed one are
+the exception: they are asserted under the round's own rule instead —
+the estimate at ``TOL_ROUND``, the per-thousand from the published
+estimate — each in the test that states the rule it implements and
+cites the ``comprobar`` call it copies (the list at the end of this
+docstring).
 
 ==============================  ==========================================
 figure as main.tex prints it    anchor
@@ -65,9 +71,9 @@ figure as main.tex prints it    anchor
 control rows)                   ``^Theory of representation``
 ==============================  ==========================================
 
-Honest gaps (TST-001 §4): five figures of the table do **not** reproduce
-as exact integers, so no assertion is written for them here — they are
-listed with their values rather than pinned to a tolerance:
+Five figures of the table do **not** reproduce as exact integers; each
+of them is asserted under the round's own rule instead of exact
+equality (TST-001 §4):
 
 * ``Methodological`` — main.tex prints ``190``, the blind coding gives
   ``185.8758 → 186`` (its per-thousand prints ``7.2``, the recomputation
@@ -80,10 +86,15 @@ listed with their values rather than pinned to a tolerance:
 All three are inside the slack the round itself allows: its
 ``comprobar(…, tol=5)`` — the ``TOL_ROUND`` of ``instrument.constants``,
 the manuscript's own rounding of «unos 190» — accepts them, and the round
-reports 88 of 88 figures matching. This module does not encode that
-tolerance: the printed figure is either the recomputed integer or it is
-left to the report above. The interval of those three rows and the
-per-thousand of the metaphysical row are asserted normally.
+reports 88 of 88 figures matching. So this module encodes that rule:
+the three estimates are asserted within ``TOL_ROUND`` of ``round`` of
+the recomputation (the round compares ``round(e, 1)`` with the printed
+figure), and the two per-thousand figures are computed from the
+published estimate (the round's ``por mil (del estimado publicado)``) —
+five assertions, each in a test that states the rule it implements and
+cites the ``comprobar`` call it copies. The interval of those three
+rows and the per-thousand of the metaphysical row keep their exact
+assertions.
 """
 from __future__ import annotations
 
@@ -93,7 +104,7 @@ from typing import Any
 
 import pytest
 
-from instrument.constants import BASE_JOURNAL
+from instrument.constants import BASE_JOURNAL, TOL_ROUND
 from instrument.harness import (
     load_fixture,
     read_manuscript,
@@ -239,8 +250,10 @@ ROWS: tuple[tuple[str, str, str], ...] = (
 )
 
 # Rows whose printed estimate / per-thousand figure is not the recomputed
-# integer — the honest gaps of the docstring, stated here so the omission
-# is visible next to the assertions that remain.
+# integer — the five figures of the docstring's list, stated here so both
+# parametrizations sit next to each other: ESTIMATE_ROWS / PER_THOUSAND_ROWS
+# exclude them from the exact tests, the two row tuples after them feed the
+# tests that assert them under the round's own rule.
 NO_EXACT_ESTIMATE = frozenset(
     {
         r"^Methodological$",
@@ -255,6 +268,16 @@ NO_EXACT_PER_THOUSAND = frozenset(
 ESTIMATE_ROWS = tuple(entry for entry in ROWS if entry[2] not in NO_EXACT_ESTIMATE)
 PER_THOUSAND_ROWS = tuple(
     entry for entry in ROWS if entry[2] not in NO_EXACT_PER_THOUSAND
+)
+
+# The same rows the other way round — the five assertions the exact tests
+# exclude: 3 estimates compared at TOL_ROUND, 2 per-thousand figures taken
+# from the published estimate (the round's own rules, in the tests below).
+ESTIMATE_TOL_ROWS = tuple(
+    entry for entry in ROWS if entry[2] in NO_EXACT_ESTIMATE
+)
+PER_THOUSAND_PUBLISHED_ROWS = tuple(
+    entry for entry in ROWS if entry[2] in NO_EXACT_PER_THOUSAND
 )
 
 # The two control rows: (row anchor, terms that identify the subject in a
@@ -376,6 +399,36 @@ def test_the_printed_estimate_is_the_recomputed_stratified_estimate(
 
 
 @pytest.mark.parametrize(
+    "dimension, clase, row_key",
+    ESTIMATE_TOL_ROWS,
+    ids=[f"{d}-{c}" for d, c, _r in ESTIMATE_TOL_ROWS],
+)
+def test_the_printed_estimate_is_the_recomputed_one_within_the_rounds_slack(
+    dimension: str, clase: str, row_key: str
+) -> None:
+    """The ``Relevant`` cell of the three slack rows, at ``TOL_ROUND``.
+
+    The round's own rule, copied from ``reproducir_estimaciones.py``:
+    ``comprobar(f'T3 {k}: estimado', round(e, 1), est_pub, tol=5)`` —
+    its ``igual`` passes when ``abs(a - b) <= tol + 1e-9``, ``a`` is
+    ``round(e, 1)`` of the recomputation, ``b`` the published figure,
+    and ``tol=5`` is ``TOL_ROUND`` of ``instrument.constants``, the
+    slack of the manuscript's own rounding («unos 190»).
+    """
+    cells = _cells(row_key)
+    printed = _figure(cells[1])
+    estimate, _lower, _upper = _line1_estimate(dimension, clase)
+    recomputed = round(estimate, 1)
+    # reproducir_estimaciones.py: comprobar('T3 …: estimado',
+    # round(e, 1), est_pub, tol=5) → abs(recalculado − publicado) <= tol + 1e-9.
+    assert abs(printed - recomputed) <= TOL_ROUND + 1e-9, (
+        f"{cells[0]}: main.tex prints {printed}, comprobar(tol="
+        f"{TOL_ROUND}) accepts {recomputed} (recomputation {estimate:.4f}) "
+        f"— outside the round's own slack"
+    )
+
+
+@pytest.mark.parametrize(
     "dimension, clase, row_key", ROWS, ids=[f"{d}-{c}" for d, c, _r in ROWS]
 )
 def test_the_printed_interval_is_the_sum_of_the_stratum_wilson_bounds(
@@ -408,6 +461,37 @@ def test_the_printed_per_thousand_is_the_estimate_over_the_base_corpus(
     assert printed == computed, (
         f"{cells[0]}: main.tex prints {printed} per thousand, the estimate "
         f"{round(estimate)} over {BASE_JOURNAL} gives {computed}"
+    )
+
+
+@pytest.mark.parametrize(
+    "dimension, clase, row_key",
+    PER_THOUSAND_PUBLISHED_ROWS,
+    ids=[f"{d}-{c}" for d, c, _r in PER_THOUSAND_PUBLISHED_ROWS],
+)
+def test_the_printed_per_thousand_is_the_published_estimate_over_the_base(
+    dimension: str, clase: str, row_key: str
+) -> None:
+    """The ``Per thousand`` cell of the two slack rows, from the published estimate.
+
+    The round's own rule, copied from ``reproducir_estimaciones.py``:
+    ``comprobar(f'T3 {k}: por mil (del estimado publicado)',
+    round(1000 * est_pub / BASE_REV, 1), pm_pub, tol=0.05)`` — the
+    per-thousand is computed from the estimate the manuscript publishes
+    (``est_pub``), not from the recomputation (the round's
+    ``por mil (del estimado publicado)``), compared at ``tol=0.05`` by
+    the same ``abs(a - b) <= tol + 1e-9``; ``BASE_REV`` is
+    ``BASE_JOURNAL`` here, the denominator the caption states.
+    """
+    cells = _cells(row_key)
+    printed = _decimal(cells[3])
+    published = _figure(cells[1])
+    computed = round(1000 * published / BASE_JOURNAL, 1)
+    # reproducir_estimaciones.py: comprobar('T3 …: por mil (del estimado
+    # publicado)', round(1000 * est_pub / BASE_REV, 1), pm_pub, tol=0.05).
+    assert abs(printed - computed) <= 0.05 + 1e-9, (
+        f"{cells[0]}: main.tex prints {printed} per thousand, the published "
+        f"estimate {published} over {BASE_JOURNAL} gives {computed}"
     )
 
 
