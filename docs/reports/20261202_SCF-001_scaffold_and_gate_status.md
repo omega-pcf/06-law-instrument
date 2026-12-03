@@ -40,9 +40,9 @@ cross-check:
 | Inline math spans (`$…$`) | 215, mostly set symbols (`$S$`, `$R$`, `$U$`) |
 | Figures | 1 environment, a TikZ triangle (`fig:triangulo`); `\includegraphics` = 0 |
 | Tables | 5 environments (4 `longtable`), all inline |
-| Bibliography | 199 `\bibitem`, 233 `\cite`, 190 distinct cited keys |
+| Bibliography | 199 `\bibitem`, 299 `\cite` in all forms (including `\cite[…]{…}`), 199 distinct cited keys |
 | Cited key without an entry | 0 |
-| Entry never cited | 9 (`archer1998`, `benton1998`, `boethius1867`, `collier1998`, `descartes1637d`, `harremadden1975`, `kaplan1964`, `maslow1966`, `tamayo2009`) |
+| Entry never cited | 0 — the bibitem set and the distinct cite-key set are the same 199 keys |
 | Pages | 59 (received English PDF 59, received Spanish PDF 57) |
 
 The round also ships its own analysis material — the extensive protocol, the

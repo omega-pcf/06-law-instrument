@@ -28,11 +28,10 @@ word does.
 
 ## Carried pendings (measured, not decided)
 
-- **Nine entries are never cited.** `archer1998`, `benton1998`,
-  `boethius1867`, `collier1998`, `descartes1637d`, `harremadden1975`,
-  `kaplan1964`, `maslow1966`, `tamayo2009` keep their records because the
-  bibliography prints them; whether the manuscript should cite them is the
-  author's.
+- **The citation sets are exact.** The record ids, the `\bibitem` keys and
+  the manuscript's 199 distinct `\cite` keys are one and the same set; an
+  earlier count of nine uncited entries came from an extraction that
+  ignored `\cite[…]{…}` and is withdrawn (the note is in `CIT-001`).
 - **Five records no authority confirms** (`programa`, `hermite1858`,
   `hurwitz1898`, `sierra2009`, `tamayo2009`) keep their shipped metadata
   and are listed in `CIT-001`; two of them (`programa`, `hessen351`) carry
