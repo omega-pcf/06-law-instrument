@@ -37,11 +37,21 @@ word does.
   and are listed in `CIT-001`; two of them (`programa`, `hessen351`) carry
   no `issued` date, since none exists.
 - **Family wording still says five repositories** in files the manifest
-  pins — `scripts/tasks/manifest.ts`, `docs/witness-contract.md`,
-  `docs/witness-decisions.md` — and in the dated `docs/specs/` and
-  `docs/reports/` of the siblings. A pinned file can only change with the
-  port procedure (all repositories at once, then `pnpm run manifest` in
-  each), so it is reported and not edited here.
+  pins — `scripts/tasks/manifest.ts` (one line, after the family sync of
+  2026-12-02 named all six in its own messages), five places of
+  `docs/witness-contract.md` and two of `docs/witness-decisions.md` — and
+  in the dated `docs/specs/` and `docs/reports/` of the siblings. A pinned
+  file can only change with the port procedure (all repositories at once,
+  then `pnpm run manifest` in each), so it is reported and not edited here.
+- **A concurrent family sync landed here on 2026-12-02 at 19:17** —
+  `chore(scripts): sync the family pipeline into 06`, `feat(build): skip
+  csl validation when no csl file exists`, `chore(shared): sync the witness
+  docs and repin the family manifest`, `chore(build): rebuild the pdf on
+  the content epoch`: the content-derived build epoch, the preprint-notes
+  task with its release hooks and manifest pin, the witness documents'
+  text, and the skip that lets a repository without a citation source pass
+  the schema gate. `pnpm run validate` was re-run after it and exits 0 with
+  27 shared files pinned.
 - **Six findings of the TST-001 reconnaissance belong to the principal
   author** (a caption contradicted by its own data, a stale shipped output,
   a script that no longer runs against the delivered data, a fixture trap
