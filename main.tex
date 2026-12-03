@@ -1,34 +1,53 @@
-\documentclass[11pt,a4paper]{article}
-\usepackage{iftex}
-\ifPDFTeX
-  \usepackage[utf8]{inputenc}
-  \usepackage[T1]{fontenc}
-  \IfFileExists{lmodern.sty}{\usepackage{lmodern}}{}
-\else
-  \usepackage{fontspec}
-  \IfFontExistsTF{Latin Modern Roman}{\setmainfont{Latin Modern Roman}}{}
-\fi
+\pdfoutput=1
+\documentclass[11pt,reqno]{amsart}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+% U+2212 (minus sign) reaches the bibliography through biber when a title
+% carries a Unicode superscript minus; pdflatex has no default mapping for it.
+\DeclareUnicodeCharacter{2212}{-}
+\IfFileExists{lmodern.sty}{\usepackage{lmodern}}{}
 \usepackage[english]{babel}
 \usepackage{amsmath,amssymb}
+\usepackage{mathtools}
 \usepackage{longtable,booktabs,array,multirow}
 \usepackage{enumitem}
 \usepackage{tikz}
-\usepackage[hidelinks]{hyperref}
+\usepackage{float}
+\usepackage{graphicx}
+\usepackage{xcolor}\definecolor{linkred}{rgb}{0.78,0.08,0.12}
 \usepackage[margin=3cm]{geometry}
 \usepackage[htt]{hyphenat}
 \setlength{\emergencystretch}{3em}
+\usepackage[backend=biber,style=numeric,sorting=nyt,giveninits=true,doi=true,url=true,isbn=false]{biblatex}
+\addbibresource{src/bibliography.bib}
+\AtEveryBibitem{\iffieldundef{doi}{}{\clearfield{url}}}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,urlcolor=blue,linkcolor=linkred,citecolor=blue}
 
 \newcommand{\pendiente}[1]{\textbf{[To be completed: #1]}}
 \newcommand{\Fun}{\mathbb{F}_1}
 
-\title{The Law of the Instrument in Theoretical Physics\\
-\large Outline of a research program on the problems of quantum gravity}
-\author{Jorge Armando González García$^{1}$, Víctor Manuel González García$^{1}$,\\
-Itzel Marion Dressler Pérez$^{2}$ and Luz María García Ordóñez$^{1}$\\[1.5ex]
-{\small $^{1}$TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research \& Development Division,}\\
-{\small Naucalpan de Juárez, State of Mexico, Mexico}\\
-{\small $^{2}$Independent researcher}\\
-{\small Correspondence: \texttt{jorge@ttamayo.com}}}
+\title[The Law of the Instrument in Theoretical Physics]{The Law of the Instrument in Theoretical Physics\\
+Outline of a research program on the problems of quantum gravity}
+% amsart prints the \address/\email blocks from \enddoc@text, i.e. at the end
+% of the document; the byline follows the manuscript (González García,
+% González García, Dressler Pérez, García Ordóñez), so the institutional
+% address is declared once for each group that carries it and the three
+% institutional e-mail addresses are listed with the first group; the
+% independent author keeps her own address and e-mail.
+\author[J. A. González García et al.]{Jorge Armando González García}
+\author[]{Víctor Manuel González García}
+\address{TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research \& Development Division,
+Naucalpan de Juárez, State of Mexico, Mexico}
+\email{jorge@ttamayo.com, victor@ttamayo.com, luz@ttamayo.com}
+\author[]{Itzel Marion Dressler Pérez}
+\address{Independent researcher}
+\email{itzel@omega-pcf.com}
+\author[]{Luz María García Ordóñez}
+\address{TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research \& Development Division,
+Naucalpan de Juárez, State of Mexico, Mexico}
+\renewcommand{\datename}{\textbf{Received:}}
 % The page-1 date line carries the release version between the selfcite
 % markers: `pnpm run selfcitations` writes the clean `vX.Y.Z` of package.json
 % between them, `pnpm run build` swaps in `vX.Y.Z-dev@<sha>` for the render and
@@ -39,13 +58,14 @@ Itzel Marion Dressler Pérez$^{2}$ and Luz María García Ordóñez$^{1}$\\[1.5e
 % selfcite:end id="version"
 
 \begin{document}
-\maketitle
 
 \begin{abstract}
 \noindent Could the resolution of the problems of quantum gravity be hindered by the man-with-a-hammer syndrome? That is, could it be the representational limitations of the mathematical tools the discipline uses that make its problems hard to solve? In this article we review the relevant literature qualitatively and quantitatively, and we outline a research program supported by preliminary evidence. The procedure and the data are published so that the analysis can be reproduced.
 \end{abstract}
 
-\noindent\textbf{Keywords:} quantum gravity; string theory; representation; critical realism; epistemic fallacy; law of the instrument; Kant; digital humanities.
+\keywords{quantum gravity; string theory; representation; critical realism; epistemic fallacy; law of the instrument; Kant; digital humanities}
+
+\maketitle
 
 \tableofcontents
 
