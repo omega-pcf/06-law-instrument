@@ -21,7 +21,7 @@ word does.
 | `BLD-001` | the v0.1.0 artifacts | **closed** | `chore(build): generate the v0.1.0 artifacts`; 59 pages, 0 `!`, 0 undefined citations or references in `build/main.log` |
 | `MNT-001` | skill split and family documentation | **closed** | the family skill went 99,972 → 83,819 characters with three sections moved to its `references/`; `posted-content` corrected there and in the five siblings; the five-repository cardinal dropped from `docs/usage.md`, `docs/architecture.md`, `docs/citations.md` and `scripts/shared-files.json` of each sibling (commits `37cbf42`, `fc1120a`, `04ada1e`, `793f9e1`, `53be08d`) |
 | `MRG-001` | class conversion | **plan written — awaiting the order** | [20261202_MRG-001_class_conversion_plan.md](20261202_MRG-001_class_conversion_plan.md): eight zones, eight conflict classes, eight waves with gates; W2 is the only wave that edits `main.tex` |
-| `TST-001` | verification suite | **open — reconnaissance landed, harness next** | [20261202_TST-001_reconnaissance_and_port_plan.md](20261202_TST-001_reconnaissance_and_port_plan.md): 15 scripts classified (4 PORT, 6 DEFER, 4 FIGURE, 1 SKIP), the `tests/` layout, the honest gaps and six findings that go to the author; the port does not wait on `MRG-001` — only the `\testref` anchors and the counts regions do |
+| `TST-001` | verification suite | **committed — harness plus the eight planned modules; `test_saturacion` waits on DEC-001 A1** | [20261202_TST-001_reconnaissance_and_port_plan.md](20261202_TST-001_reconnaissance_and_port_plan.md): 15 scripts classified (4 PORT, 6 DEFER, 4 FIGURE, 1 SKIP), the `tests/` layout, the honest gaps and six findings that go to the author; the port does not wait on `MRG-001` — only the `\testref` anchors and the counts regions do |
 | `FIG-001` | figures | **open — skipped; audit landed, no change recommended** | [20261202_AUD-001_no_figure_no_lean_genericness.md](20261202_AUD-001_no_figure_no_lean_genericness.md): every figure seam sits in a non-pinned file and every gate is already green, so the recommendation is to change later with the first real figure and propagate nothing now; the files a future change would touch are listed there |
 | `LEAN-001` | Lean project | **not applicable today — audit landed, no change** | the manuscript cites no Lean declaration, so there is no `lean/` directory and no `verify:lean`; `AUD-001` measures the shape as standard against SPEC-004's declared composition and recommends no change on this side |
 | `REL-001` | publication | **open — an order is required** | no remote, no tag, no release, no Zenodo record (the `badge` region of the README is empty by design), no website entry |
@@ -61,6 +61,17 @@ word does.
   a script that reproduces the discarded pass). They ride in `DEC-001`; the
   manuscript is never edited by us to agree with its data.
 - **`docs/figures.md` joins the tree with the first figure**, and
+- **The verification suite has landed**: the harness
+  (`tests/src/instrument/`), the contract checks and eight claim modules —
+  estimates, relations, agreements, corpus and queries, Line-2 registry,
+  territory, periods and status, cross-queries — with 198 tests green under
+  `verify:py`, which `validate` runs. The five estimates that exact
+  equality refused are asserted under the round's own rule (`comprobar`
+  tolerance five; per-thousand from the published estimate), and a
+  mutation in a scratch copy outside the repository fails them, so they are
+  not vacuous. What is left of the wave: `test_saturacion`, waiting on
+  **A1**, and the consolidation of the table parsers each module copied
+  locally.
   `docs/counts.md` grows its counters with `TST-001`; both are named in
   `docs/README.md` as documents that arrive with the work that produces
   them.
