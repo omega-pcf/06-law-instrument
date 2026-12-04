@@ -62,9 +62,12 @@ tests/
 
 Landed and green: `test_corpus_consultas`, `test_dimension_estimates`,
 `test_acuerdos`, `test_relaciones`, `test_territorio`,
-`test_consultas_l2`, `test_periodos_estatus` and `test_cruces_l1` — 198
-tests together with the contract suite. `test_saturacion` is deferred
-until **A1** of `DEC-001` rules on the caption it would start red against.
+`test_consultas_l2`, `test_periodos_estatus`, `test_cruces_l1` and
+`test_saturacion` — 207 tests together with the contract suite. The
+saturation module asserts the caption against
+`datos/ronda3_resultados.json`, the authoritative end state; the round-2
+snapshot `datos/saturacion_r2.json` is asserted only as superseded
+(finding F2).
 
 Each claim test owns the computation that produces its numbers and asserts
 them; no module under `tests/` imports a script of the round or anything
