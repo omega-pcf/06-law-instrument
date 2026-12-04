@@ -116,5 +116,9 @@ pending here unless a different wording is wanted.
   wording that still counts five repositories are **migration work**:
   they belong to the pass that completes the migration and to the release
   that follows, not to a decision about the paper.
-- A proofread of the prose is the one structural item of the plan that
-  was never run: the conversion measured structure, not sentences.
+- The prose has now been proofread end to end: 167 findings, all of them
+  wording, agreement, punctuation, terminology or clarity, and none that
+  changes a number or an argument — the thirteen that touch a figure are
+  listed first. They are collected in `PRF-001` with a line number and a
+  suggested correction each; nothing was edited, because the sentences are
+  the author's.
