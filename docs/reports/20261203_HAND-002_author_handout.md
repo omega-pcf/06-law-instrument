@@ -56,14 +56,26 @@ falsifiability, landscape, metaphysics, ontology), and the appendix dates
 the whole table to one day while two of its rows carry later dates.
 
 This is agreed rather than pending: **every query gets its own date, and
-the eight samples are re-run with the filter.** The re-run is starting
-now. What it can change for the paper: if a re-run with the filter turns
-a term's sample into one with no relevant work, that term stays excluded
-as the rule says — which moves the *Terms* column of `tab:dimensiones`
-and nothing else, since the estimates come from the stratified samples,
-not from the precision samples. The result of the re-run comes back as a
-delta: which terms move, and whether the sentence of section 3.5 needs
-the filter stated for the precision samples too.
+the eight samples are re-run with the filter.** The re-run is done. It
+changes almost nothing: seven of the eight terms keep their status, so no
+term enters or leaves any vocabulary and seven rows of `tab:dimensiones`
+cannot move. The eighth, falsifiability, would flip to excluded on its
+20-record sample (no relevant work in it), but the round's own coded
+evidence contradicts that — `testability` was coded on 70 journal records
+with 6 relevant — so it is reported as an inconsistency to resolve and
+was **not** applied.
+
+What is at stake if it ever is: the *Methodological* row alone. Dropping
+the whole tested group would take its *Terms* from 1,940 to about 107,
+and its estimate would fall sharply, because stratum B is 1,652 of the
+1,865 journal records of that dimension. Section 3.5 needs the filter
+stated for the precision samples, or *always* qualified: without it their
+pools are 30–60 % larger, and structural realism's pool of 32 against a
+journal pool of 4 triggers the *“or in all of them if there are fewer”*
+clause — a census of four. One caveat that belongs with all of it: part
+of every difference is the index drifting since 30 October, not the
+filter — re-running the shipped URL today returns a different sample than
+the one recorded.
 
 ### 3. Whether to restate anything in section 3.4
 

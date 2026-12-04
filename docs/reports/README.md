@@ -108,3 +108,4 @@ evidence and the method.>
 | `DEC-001` | Decisions that belong to the principal author: the remnants of the first merge | open — awaiting the principal author | 2026-12-02 | [20261202_DEC-001_open_author_decisions.md](20261202_DEC-001_open_author_decisions.md) |
 | `HAND-001` | Handoff of the first merge wave | open — for the principal author | 2026-12-03 | [20261203_HAND-001_handoff.md](20261203_HAND-001_handoff.md) |
 | `HAND-002` | What is open, for the principal author | open — awaiting the principal author | 2026-12-03 | [20261203_HAND-002_author_handout.md](20261203_HAND-002_author_handout.md) |
+| `QRY-001` | The eight precision samples without a journal filter | report — executed, nothing changed | 2026-12-03 | [20261203_QRY-001_sample_filter_recheck.md](20261203_QRY-001_sample_filter_recheck.md) |
