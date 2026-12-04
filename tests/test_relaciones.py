@@ -60,8 +60,9 @@ mismatches, and this module re-expresses that check against ``main.tex``.
 
 Anchors: the cells of every row of ``\\label{tab:relaciones}`` through
 ``instrument.harness.table_rows`` / ``row``, plus the two sentences the
-table's numbers echo — ``in all of OpenAlex only 38 journal articles---
-866 records of all types`` (§4.2) and ``use as a technique predominates
+table's numbers echo — ``in all of OpenAlex, 866 records of all types
+name it in the title or abstract, of which only 38 are journal articles``
+(§4.2) and ``use predominates as a technique
 (19 of 26 works in the sample)`` (§CQ4, which README assigns to this
 module). §PC8's circularity claim prints no figure (``none invokes
 circularity``), so the anchor convention has nothing to parse and this
@@ -115,11 +116,11 @@ REGISTRY_REL = "datos/linea2/registro/consultas_openalex_l2_2026-10-30.json"
 # `4 of 803` cell by `_of_cell` below.
 _OF = re.compile(r"(\d+) of (\d+)")
 _HP_SENTENCE = re.compile(
-    r"in all of OpenAlex only (\d+) journal articles"
-    r"---(\d+) records of all types"
+    r"in all of OpenAlex, (\d+) records of all types"
+    r" name it in the title or abstract, of which only (\d+) are journal articles"
 )
 _PC4_SENTENCE = re.compile(
-    r"use as a technique predominates \((\d+) of (\d+) works in the sample\)"
+    r"use predominates as a technique \((\d+) of (\d+) works in the sample\)"
 )
 
 
@@ -456,9 +457,9 @@ def test_the_hilbert_polya_row_counts_all_of_openalex() -> None:
         f"the definition fixture recomputes {journals} and the query "
         f"registry {registry_journals}"
     )
-    assert interval_cell == "---", (
+    assert interval_cell == "census", (
         f"{TABLE}: Hilbert--Pólya row prints CI {interval_cell!r}, "
-        f"expected '---'"
+        f"expected 'census'"
     )
 
 
@@ -466,7 +467,7 @@ def test_the_hilbert_polya_sentence_gives_both_counts() -> None:
     """§4.2: 38 journal articles, 866 records of all types."""
     match = _HP_SENTENCE.search(read_manuscript())
     assert match is not None, "the §4.2 Hilbert--Pólya sentence left main.tex"
-    journals, all_types = int(match.group(1)), int(match.group(2))
+    all_types, journals = int(match.group(1)), int(match.group(2))
 
     computed_journals, computed_all = _hilbert_polya()
     assert journals == computed_journals, (

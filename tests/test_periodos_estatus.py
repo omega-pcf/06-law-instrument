@@ -149,20 +149,20 @@ _REPRESENTATIONAL_FLAT = re.compile(
     r"The representational dimension stays flat \(\$\\times\$([0-9.]+)\)"
 )
 _GROW_MOST = "the ones that grow most in proportion"
-_TRIPLES_DOUBLES = "the first triples and the second doubles"
+_TRIPLES_DOUBLES = "the first triples and the second more than doubles"
 _FORMATIVE_DECLINES = "The formative dimension declines."
 
 _STATUS_ENUM = re.compile(
     r"the proportion in journals ranges from (?P<vacuum>\d+)\\% in vacuum"
-    r" selection to (?P<metaphysical>\d+)\\% in the metaphysical dimension,"
+    r" selection down to (?P<ontological>\d+)\\% in the ontological dimension:"
+    r" (?P<metaphysical>\d+)\\% in the metaphysical,"
     r" (?P<three_dimensions>\d+)\\% in the methodological, the"
     r" representational, and the formative, and"
-    r" (?P<epistemological>\d+)\\% and (?P<ontological>\d+)\\% in the"
-    r" epistemological and the ontological"
+    r" (?P<epistemological>\d+)\\% in the epistemological"
 )
 _LESS_THAN_THE_FIELD = (
     "What is written on each of the dimensions reaches the journals less"
-    " than what is written in the field in general"
+    " often than work in the field as a whole"
 )
 _FIELD_SHARE = re.compile(
     r"(?P<journal>[\d,]+) of the (?P<total>[\d,]+) on string theory or"
@@ -397,7 +397,7 @@ def test_the_qualitative_change_claims_of_the_paragraph_hold() -> None:
     """§4.1 prose: grows / triples / doubles / declines / grows most.
 
     Anchors: the claim sentences of the ``Series by period`` paragraph
-    (``the first triples and the second doubles``, ``The formative
+    (``the first triples and the second more than doubles``, ``The formative
     dimension declines``, ``the ones that grow most in proportion``) and
     the ``Change`` cell of each dimension named by them. Each claim is
     checked against the printed ratio and against the ratio computed from
@@ -410,7 +410,7 @@ def test_the_qualitative_change_claims_of_the_paragraph_hold() -> None:
 
     claims: tuple[tuple[str, str, Callable[[float], bool]], ...] = (
         ("epistemologica", "the first triples", lambda value: value >= 3),
-        ("metafisica", "the second doubles", lambda value: value >= 2),
+        ("metafisica", "the second more than doubles", lambda value: value >= 2),
         ("formativa", "the formative dimension declines", lambda value: value < 1),
         ("ontologica", "the foundational dimensions grow", lambda value: value > 1),
         ("metodologica", "the foundational dimensions grow", lambda value: value > 1),
@@ -498,7 +498,7 @@ def test_the_field_share_sentence_prints_26546_of_55094_and_48_percent() -> None
 
 def test_every_dimension_reaches_the_journals_less_than_the_field() -> None:
     """CQ2: what is written on each dimension reaches the journals less
-    than what is written in the field in general.
+    often than work in the field as a whole.
 
     Anchors: the comparison sentence of the ``Publication status (CQ2)``
     paragraph plus the figures already printed by this module's other

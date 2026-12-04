@@ -84,8 +84,8 @@ _SAMPLE = re.compile(
     r" as a problem,"
     r" (?P<partial>\w+) treat it partially,"
     r" (?P<passing>\w+) use the terms in passing,"
-    r" and (?P<speculative>\w+) are speculative frameworks:"
-    r" about (?P<estimate>\d+) relevant works in journals"
+    r" and (?P<speculative>\w+) are speculative frameworks\."
+    r" Scaling up, about (?P<estimate>\d+) relevant works in journals"
 )
 _TOP25 = re.compile(
     r"Those same (?P<relevant>\w+) are the only relevant ones"

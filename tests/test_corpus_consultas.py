@@ -447,7 +447,8 @@ def test_every_query_url_targets_the_openalex_endpoint_with_the_printed_filter()
     """§3.6/A.2: every query hits the OpenAlex works endpoint with the filter.
 
     Anchors: ``the filter \\texttt{title\\_and\\_abstract.search}`` (§3.6)
-    and ``Queries to the OpenAlex API of October 30, 2026, filter
+    and ``Queries to the OpenAlex API of October 30, 2026, with re-runs
+    on October 31 and November 3, 2026, using the filter
     \\texttt{title\\_and\\_abstract.search}`` (A.2) — both print the same
     token. Every URL of the two Line-1 registries, of
     ``ronda1_resultados.json`` and of the Line-2 registry starts with the
@@ -456,7 +457,8 @@ def test_every_query_url_targets_the_openalex_endpoint_with_the_printed_filter()
     """
     token = _texttt(r"the filter \\texttt\{(title\\_and\\_abstract\.search)\}")
     appendix_token = _texttt(
-        r"Queries to the OpenAlex API of \w+ \d+, \d{4}, filter "
+        r"Queries to the OpenAlex API of \w+ \d+, \d{4}, with re-runs on "
+        r"\w+ \d+ and \w+ \d+, \d{4}, using the filter "
         r"\\texttt\{(title\\_and\\_abstract\.search)\}"
     )
     assert token == appendix_token == "title_and_abstract.search"

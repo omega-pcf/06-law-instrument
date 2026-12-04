@@ -21,15 +21,15 @@ figure as main.tex prints it     pairs (fixture)             anchor
 ``\alpha=0.65``, n = 21         L1 metaphysical, P vs ¬P    footnote of ``tab:dimensiones`` (line 390)
                                                               §5 ``… metaphysical dimension``
 ``0.76`` (first Line-1 pass)    L1 first pass ↔ blind       §3.5 ``Coders and artificial…``
-``\alpha=0.75``, n = 417        L2 class, all pairs         §4.2 ``… agreement on the class``
+``\alpha=0.75``, n = 417        L2 class, all pairs         §4.2 ``… agreement on the relevance class``
                                                               §5 ``Line~2 (relevance, …)``
-``\alpha=0.69``                L2 use, both-R pairs        §4.3 CQ4 ``… on this criterion is``
+``\alpha=0.69``                L2 use, both-R pairs        §4.3 CQ4 ``… on this criterion was``
                                                               §5 ``technique or structure``
 ``\alpha=0.58``                L2 side, both-R pairs       §4.3 CQ5 ``… was insufficient``
                                                               §5 ``side criterion (CQ5)``
 ``\alpha=0.61``, n = 500        L2 first pass ↔ blind       §3.5 ``… $\alpha=0.61$ in Line~2``
 ``\alpha=1``, n = 18            2nd coder, relevance        §5 ``reviewed 18 records``
-``\alpha=0.15``, n = 9          2nd coder, use, both-R      §5 ``… over 9 records``
+``\alpha=0.15``, n = 9          2nd coder, use, both-R      §5 ``… on 9 records``
 9 of 10 (toy agreement)         ``toy_codif_c{1,2}``        §5 ``agreed on 9 of 10 records``
 8 of 13 (toy, title-only T)     ``toy_codif_c1``            §5 ``8 of the 13 technical records``
 ===============================  ==========================  =====================================
@@ -184,12 +184,12 @@ def test_linea1_acuerdo_ciego_alpha_090():
 
 
 def test_linea1_metafisica_alpha_065_sobre_21_registros():
-    """Footnote of tab:dimensiones and §5: α = 0.65 over 21 metaphysical records."""
+    """Footnote of tab:dimensiones and §5: α = 0.65 on 21 metaphysical records."""
     pares = [(a, b) for a, b in _linea1_pares() if b["dimension"] == "metafisica"]
     computed = _alpha([(a["clase"] == "P", b["clase"] == "P") for a, b in pares])
     for match in (
-        _anchor(r"its inter-coder agreement was \$\\alpha=([0-9.]+)\$ over (\d+) records"),
-        _anchor(r"metaphysical dimension \(\$\\alpha=([0-9.]+)\$, over (\d+) records\)"),
+        _anchor(r"its inter-coder agreement was \$\\alpha=([0-9.]+)\$ on (\d+) records"),
+        _anchor(r"metaphysical dimension \(\$\\alpha=([0-9.]+)\$, on (\d+) records\)"),
     ):
         assert float(match.group(1)) == computed
         assert len(pares) == int(match.group(2)) == 21
@@ -213,7 +213,7 @@ def test_linea2_clase_alpha_075():
     assert len(pares) == 417
     computed = _alpha([(a["clase"], b["clase"]) for a, b in pares])
     for match in (
-        _anchor(r"per stratum, coded blind \(agreement on the class \$\\alpha=([0-9.]+)\$\)"),
+        _anchor(r"per stratum, coded blind \(agreement on the relevance class \$\\alpha=([0-9.]+)\$\)"),
         _anchor(r"Line~2 \(relevance, \$\\alpha=([0-9.]+)\$; technique or structure"),
     ):
         assert float(match.group(1)) == computed
@@ -225,7 +225,7 @@ def test_linea2_uso_alpha_069():
     computed = _alpha([(a["uso"], b["uso"]) for a, b in pares])
     for match in (
         _anchor(
-            r"Inter-coder agreement on this criterion is \$\\alpha=([0-9.]+)\$,"
+            r"Inter-coder agreement on this criterion was \$\\alpha=([0-9.]+)\$,"
             r" so the result is provisional"
         ),
         _anchor(r"technique or structure, \$\\alpha=([0-9.]+)\$\); the side criterion"),
@@ -264,11 +264,11 @@ def test_linea2_primera_clasificacion_alpha_061():
 
 
 def test_linea2_codificador2_pertinencia_alpha_1():
-    """§5: the second coder reviewed 18 records; relevance coincided in all (α = 1)."""
+    """§5: the second coder reviewed 18 records; the relevance codes coincided in all (α = 1)."""
     pares = _linea2_codificador2_pares()
     computed = _alpha([(a["clase"] == "R", b["clase"] == "R") for a, b in pares])
     match = _anchor(
-        r"a second coder reviewed (\d+) records: relevance coincided in all of them"
+        r"a second coder reviewed (\d+) records: the relevance codes coincided in all of them"
         r" \(\$\\alpha=([0-9.]+)\$\)"
     )
     assert len(pares) == int(match.group(1)) == 18
@@ -281,7 +281,7 @@ def test_linea2_codificador2_uso_alpha_015():
     computed = _alpha([(a["uso"], b["uso"]) for a, b in pares])
     match = _anchor(
         r"use as technique or structure did not reach agreement"
-        r" \(\$\\alpha=([0-9.]+)\$, over (\d+) records\)"
+        r" \(\$\\alpha=([0-9.]+)\$, on (\d+) records\)"
     )
     assert len(pares) == int(match.group(2)) == 9
     assert float(match.group(1)) == computed
