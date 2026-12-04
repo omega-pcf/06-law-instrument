@@ -580,7 +580,7 @@ def test_this_module_reads_only_declared_fixtures():
     """Every JSON this module loads is in ``instrument.harness.FIXTURES``.
 
     ``tests/test_contract.py`` proves each declared fixture resolves; this
-    proves the dependency runs the other way too — nothing under ``rounds/``
+    proves the dependency runs the other way too — nothing under the old round
     is read that the suite has not declared (and therefore nothing a
     renamed, dropped or truncated fixture could hide behind).
     """

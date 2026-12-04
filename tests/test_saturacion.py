@@ -653,7 +653,7 @@ def test_this_module_reads_only_the_fixtures_it_names() -> None:
 
     ``tests/test_contract.py`` proves each declared fixture resolves;
     this proves the dependency runs the other way too: nothing under
-    ``rounds/`` is read that the suite has not declared, except
+    the round's tree is read that the suite has not declared, except
     ``datos/ronda3_resultados.json`` — the end state this module exists
     to back and ``instrument.harness.FIXTURES`` does not declare yet —
     and every path is a plain relative ``datos/`` path of the round.
