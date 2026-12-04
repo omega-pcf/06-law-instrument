@@ -106,3 +106,4 @@ evidence and the method.>
 | `TST-001` | Reconnaissance of the delivered round and its port plan for the verification suite | report only | 2026-12-02 | [20261202_TST-001_reconnaissance_and_port_plan.md](20261202_TST-001_reconnaissance_and_port_plan.md) |
 | `AUD-001` | Genericness of the adapter without an external figure and without a Lean project | report only | 2026-12-02 | [20261202_AUD-001_no_figure_no_lean_genericness.md](20261202_AUD-001_no_figure_no_lean_genericness.md) |
 | `DEC-001` | Decisions that belong to the principal author: the remnants of the first merge | open — awaiting the principal author | 2026-12-02 | [20261202_DEC-001_open_author_decisions.md](20261202_DEC-001_open_author_decisions.md) |
+| `HAND-001` | Handoff of the first merge wave | open — for the principal author | 2026-12-03 | [20261203_HAND-001_handoff.md](20261203_HAND-001_handoff.md) |
