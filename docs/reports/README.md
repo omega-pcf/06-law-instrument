@@ -107,3 +107,4 @@ evidence and the method.>
 | `AUD-001` | Genericness of the adapter without an external figure and without a Lean project | report only | 2026-12-02 | [20261202_AUD-001_no_figure_no_lean_genericness.md](20261202_AUD-001_no_figure_no_lean_genericness.md) |
 | `DEC-001` | Decisions that belong to the principal author: the remnants of the first merge | open — awaiting the principal author | 2026-12-02 | [20261202_DEC-001_open_author_decisions.md](20261202_DEC-001_open_author_decisions.md) |
 | `HAND-001` | Handoff of the first merge wave | open — for the principal author | 2026-12-03 | [20261203_HAND-001_handoff.md](20261203_HAND-001_handoff.md) |
+| `HAND-002` | What is open, for the principal author | open — awaiting the principal author | 2026-12-03 | [20261203_HAND-002_author_handout.md](20261203_HAND-002_author_handout.md) |
