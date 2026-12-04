@@ -42,12 +42,12 @@ González García, J. A., González García, V. M., Dressler Pérez, I. M., & Ga
 
 ### Author round
 
-- **`rounds/v1/`**: the round as delivered — the Spanish and English sources, the extensive protocol, the OpenAlex queries with their results, and the coding corpus of both lines. See [`rounds/README.md`](rounds/README.md).
+- The round as delivered is not kept in the repository: its content was promoted to the build path, authored into the citation records or reimplemented by the tests, and the rest removed with it. Its provenance — the received zip's sha256 and the two commits that received and placed it — is recorded in [`RND-001`](docs/reports/20261203_RND-001_rounds_removal.md).
 
 ### Build and metadata pipeline
 
 - **`scripts/`**: the TypeScript tasks of the family build — citation, compile, checksums, self-citations, counts, manifest. Their chains are tabulated in [`docs/architecture.md`](docs/architecture.md).
-- **`scripts/figures/`**: the figure entry point. No generator is registered yet: the manuscript carries no external figure, and the round's own analysis figures stay under `rounds/v1/datos/figuras/`.
+- **`scripts/figures/`**: the figure entry point. No generator is registered yet: the manuscript carries no external figure, and the analysis figures that came with the round were removed with it (`RND-001`).
 - **`docs/`**: the family documentation — index at [`docs/README.md`](docs/README.md).
 
 ## Verification Execution
