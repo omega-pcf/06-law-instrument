@@ -38,12 +38,11 @@ MSC2020 sections searched, 43 have relevant works``.
 from __future__ import annotations
 
 import re
-from collections import defaultdict
-from typing import Any
 
 import pytest
 
 from instrument.constants import N_SECTIONS
+from instrument.registry import SAMPLES, TOTALS, strata
 from instrument.harness import (
     load_fixture,
     read_manuscript,
@@ -54,9 +53,6 @@ from instrument.harness import (
 
 TABLE = "tab:territorio"
 
-TOTALS_REL = "datos/linea2/registro/lista_muestras.json"
-CODING_REL = "datos/linea2/registro/codificacion_l2_muestras_2026-10-30.json"
-SEC20_REL = "datos/linea2/registro/codif_sec20_2026-11-01.json"
 
 # Anchors of main.tex, both exact: the table's label and the §4.2 sentence.
 _SECTION_CODE = re.compile(r"\d{2}")
@@ -105,57 +101,9 @@ def _interval_cell(cell: str) -> tuple[int, int]:
     return (_to_int(match.group(1)), _to_int(match.group(2)))
 
 
-def _journal_totals() -> dict[tuple[str, str], int]:
-    """``(section, stratum) -> journal corpus`` of the sample registry.
-
-    The round keeps the entries without ``ronda``: the blind samples and the
-    censuses, not the verification rounds.
-    """
-    totals: dict[tuple[str, str], int] = {}
-    for entry in load_fixture(TOTALS_REL):
-        if "ronda" not in entry:
-            totals[(entry["item"], entry["estrato"])] = entry["total_revista"]
-    return totals
-
-
-def _samples() -> dict[tuple[str, str], list[dict[str, Any]]]:
-    """``(section, stratum) -> coded records``, with section 20 recoded."""
-    samples: dict[tuple[str, str], list[dict[str, Any]]] = defaultdict(list)
-    for record in load_fixture(CODING_REL):
-        samples[(record["item"], record["estrato"])].append(record)
-    for estrato in ("S", "BH"):
-        samples[("sec:20", estrato)] = [
-            record
-            for record in load_fixture(SEC20_REL)
-            if record["estrato"] == estrato
-        ]
-    return samples
-
-
-_TOTALS = _journal_totals()
-_SAMPLES = _samples()
-
-
-def _strata(code: str) -> list[tuple[int, int, int]]:
-    """The ``(N, pertinent, n)`` strata of a section, registry order."""
-    strata: list[tuple[int, int, int]] = []
-    for estrato in ("S", "BH"):
-        key = (f"sec:{code}", estrato)
-        if key in _TOTALS:  # a section the registry does not search: no stratum
-            records = _SAMPLES.get(key, [])
-            strata.append(
-                (
-                    _TOTALS[key],
-                    sum(record["clase"] == "R" for record in records),
-                    len(records),
-                )
-            )
-    return strata
-
-
 def _relevant(code: str) -> tuple[int, int, int]:
     """The table's estimate and interval bounds of a section, as printed."""
-    return stratified_estimate(_strata(code))
+    return stratified_estimate(strata(f"sec:{code}"))
 
 
 # The section codes the table carries, in print order: the parameters of the
@@ -189,13 +137,13 @@ def test_territorio_row(code: str) -> None:
 
     # the two count columns are the journal corpus of each stratum
     key_s, key_bh = (f"sec:{code}", "S"), (f"sec:{code}", "BH")
-    assert _count(journal_s) == _TOTALS.get(key_s, 0), (
+    assert _count(journal_s) == TOTALS.get(key_s, 0), (
         f"MSC {code}: Journal S prints {journal_s!r}, "
-        f"the registry has {_TOTALS.get(key_s, 0)}"
+        f"the registry has {TOTALS.get(key_s, 0)}"
     )
-    assert _count(journal_bh) == _TOTALS.get(key_bh, 0), (
+    assert _count(journal_bh) == TOTALS.get(key_bh, 0), (
         f"MSC {code}: Journal BH prints {journal_bh!r}, "
-        f"the registry has {_TOTALS.get(key_bh, 0)}"
+        f"the registry has {TOTALS.get(key_bh, 0)}"
     )
 
     # the estimate and the summed Wilson bounds of the S + BH strata

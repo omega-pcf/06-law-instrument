@@ -105,6 +105,7 @@ from typing import Any
 import pytest
 
 from instrument.constants import BASE_JOURNAL, TOL_ROUND
+from instrument.cells import row_cells
 from instrument.harness import (
     load_fixture,
     read_manuscript,
@@ -332,14 +333,6 @@ def _interval(cell: str) -> tuple[int, int]:
     return _figure(match.group(1)), _figure(match.group(2))
 
 
-def _cells(row_key: str) -> list[str]:
-    """The five cells of the row anchored at ``row_key`` (the caller asserts)."""
-    cells = row(TABLE, row_key)
-    assert cells is not None, f"{TABLE} has no row anchored at {row_key!r}"
-    assert len(cells) == 5, cells
-    return cells
-
-
 def _mentions(record: dict[str, Any], terms: tuple[str, ...]) -> bool:
     """Whether a coded record mentions any term that identifies the subject."""
     text = json.dumps(record, ensure_ascii=False).casefold()
@@ -367,7 +360,7 @@ def test_the_table_carries_every_row_this_module_anchors() -> None:
     rows = table_rows(TABLE)
     assert len(rows) == 13, [cells[0] for cells in rows]  # header + 12 rows
     for row_key in [key for _d, _c, key in ROWS] + [key for key, _t, _i in ZERO_ROWS]:
-        cells = _cells(row_key)
+        cells = row_cells(TABLE, row_key)
         assert cells[0], row_key
 
 
@@ -388,7 +381,7 @@ def test_the_printed_estimate_is_the_recomputed_stratified_estimate(
     dimension: str, clase: str, row_key: str
 ) -> None:
     """The ``Relevant`` cell: printed integer == round of the blind estimate."""
-    cells = _cells(row_key)
+    cells = row_cells(TABLE, row_key)
     printed = _figure(cells[1])
     estimate, _lower, _upper = _line1_estimate(dimension, clase)
     computed = round(estimate)
@@ -415,7 +408,7 @@ def test_the_printed_estimate_is_the_recomputed_one_within_the_rounds_slack(
     and ``tol=5`` is ``TOL_ROUND`` of ``instrument.constants``, the
     slack of the manuscript's own rounding («unos 190»).
     """
-    cells = _cells(row_key)
+    cells = row_cells(TABLE, row_key)
     printed = _figure(cells[1])
     estimate, _lower, _upper = _line1_estimate(dimension, clase)
     recomputed = round(estimate, 1)
@@ -435,7 +428,7 @@ def test_the_printed_interval_is_the_sum_of_the_stratum_wilson_bounds(
     dimension: str, clase: str, row_key: str
 ) -> None:
     """The ``95\\% CI`` cell: printed bounds == the rounded summed bounds."""
-    cells = _cells(row_key)
+    cells = row_cells(TABLE, row_key)
     printed = _interval(cells[2])
     _estimate, lower, upper = _line1_estimate(dimension, clase)
     computed = (round(lower), round(upper))
@@ -454,7 +447,7 @@ def test_the_printed_per_thousand_is_the_estimate_over_the_base_corpus(
     dimension: str, clase: str, row_key: str
 ) -> None:
     """The ``Per thousand`` cell: 1000 × the printed estimate / 26,546."""
-    cells = _cells(row_key)
+    cells = row_cells(TABLE, row_key)
     printed = _decimal(cells[3])
     estimate, _lower, _upper = _line1_estimate(dimension, clase)
     computed = round(1000 * round(estimate) / BASE_JOURNAL, 1)
@@ -483,7 +476,7 @@ def test_the_printed_per_thousand_is_the_published_estimate_over_the_base(
     the same ``abs(a - b) <= tol + 1e-9``; ``BASE_REV`` is
     ``BASE_JOURNAL`` here, the denominator the caption states.
     """
-    cells = _cells(row_key)
+    cells = row_cells(TABLE, row_key)
     printed = _decimal(cells[3])
     published = _figure(cells[1])
     computed = round(1000 * published / BASE_JOURNAL, 1)
@@ -519,7 +512,7 @@ def test_the_footnote_names_exactly_the_three_dimensions_that_differ() -> None:
         dimension
         for dimension, counts in _COUNTS.items()
         if any(
-            _figure(_cells(row_key)[4]) != counts["I_rev"]
+            _figure(row_cells(TABLE, row_key)[4]) != counts["I_rev"]
             for row_key in DIMENSION_KEYS[dimension]
         )
     }
@@ -541,7 +534,7 @@ def test_the_two_control_rows_print_no_relevant_works(
     round's print of the empty Wilson interval, ``wilson(0, 0)``) and
     ``0`` per thousand over the base corpus.
     """
-    cells = _cells(row_key)
+    cells = row_cells(TABLE, row_key)
     coded = [record for record in _RECORDS if _mentions(record, terms)]
     assert not coded, f"{slug}: the blind coding now holds {[r['id'] for r in coded]}"
 

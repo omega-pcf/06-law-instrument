@@ -25,12 +25,14 @@ in the tests. Helpers that differ even slightly stay local to their
 module on purpose: a figure grammar that accepts one more separator
 (``test_territorio`` reads ``2\,805`` and ``---``), a failure reported
 as ``AssertionError`` instead of ``ValueError``
-(``test_periodos_estatus._integer``, ``test_dimension_estimates._cells``),
+(``test_periodos_estatus._integer```, ``test_cruces_l1._figure``),
 or a sentence/paragraph shape only one module anchors on.
 """
 from __future__ import annotations
 
 import re
+
+from instrument.harness import row
 
 # The grammar of a plain grouped integer and of the estimate/interval
 # cells of tab:relaciones and tab:dimensiones (the $ \sim $ prefix of an
@@ -89,3 +91,11 @@ def row_in(rows: list[list[str]], pattern: str, scope: str = "rows") -> list[str
     if len(matches) != 1:
         raise ValueError(f"{pattern!r}: {len(matches)} matching {scope}")
     return matches[0]
+
+
+def row_cells(table: str, row_key: str) -> list[str]:
+    """The five cells of the row of ``table`` anchored at ``row_key``."""
+    cells = row(table, row_key)
+    assert cells is not None, f"{table} has no row anchored at {row_key!r}"
+    assert len(cells) == 5, cells
+    return cells

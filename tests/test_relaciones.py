@@ -80,13 +80,13 @@ from __future__ import annotations
 
 import re
 import unicodedata
-from collections import defaultdict
 from typing import Any
 
 import pytest
 
 from instrument.cells import estimate_cell as _estimate_cell
 from instrument.cells import interval_cell as _interval_cell
+from instrument.registry import SAMPLES, TOTALS, strata
 from instrument.harness import (
     load_fixture,
     read_manuscript,
@@ -151,39 +151,6 @@ _CODING = _norm_rel(CODING_REL)
 _SEC20 = _norm_rel(SEC20_REL)
 _LOTE6 = _norm_rel(LOTE6_REL)
 _METODOS = _norm_rel(METODOS_REL)
-_SEPARACIONES = _norm_rel(SEPARACIONES_REL)
-_PER_TERM_R1 = _norm_rel(PER_TERM_R1_REL)
-_DEFINICION = _norm_rel(DEFINICION_REL)
-_REGISTRY = _norm_rel(REGISTRY_REL)
-
-
-def _journal_totals() -> dict[tuple[str, str], int]:
-    """``(item, stratum) -> journal corpus`` of the sample registry.
-
-    The round keeps the entries without ``ronda``: the blind samples and
-    the censuses, not the verification rounds.
-    """
-    totals: dict[tuple[str, str], int] = {}
-    for entry in _LISTA:
-        if "ronda" not in entry:
-            totals[(entry["item"], entry["estrato"])] = entry["total_revista"]
-    return totals
-
-
-def _samples() -> dict[tuple[str, str], list[dict[str, Any]]]:
-    """``(item, stratum) -> coded records``, with section 20 recoded."""
-    samples: dict[tuple[str, str], list[dict[str, Any]]] = defaultdict(list)
-    for record in _CODING:
-        samples[(record["item"], record["estrato"])].append(record)
-    for estrato in ("S", "BH"):
-        samples[("sec:20", estrato)] = [
-            record for record in _SEC20 if record["estrato"] == estrato
-        ]
-    return samples
-
-
-_TOTALS = _journal_totals()
-_SAMPLES = _samples()
 
 # The census of the methods that relate theories: set C without the
 # duplicate the round drops — 17 pertinent of 29 records.
@@ -194,21 +161,10 @@ _CENSO = [
 ]
 
 
-def _strata(item: str) -> list[tuple[int, int, int]]:
-    """The ``(N, pertinent, n)`` strata the registry holds for a relation."""
-    strata: list[tuple[int, int, int]] = []
-    for estrato in ("S", "BH"):
-        key = (item, estrato)
-        if key in _TOTALS:  # a stratum the registry does not search: none
-            records = _SAMPLES.get(key, [])
-            strata.append(
-                (
-                    _TOTALS[key],
-                    sum(record["clase"] == "R" for record in records),
-                    len(records),
-                )
-            )
-    return strata
+_SEPARACIONES = _norm_rel(SEPARACIONES_REL)
+_PER_TERM_R1 = _norm_rel(PER_TERM_R1_REL)
+_DEFINICION = _norm_rel(DEFINICION_REL)
+_REGISTRY = _norm_rel(REGISTRY_REL)
 
 
 def _gnc_increment() -> list[tuple[int, int, int]]:
@@ -245,10 +201,10 @@ def _estimate(item: str) -> tuple[int, int, int]:
     if item == "rel:metodos_teorias":
         pertinent = sum(record["clase"] == "R" for record in _CENSO)
         return stratified_estimate([(None, pertinent, None)])
-    strata = _strata(item)
+    rows = strata(item)
     if item == "rel:gnc_F1":
-        strata += _gnc_increment()
-    return stratified_estimate(strata)
+        rows += _gnc_increment()
+    return stratified_estimate(rows)
 
 
 def _relation_class_records() -> list[dict[str, Any]]:
@@ -260,7 +216,7 @@ def _relation_class_records() -> list[dict[str, Any]]:
     return (
         [
             record
-            for records in _SAMPLES.values()
+            for records in SAMPLES.values()
             for record in records
             if record["clase"] == "R"
         ]
@@ -516,7 +472,7 @@ def test_zeta_is_mostly_a_technique_in_the_sample() -> None:
     zeta = [
         record
         for estrato in ("S", "BH")
-        for record in _SAMPLES[("rel:zeta_L", estrato)]
+        for record in SAMPLES[("rel:zeta_L", estrato)]
         if record["clase"] == "R"
     ]
     computed_n = len(zeta)

@@ -67,11 +67,17 @@ tests/
 Landed and green: `test_corpus_consultas`, `test_dimension_estimates`,
 `test_acuerdos`, `test_relaciones`, `test_territorio`,
 `test_consultas_l2`, `test_periodos_estatus`, `test_cruces_l1` and
-`test_saturacion` — 207 tests together with the contract suite. The
-saturation module asserts the caption against
-`datos/ronda3_resultados.json`, the authoritative end state; the round-2
-snapshot `datos/saturacion_r2.json` is asserted only as superseded
-(finding F2).
+`test_saturacion` — 204 tests together with the contract suite. **One
+claim has one owner**: where two modules asserted the same figure, the
+owner kept it and the copy was deleted — the Line-2 `$S$` row and the
+black-hole stratum with `test_consultas_l2`, the CQ2 share sentence and
+the `S\wedge U\wedge R` counts with `test_corpus_consultas` — and the
+readers two modules had duplicated now live in `instrument.registry`
+(the sample registry's totals, samples and strata) and
+`instrument.cells.row_cells`. The saturation module asserts the caption
+against `datos/ronda3_resultados.json`, the authoritative end state; the
+round-2 snapshot `datos/saturacion_r2.json` is asserted only as
+superseded (finding F2).
 
 Each claim test owns the computation that produces its numbers and asserts
 them; no module under `tests/` imports a script of the round or anything

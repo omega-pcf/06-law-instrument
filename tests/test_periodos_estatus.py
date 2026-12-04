@@ -82,6 +82,7 @@ from typing import Callable
 import pytest
 
 from instrument.constants import BASE_ALL, BASE_JOURNAL
+from instrument.cells import row_cells
 from instrument.harness import (
     FIXTURES,
     load_fixture,
@@ -179,14 +180,6 @@ _SUR_STATUS = re.compile(
 # number parser, no paragraph reader and no round-1 query reader, and no
 # helper here may print — these only parse or raise.
 # -----------------------------------------------------------------------
-def _cells(row_key: str) -> list[str]:
-    """The five cells of the tab:periodos row anchored at ``row_key``."""
-    cells = row(TABLE, row_key)
-    assert cells is not None, f"{TABLE} has no row anchored at {row_key!r}"
-    assert len(cells) == 5, cells
-    return cells
-
-
 def _integer(cell: str) -> int:
     """The printed integer of a cell: ``6,601`` -> 6601."""
     text = cell.strip()
@@ -328,7 +321,7 @@ def test_the_base_row_prints_the_period_totals_of_the_series_file() -> None:
     sum over the printed row is asserted. The table prints no change for
     the base row.
     """
-    cells = _cells(r"^Base corpus \(journal articles\)$")
+    cells = row_cells(TABLE, r"^Base corpus \(journal articles\)$")
     printed = tuple(_integer(cells[index]) for index in (1, 2, 3))
     assert printed == tuple(_BASE_PERIODS), (printed, _BASE_PERIODS)
     assert cells[4] == "", cells[4]
@@ -348,7 +341,7 @@ def test_the_dimension_row_prints_its_series_and_change(dimension: str, row_key:
     2 if d == 'representacional' else 1)], pub)`` with the default
     ``tol=0``.
     """
-    cells = _cells(row_key)
+    cells = row_cells(TABLE, row_key)
     printed = [_rate(cells[index]) for index in (1, 2, 3)]
     printed.append(_change(cells[4]))
     computed = _per_thousand(dimension) + [_change_ratio(dimension)]
@@ -382,7 +375,7 @@ def test_the_series_paragraph_prints_the_same_change_figures_as_the_table() -> N
 
     for dimension, shown in printed.items():
         expected = _change_ratio(dimension)
-        cell = _change(_cells(ROW_KEYS[dimension])[4])
+        cell = _change(row_cells(TABLE, ROW_KEYS[dimension])[4])
         assert abs(shown - expected) <= _TOL, (
             f"the paragraph prints ×{shown} for {dimension}, the series give "
             f"{expected}"
@@ -416,7 +409,7 @@ def test_the_qualitative_change_claims_of_the_paragraph_hold() -> None:
         ("metodologica", "the foundational dimensions grow", lambda value: value > 1),
     )
     for dimension, claim, holds in claims:
-        printed = _change(_cells(ROW_KEYS[dimension])[4])
+        printed = _change(row_cells(TABLE, ROW_KEYS[dimension])[4])
         computed = _change_ratio(dimension)
         assert holds(printed) and holds(computed), (
             f"{claim}: main.tex prints ×{printed}, the series give ×{computed}"
@@ -463,39 +456,6 @@ def test_the_status_sentence_prints_the_journal_share_of_every_dimension() -> No
     assert all(share < 50 for share in shares.values()), shares
 
 
-def test_the_field_share_sentence_prints_26546_of_55094_and_48_percent() -> None:
-    """CQ2: ``26,546 of the 55,094 on string theory or quantum gravity, 48 %``.
-
-    Anchors: the share sentence of the ``Publication status (CQ2)``
-    paragraph, its three figures as printed. Both counts are the round-1
-    base query (``ronda1_resultados.json`` ``base revista`` /
-    ``base todos``, fecha 2026-10-30 — finding F4: the Line-1 registry's
-    older 26,543 / 55,067 is not read), are the ``base`` pair of
-    ``final_series_lugares_ciego.json`` and are the shared ``BASE_JOURNAL``
-    / ``BASE_ALL``; the percentage is the round's ``comprobar('Estatus
-    corpus base: % en revista', round(100 * TOT['base'][0] /
-    TOT['base'][1]), 48)`` with its default ``tol=0``.
-    """
-    match = _FIELD_SHARE.search(_paragraph(_STATUS_HEADER))
-    assert match is not None, "the CQ2 field-share sentence left main.tex"
-    journal = _integer(match.group("journal"))
-    total = _integer(match.group("total"))
-    percent = int(match.group("percent"))
-
-    assert journal == _ronda1_total("base revista")
-    assert journal == _TOTALES["base"][0]
-    assert journal == BASE_JOURNAL
-    assert total == _ronda1_total("base todos")
-    assert total == _TOTALES["base"][1]
-    assert total == BASE_ALL
-
-    computed = round(100 * journal / total)
-    assert abs(percent - computed) <= _TOL, (
-        f"main.tex prints {percent} %, {journal} of {total} give {computed} %"
-    )
-    assert _journal_share("base") == percent
-
-
 def test_every_dimension_reaches_the_journals_less_than_the_field() -> None:
     """CQ2: what is written on each dimension reaches the journals less
     often than work in the field as a whole.
@@ -535,25 +495,6 @@ def test_every_dimension_reaches_the_journals_less_than_the_field() -> None:
         dimension_computed,
         field_computed,
     )
-
-
-def test_the_status_paragraph_counts_the_sur_records_as_pc1_does() -> None:
-    """CQ2: in ``S∧U∧R``, of 385 records only 38 are journal articles.
-
-    Anchors: the ``S∧U∧R`` sentence of the ``Publication status (CQ2)``
-    paragraph, its two counts as printed — ``conteos.S_U_R`` of
-    ``pc1_final.json`` (fecha 2026-10-30): ``todos`` / ``revista``, the
-    exact integers the round compares at its default ``tol=0``.
-    """
-    match = _SUR_STATUS.search(_paragraph(_STATUS_HEADER))
-    assert match is not None, "the CQ2 S∧U∧R status sentence left main.tex"
-    printed = (
-        _integer(match.group("all")),
-        _integer(match.group("journal")),
-    )
-
-    counts = _PC1["conteos"]["S_U_R"]
-    assert printed == (counts["todos"], counts["revista"]), (printed, counts)
 
 
 def test_this_module_reads_only_declared_fixtures() -> None:

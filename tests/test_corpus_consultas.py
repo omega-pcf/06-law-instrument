@@ -367,63 +367,6 @@ def test_hilbert_polya_row_is_the_discussion_query_total():
     assert sorted(registry) == sorted(printed)
 
 
-def test_line2_base_s_row_is_the_registry_total():
-    """``tab:consultas`` Line 2 ``$S$``: 107,621 / 58,996.
-
-    Anchors: the second ``$S$`` row (Line-2 group), cells ``107,621`` (All)
-    and ``58,996`` (Journal). Both are the ``base``/``S`` totals of
-    ``consultas_openalex_l2_2026-10-30.json`` and the first two entries of
-    ``_res_S_raw.json``'s ``base`` list.
-    """
-    _, line2 = _groups()
-    printed = _pair(row_in(line2, r"^\$S\$$"))
-
-    registry = [
-        entry["total"]
-        for entry in REGISTRY_L2["consultas"]
-        if entry["id"] == "base" and entry["estrato"] == "S"
-    ]
-
-    assert sorted(registry) == sorted(printed)
-    assert printed == (RES_S["base"][1], RES_S["base"][0])
-
-
-def test_black_hole_stratum_row_is_the_registry_difference():
-    """``tab:consultas`` black-hole stratum: 152,774 / 90,369.
-
-    Anchors: the ``Black-hole stratum: ... without the terms of $S$`` row,
-    cells ``152,774`` (All) and ``90,369`` (Journal). Each is the printed
-    difference of the registry's ``base``/``BH`` and ``base``/``BH_y_S``
-    totals, the col1−col3 / col0−col2 difference the format note of
-    ``_res_BH_raw.json`` defines, and the stratum the ``base`` list of
-    ``_res_S_raw.json`` already carries.
-    """
-    _, line2 = _groups()
-    printed = _pair(row_in(line2, r"^Black-hole stratum"))
-
-    def total(stratum: str, journal: bool) -> int:
-        hits = [
-            entry["total"]
-            for entry in REGISTRY_L2["consultas"]
-            if entry["id"] == "base"
-            and entry["estrato"] == stratum
-            and entry["solo_revista"] is journal
-        ]
-        if len(hits) != 1:
-            raise ValueError(f"base/{stratum}/journal={journal}: {len(hits)} entries")
-        return hits[0]
-
-    raw = RES_BH["datos"]["base"]
-    expected = (
-        total("BH", journal=False) - total("BH_y_S", journal=False),
-        total("BH", journal=True) - total("BH_y_S", journal=True),
-    )
-
-    assert printed == expected
-    assert printed == (raw[1] - raw[3], raw[0] - raw[2])
-    assert printed == (RES_S["base"][3], RES_S["base"][2])
-
-
 def test_separations_row_is_the_precise_separations_count():
     """``tab:consultas`` ``Separations``: 3 all records, 0 journals.
 
