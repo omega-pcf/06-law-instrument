@@ -41,6 +41,23 @@ Seven proofreaders covered disjoint line ranges (68–160, 161–256, 257–383,
 | Appendix | 674–978 | 0 | 4 | 0 | 1 | 4 | 2 | 11 |
 | **Total** | 68–978 | 3 | 45 | 13 | 28 | 65 | 13 | **167** |
 
+## Outcome of the pass (2026-12-04)
+
+**160 of the 167 findings were applied** to `main.tex` in
+`fix(paper): apply the proofread of the prose`, together with twelve test
+anchors that parse the sentences those corrections rephrased — no
+assertion was weakened. Two needed no edit because their premise was
+absent (#74: no spaced `%` remains in the file; #157: “the extensive
+part” is a defined term of the manuscript). Five were left for the
+author:
+
+| # | Line | Why it was left | Disposition |
+|---|---|---|---|
+| 4 | 90 | the report read one figure twice: the `17` of L90 is the **census** of Table 2's row, the `about 17` of L88 is the **strata estimate** of Table 1 (CI 5–53) — different quantities | closed by verification; the only thing worth doing is optional clarity, marking the census as counted rather than estimated |
+| 47, 61 | 242, 319 | converting two `Section~\ref` to `§` would break the manuscript's own convention: all eight top-level section references are spelled out and `§` is reserved for subsections | closed — the report's premise failed |
+| 149 | 661 | naming the ten-record sample would invent data the manuscript does not document | **open — the author's word** |
+| 165 | 944 | verified against the cited source: the round's definition file says *“clases de tres caracteres”* and the class component (11M, 18B) is three characters; the five-character codes of the appendix are subclasses | closed — correct as written |
+
 ## Findings that touch a figure or a count (13 claim-level findings)
 
 These are the ones a reader can check directly against the data; they come first because they are the cheapest to verify.

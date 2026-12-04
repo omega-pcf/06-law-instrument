@@ -16,6 +16,8 @@ remote is configured: nothing was pushed, no tag and no release exist, and
 the repository has no Zenodo record.
 
 ## Decisions
+> **Superseded in part:** the `rounds/` directory this report describes was removed from the repository on 2026-12-03 — see [RND-001](20261203_RND-001_rounds_removal.md); its provenance (the zip's sha256 and the receive commit) is recorded there.
+
 
 | Question | Decision | Evidence |
 |---|---|---|

@@ -47,6 +47,11 @@ official AMS list:
 is the family's habitual secondary, but this manuscript proves nothing, so
 it would classify a habit rather than the paper.
 
+**Ruled by Victor on 2026-12-04 and applied**: the line sits after
+`\keywords` on the title page and renders as *2020 Mathematics Subject
+Classification. Primary 83C45, 81T30, 81P05, 00A30; Secondary 00A35,
+62P25.*
+
 ### 2. The dates of the queries, and the eight samples without a journal filter
 
 Section 3.5 states that samples were *always from journal articles*. The
@@ -56,7 +61,28 @@ falsifiability, landscape, metaphysics, ontology), and the appendix dates
 the whole table to one day while two of its rows carry later dates.
 
 This is agreed rather than pending: **every query gets its own date, and
-the eight samples are re-run with the filter.** The re-run is done. It
+the eight samples are re-run with the filter.** The re-run is done, and
+two sentences of the manuscript have to say what it found — the proposals
+below are the operator's, for the author to take or reword.
+
+*§3.5, the samples sentence.* Replace *“…and seed 7, always from journal
+articles”* with:
+
+> The samples were drawn with the random sampling function of OpenAlex
+> and seed 7. Every sample behind an estimate is from journal articles;
+> eight of the nineteen precision samples were first run without that
+> filter, and are re-run with it.
+
+*Criterion 4, the exclusion rule.* Its wording is true once the eight are
+re-run, so it needs no change unless the re-run is not adopted.
+
+*§3.5, the falsifiability term.* Do **not** exclude it: the criterion is
+per term, and the term the group's stratum actually carries (`testability`)
+has its own coded evidence — 70 journal records, 6 relevant — which the
+round already used; the 20-record sample of the group string is evidence
+about the string, not about the term. QRY-001 holds the numbers.
+
+The re-run is done. It
 changes almost nothing: seven of the eight terms keep their status, so no
 term enters or leaves any vocabulary and seven rows of `tab:dimensiones`
 cannot move. The eighth, falsifiability, would flip to excluded on its
