@@ -15,6 +15,13 @@ Z = 1.96
 # printed figure at tol=5, the slack that absorbs that rounding.
 TOL_ROUND = 5
 
+# reproducir_estimaciones.py's comprobar() passes when
+# ``abs(a - b) <= tol + 1e-9`` with its default ``tol = 0``: the round
+# declares no slack for a figure it prints exactly. Every exact
+# comparison in the suite carries this one epsilon — there is no other
+# tolerance beside TOL_ROUND, and no site invents its own.
+EQUALITY_EPS = 1e-9
+
 # §4.1 and tab:consultas: the base corpus — "26,546 of the 55,094".
 BASE_ALL = 55094
 BASE_JOURNAL = 26546

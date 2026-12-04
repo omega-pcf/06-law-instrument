@@ -81,7 +81,7 @@ from typing import Callable
 
 import pytest
 
-from instrument.constants import BASE_ALL, BASE_JOURNAL
+from instrument.constants import BASE_ALL, BASE_JOURNAL, EQUALITY_EPS
 from instrument.cells import row_cells
 from instrument.harness import (
     FIXTURES,
@@ -132,7 +132,6 @@ ROW_KEYS: dict[str, str] = dict(DIMS)
 #   comprobar('Estatus corpus base: % en revista', round(100 * …), 48)
 # and its igual() passes when abs(a - b) <= tol + 1e-9, i.e. equality
 # within 1e-9 here (its shipped reproduccion_estimaciones.json: coincide).
-_TOL = 1e-9
 
 # -----------------------------------------------------------------------
 # anchors of the prose (main.tex keeps every figure of this module in two
@@ -336,7 +335,7 @@ def test_the_dimension_row_prints_its_series_and_change(dimension: str, row_key:
     Anchors: the row anchored at ``row_key`` of ``tab:periodos``, cells
     ``2000--2009`` / ``2010--2019`` / ``2020--2026`` (per thousand) and
     ``Change``. Computed from ``series_periodos_metodo.json`` with the
-    round's rule, compared at ``_TOL`` — reproducir_estimaciones.py
+    round's rule, compared at ``EQUALITY_EPS`` — reproducir_estimaciones.py
     ``comprobar(f'Periodos {d}: por mil y cambio', pm + [round(cambio,
     2 if d == 'representacional' else 1)], pub)`` with the default
     ``tol=0``.
@@ -347,7 +346,7 @@ def test_the_dimension_row_prints_its_series_and_change(dimension: str, row_key:
     computed = _per_thousand(dimension) + [_change_ratio(dimension)]
 
     for index, (shown, expected) in enumerate(zip(printed, computed), start=1):
-        assert abs(shown - expected) <= _TOL, (
+        assert abs(shown - expected) <= EQUALITY_EPS, (
             f"{cells[0]}, cell {index}: main.tex prints {shown}, the series "
             f"{_SERIES[dimension][1:]} over {_BASE_PERIODS} give {expected}"
         )
@@ -376,11 +375,11 @@ def test_the_series_paragraph_prints_the_same_change_figures_as_the_table() -> N
     for dimension, shown in printed.items():
         expected = _change_ratio(dimension)
         cell = _change(row_cells(TABLE, ROW_KEYS[dimension])[4])
-        assert abs(shown - expected) <= _TOL, (
+        assert abs(shown - expected) <= EQUALITY_EPS, (
             f"the paragraph prints ×{shown} for {dimension}, the series give "
             f"{expected}"
         )
-        assert abs(shown - cell) <= _TOL, (
+        assert abs(shown - cell) <= EQUALITY_EPS, (
             f"the paragraph prints ×{shown} for {dimension}, the table cell "
             f"prints ×{cell}"
         )

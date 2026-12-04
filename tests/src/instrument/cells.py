@@ -96,6 +96,8 @@ def row_in(rows: list[list[str]], pattern: str, scope: str = "rows") -> list[str
 def row_cells(table: str, row_key: str) -> list[str]:
     """The five cells of the row of ``table`` anchored at ``row_key``."""
     cells = row(table, row_key)
-    assert cells is not None, f"{table} has no row anchored at {row_key!r}"
-    assert len(cells) == 5, cells
+    if cells is None:
+        raise ValueError(f"{table} has no row anchored at {row_key!r}")
+    if len(cells) != 5:
+        raise ValueError(f"{table} row {row_key!r} has {len(cells)} cells, not 5")
     return cells
