@@ -1,6 +1,6 @@
 r"""The Line-2 query registry of appendix A.2 and the arithmetic it prints.
 
-PORT of ``rounds/v1/datos/linea2/registro/generar_registro_l2.py`` (TST-001
+PORT of ``generar_registro_l2.py`` (delivered corpus, RND-001) (TST-001
 §1.1/§6). The registry the script builds,
 ``consultas_openalex_l2_2026-10-30.json`` (346 queries), carries the totals
 behind the Line-2 rows of table ``tab:consultas`` and behind the

@@ -35,7 +35,7 @@ resolve; read in place, no round script runs):
 * ``datos/pc1_final.json`` — ``conteos.S_U_R`` (38 journal / 385 all),
   the pair the CQ2 ``S∧U∧R`` status sentence counts.
 
-Computation, as ``rounds/v1/reproducir_estimaciones.py`` computes it in
+Computation, as ``reproducir_estimaciones.py`` (delivered corpus, RND-001) computes it in
 its §``Tabla de periodos y estatus de publicación``:
 
 * per thousand of a period: ``round(1000 × count / base_of_period, 1)``;

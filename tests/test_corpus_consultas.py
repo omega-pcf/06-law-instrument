@@ -1,6 +1,6 @@
 r"""The corpus sizes, the ten rows of ``tab:consultas`` and the query grammar.
 
-PORT of ``rounds/v1/reproducir_consultas.py`` — the grammar half only
+PORT of ``reproducir_consultas.py`` (delivered corpus, RND-001) — the grammar half only
 (TST-001 §1.1/§6). The script itself replays every URL against the live
 OpenAlex API, so it is never executed here: what is testable offline is the
 URL / filter / ``seed=7`` grammar of the queries it would replay, asserted
@@ -45,7 +45,7 @@ the shipped JSON, assert they are equal):
   carries ``sample``.
 
 **Finding F4 (port plan §5) is why the corpus sizes do not come from the
-registry:** ``rounds/v1/consultas_openalex.json`` is a dated snapshot that
+registry:** ``tests/fixtures/consultas_openalex.json`` is a dated snapshot that
 still carries the old base totals (55,067 / 26,543 instead of 55,094 /
 26,546, and 6,500 / 1,281 instead of 6,508 / 1,284 for ``$S∧U``). That
 registry is therefore read **for the grammar only**; every corpus-size

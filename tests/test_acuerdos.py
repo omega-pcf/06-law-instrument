@@ -2,7 +2,7 @@ r"""Inter-coder agreement: the eleven figures of §3.5, §4 and §5 (TST-001 §6
 
 This module is the split of ``reproducir_estimaciones.py``'s two
 ``acuerdo entre codificadores`` blocks (Line 1 and Line 2) **plus** the
-PORT of the round's ``rounds/v1/datos/linea2/registro/fiabilidad.py``
+PORT of the round's ``fiabilidad.py`` (delivered corpus, RND-001)
 (its Line-2 alphas are three of the assertions here), merged into one
 module as the port plan prescribes. Every figure is backed by the
 sentence that prints it in ``main.tex`` — the anchor convention of

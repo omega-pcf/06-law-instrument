@@ -25,7 +25,7 @@ it computes from the round's shipped JSON, under the round's own rules:
 * the share — line 101: ``round(100 * 38 / 1284, 1)`` = 3.0, printed
   with one decimal.
 
-Fixtures (paths relative to ``rounds/v1``, read in place through
+Fixtures (paths relative to ``tests/fixtures``, read in place through
 ``load_fixture``; all declared in ``instrument.harness.FIXTURES``):
 
 * ``datos/linea1_ciego/pc1_ciego.json`` — the blind coding of the
@@ -64,7 +64,7 @@ from instrument.harness import load_fixture, read_manuscript, row, stratified_es
 
 TABLE = "tab:dimensiones"
 
-# Fixtures, all relative to rounds/v1 and all declared in FIXTURES.
+# Fixtures, all relative to tests/fixtures and all declared in FIXTURES.
 PC1_REL = "datos/linea1_ciego/pc1_ciego.json"
 PC1_FINAL_REL = "datos/pc1_final.json"
 TOY_REGISTRO_REL = "datos/linea1_ciego/toy/registro_toy_2026-11-03.json"

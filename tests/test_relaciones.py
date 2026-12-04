@@ -13,7 +13,7 @@ recomputes every one of those figures from the round's shipped JSON and
 asserts it against the cell (or sentence) the manuscript prints it in, so
 a rephrased row or a changed figure fails here.
 
-Fixtures (paths relative to ``rounds/v1``, read in place through
+Fixtures (paths relative to ``tests/fixtures``, read in place through
 ``load_fixture``; no round script runs):
 
 * ``datos/linea2/registro/lista_muestras.json`` — the journal corpus of
@@ -97,7 +97,7 @@ from instrument.harness import (
 
 TABLE = "tab:relaciones"
 
-# Fixtures, all relative to rounds/v1; every path except PER_TERM_R1 is
+# Fixtures, all relative to tests/fixtures; every path is
 # declared in instrument.harness.FIXTURES (see the module docstring).
 TOTALS_REL = "datos/linea2/registro/lista_muestras.json"
 CODING_REL = "datos/linea2/registro/codificacion_l2_muestras_2026-10-30.json"
@@ -142,7 +142,7 @@ def _of_cell(cell: str) -> tuple[int, int]:
 
 
 def _norm_rel(relative: str) -> Any:
-    """Load one shipped JSON of rounds/v1 (see the fixture list above)."""
+    """Load one shipped JSON of the fixture tree (see the list above)."""
     return load_fixture(relative)
 
 

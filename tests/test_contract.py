@@ -13,16 +13,16 @@ every run:
    catches what a later change could load, including
    ``importlib.import_module("rounds...")``.
 2. **The figure writers live under ``scripts/figures/``.** The four
-   FIGURE scripts of TST-001 §1.2 still sit in the frozen round
-   (``rounds/v1/datos/``); once the port moves them, a copy of any of
-   them outside ``rounds/`` may only be under ``scripts/figures/``.
+   FIGURE scripts of TST-001 §1.2 were dropped with the received round
+   (RND-001); a copy of any of them in the tree may only be under
+   ``scripts/figures/``.
    No other file of the tool tree may write a figure either —
    ``tests/`` is exempt from that savefig sweep because the ``figure``
    marker anticipates a test that renders one, but not from the
    writer-name check — and the registry directory itself must exist
    and hold a writer.
 3. **The fixtures the harness loads resolve.** Every path in
-   ``instrument.harness.FIXTURES`` stays inside ``rounds/v1`` and
+   ``instrument.harness.FIXTURES`` stays inside ``tests/fixtures`` and
    parses as JSON: the claim tests read those files in place, so a
    renamed, dropped or truncated fixture must fail here first.
 4. **Every ``\testref{...}`` of ``main.tex`` names a collected test.**
@@ -44,7 +44,7 @@ from pathlib import Path
 
 import pytest
 
-from instrument.harness import FIXTURES, REPO_ROOT, ROUNDS_V1, read_manuscript
+from instrument.harness import FIXTURES, FIXTURES_DIR, REPO_ROOT, read_manuscript
 
 pytestmark = pytest.mark.section
 
@@ -187,16 +187,16 @@ def test_the_figure_writers_live_under_scripts_figures():
 
 @pytest.mark.parametrize("relative", FIXTURES)
 def test_the_fixtures_the_harness_loads_resolve(relative):
-    """Each declared fixture exists under rounds/v1 and parses as JSON."""
-    path = ROUNDS_V1 / relative
-    assert path.is_file(), f"missing fixture: rounds/v1/{relative}"
+    """Each declared fixture exists under tests/fixtures and parses as JSON."""
+    path = FIXTURES_DIR / relative
+    assert path.is_file(), f"missing fixture: tests/fixtures/{relative}"
     try:
         json.loads(path.read_text(encoding="utf-8"))
     except ValueError as exc:
-        pytest.fail(f"rounds/v1/{relative} is not parseable JSON: {exc}")
+        pytest.fail(f"tests/fixtures/{relative} is not parseable JSON: {exc}")
 
 
-def test_the_fixture_paths_stay_inside_the_round():
+def test_the_fixture_paths_stay_inside_the_fixture_tree():
     """A fixture is a plain relative path: no absolute path, no ``..`` escape."""
     for relative in FIXTURES:
         parts = Path(relative).parts

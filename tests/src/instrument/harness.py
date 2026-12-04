@@ -4,7 +4,7 @@ No helper here asserts or prints: assertions live in the tests, and the
 suite's contract is values, not stdout — the line 02-odd-zeta's harness
 states and this suite keeps. What lives here:
 
-* ``REPO_ROOT`` / ``MAIN_TEX`` / ``ROUNDS_V1`` — where the manuscript
+* ``REPO_ROOT`` / ``MAIN_TEX`` / ``FIXTURES_DIR`` — where the manuscript
   and the round's shipped data are;
 * ``read_manuscript()`` — the text of ``main.tex``, the only manuscript
   the suite anchors on (the Spanish ``articulo1_planteamiento_v1.tex``
@@ -12,7 +12,7 @@ states and this suite keeps. What lives here:
 * ``table_rows(label)`` / ``row(label, key)`` — the rows of the table
   that carries ``\label{...}``, cells kept as raw TeX: each test
   regexes the figure it needs out of the cell (the anchor convention);
-* ``load_fixture(relative)`` — a shipped JSON of ``rounds/v1`` read in
+* ``load_fixture(relative)`` — a shipped JSON of the fixture tree read in
   place, plus ``FIXTURES``, the list of those the batch-1 claim tests
   read, so ``tests/test_contract.py`` can prove they resolve;
 * the three computations the round's scripts own and the port copies:
@@ -38,10 +38,11 @@ from instrument.constants import Z
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
 MAIN_TEX = REPO_ROOT / "main.tex"
-ROUNDS_V1 = REPO_ROOT / "rounds" / "v1"
+FIXTURES_DIR = REPO_ROOT / "tests" / "fixtures"
 
-# The shipped JSON of rounds/v1 the claim tests of batch 1 read in place
-# (TST-001 §1.1/§6): each path is relative to rounds/v1, and
+# The shipped JSON the claim tests read in place, copied byte-for-byte
+# from the received round (RND-001): each path is relative to
+# tests/fixtures/, and
 # tests/test_contract.py fails if one of them stops resolving. Tests read
 # these files as committed data; no round script is ever executed.
 FIXTURES: tuple[str, ...] = (
@@ -174,11 +175,11 @@ def row(label: str, key: str) -> list[str] | None:
 def load_fixture(relative: str) -> Any:
     """Parsed JSON of a fixture the round ships, read in place.
 
-    ``relative`` is a path relative to ``rounds/v1`` (the declared ones
+    ``relative`` is a path relative to ``tests/fixtures`` (the declared ones
     are ``FIXTURES``); the file is committed data of the round, never a
     script's output produced at run time.
     """
-    path = ROUNDS_V1 / relative
+    path = FIXTURES_DIR / relative
     return json.loads(path.read_text(encoding="utf-8"))
 
 

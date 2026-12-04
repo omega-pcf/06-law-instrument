@@ -4,7 +4,7 @@ The verification suite of this repository, ported from the delivered round
 by the plan in
 [`docs/reports/20261202_TST-001_reconnaissance_and_port_plan.md`](../docs/reports/20261202_TST-001_reconnaissance_and_port_plan.md)
 (§3 is the layout of this directory). The suite reads the round's shipped
-JSON **in place** under `rounds/v1/` and anchors every claim on `main.tex`;
+JSON **in place** under `tests/fixtures/` and anchors every claim on `main.tex`;
 it never executes a round script and never consults OpenAlex.
 
 What exists today is the harness batch: the shared foundation below plus
@@ -75,11 +75,11 @@ snapshot `datos/saturacion_r2.json` is asserted only as superseded
 
 Each claim test owns the computation that produces its numbers and asserts
 them; no module under `tests/` imports a script of the round or anything
-under `rounds/`, so the port copies the *algorithms* (Wilson, Krippendorff
+in the delivered round, so the port copies the *algorithms* (Wilson, Krippendorff
 alpha, the stratified estimate) into `instrument.harness` once and each
 test calls them on the fixture it reads.
 
-| module | backs (manuscript) | fixtures (under `rounds/v1/`) |
+| module | backs (manuscript) | fixtures (under `tests/fixtures/`) |
 |---|---|---|
 | `test_corpus_consultas` | §3.6: the `title_and_abstract.search` / journal / `publication_year` / `group_by` / `sample` `seed=7` grammar of the query sentence | `consultas_openalex.json`, `consultas_openalex_2026-10-29.json` |
 | `test_dimension_estimates` | §4.1 and table `tab:dimensiones` (the headline table: estimates, intervals, per thousand, the 1,754/1,865/497 strata footnote, the two zeros) | `datos/linea1_ciego/{codificacion_ciega, rondaC_resultados_ciego}.json`, `datos/ronda2_resultados.json` |
@@ -88,7 +88,7 @@ test calls them on the fixture it reads.
 | `test_acuerdos` | §3.5/§4: α = 0.90 (n=170), 0.65 (n=21), 0.76, 0.75 (n=417), 0.69, 0.58, 0.61 (n=500), 1.00/0.15 (n=18/9), toy 9/10 and 8/13 | `datos/linea1_ciego/{l1_fiabilidad_agente4, lista_recodificacion_l1}.json`, `datos/linea2/registro/{fiabilidad_agente5, codificacion_l2_muestras_2026-10-30, recod_S_A, recod_S_B, lista_recodificacion_S, fiabilidad_2026-11-01_codificador2}.json` |
 | `test_relaciones` | table `tab:relaciones`: the 10 estimates with intervals, the census row 17, the four zeros, Hilbert–Pólya 38, "Proved separations 46 (8–215)", "4 of 803" | `datos/linea2/registro/{lista_muestras, codificacion_l2_muestras_2026-10-30, codif_sec20_2026-11-01, codif_lote_6, codif_metodos_teorias_2026-11-01}.json` |
 | `test_territorio` | table `tab:territorio`: all 46 rows (S-journal, BH-journal, estimate, CI) and "of the 46 MSC2020 sections searched, 43 have relevant works" | `datos/linea2/registro/{lista_muestras, codificacion_l2_muestras_2026-10-30, codif_sec20_2026-11-01}.json` |
-| `test_saturacion` | §3.4 "Expansion stopped when a round contributed fewer of 5 % … or after four rounds" and the caption "All dimensions saturate." | `datos/{codificacion, ronda2_resultados, saturacion_r2}.json` |
+| `test_saturacion` | §3.4 "Expansion stopped when a round contributed fewer than 5 % … or after four rounds" and the caption "All dimensions stopped expanding: six by the 5% rule within three rounds, the methodological one only at the fourth." | `datos/{codificacion, ronda3_resultados, saturacion_r2}.json` |
 | `test_consultas_l2` | appendix A.2 `tab:consultas` rows and the BH arithmetic (164,634−11,860, 96,161−5,792) | `datos/linea2/registro/{definicion_consultas_l2, _res_S_raw, _res_BH_raw, consultas_openalex_l2_2026-10-30}.json`, `datos/ronda1_resultados.json`, `datos/pc1_final.json` |
 
 `tests/test_contract.py` backs the suite itself (its four rules are in the
@@ -130,7 +130,7 @@ Wilson interval.
   `assert`); assertions live in the tests, and the suite's contract is
   values, not stdout.
 * **Fixtures are the round's committed data**, read in place under
-  `rounds/v1/` through `instrument.harness.load_fixture`; `tests/`
+  `tests/fixtures/` through `instrument.harness.load_fixture`; `tests/`
   carries nothing the round does not ship (TST-001 §3), and a script
   that hits the OpenAlex API is tested against the JSON the round
   already ships — `reproducir_consultas.py` never runs.
