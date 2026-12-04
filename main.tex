@@ -372,7 +372,7 @@ Appendix~\ref{app:consultas} records, for each term, its dimension, its origin--
 
 \paragraph{Categories.} In Line~1, each record was classified as \emph{relevant} (it treats the object of the dimension as its subject), \emph{internal conceptual} (only in the ontological dimension: a conceptual problem of physics treated with the methods of physics), \emph{technical} (technical use of the term, or another subject), or \emph{non-academic} (self-published or speculative, with no recognizable scholarly apparatus). In $S\wedge U\wedge R$: treats the relation between mathematics and physics as a problem; treats it partially; technical, with the term mentioned in passing; and speculative framework. In $S\wedge T$ the classes of Line~1 were used, and the technical class was broken down into the records that build or use a toy model and those that mention the term in passing. In Line~2, each record was classified as \emph{relation} (it establishes or uses a relation between an object of quantum gravity or of black holes and an object of the genre), \emph{technical}, or \emph{non-academic}, and each relation according to the three criteria of the line (technique or structure; named from one side or two; separation or circularity invoked). The codebooks accompany the data.
 
-\paragraph{Coders and artificial intelligence assistance.} The queries were executed by a language model. The classification was done, from title and abstract, by several coders that are instances of a language model, each without access to the hypothesis or to the other codings; a record without an abstract was classified from its title with a common rule. An additional coder classified a 20\% subsample to measure agreement with Krippendorff's alpha \cite{krippendorff2004}. A first classification, made by a model that knew the hypothesis, was discarded for that reason; its agreement with the blind coding was $\alpha=0.61$ in Line~2 and $0.76$ in Line~1. Language models produce text without access to meaning \cite{bender2021}; for that reason the classification is treated as provisional and its agreement is reported with each result.
+\paragraph{Coders and artificial intelligence assistance.} The queries were executed by a language model. The classification was done, from title and abstract, by several coders that are instances of a language model, each without access to the hypothesis or to the other codings; a record without an abstract was classified from its title with a common rule. An additional coder classified a subsample of each line, 170 of the 924 records of Line~1 (18.4\%) and 417 of the 1,752 of Line~2 (23.8\%), to measure agreement with Krippendorff's alpha \cite{krippendorff2004}. A first classification, made by a model that knew the hypothesis, was discarded for that reason; its agreement with the blind coding was $\alpha=0.61$ in Line~2 and $0.76$ in Line~1. Language models produce text without access to meaning \cite{bender2021}; for that reason the classification is treated as provisional and its agreement is reported with each result.
 
 \subsection{Reproducibility}\label{sec:reproducibilidad}
 
@@ -389,25 +389,25 @@ The queries combine the corpus and each dimension in a single search string. In 
 Line 1 is answered at three levels, from the broadest to the most specific: whether the discipline discusses its foundations; whether it discusses them from the philosophy, history, and sociology of the discipline; and whether it discusses the status of its mathematics as representation. All the figures come from the same procedure: the final definitions of each dimension of the vocabulary (§\ref{sec:vocabulario}; strings in Appendix~\ref{app:consultas}), counted in journal articles and in all records, and estimated by strata with blind-coded samples (§\ref{sec:codificacion}; inter-coder agreement $\alpha=0.90$; Table~\ref{tab:dimensiones}). No work in the full corpus (55,094) treats the subject from critical realism or from the theory of representation of the humanities: the two records that contain those terms are about something else.
 
 \begin{table}[ht]\centering\small
-\caption{Journal articles on string theory or quantum gravity that treat each dimension as their subject (relevant: estimate by strata with blind coding; sum of the 95\% Wilson intervals of each stratum), by level (OpenAlex, October 30, 2026). Per thousand: relevant articles per thousand journal articles of the base corpus (26,546). Terms: journal articles that contain the terms of the dimension, including technical uses. All dimensions saturate.}\label{tab:dimensiones}
+\caption{Journal articles on string theory or quantum gravity that treat each dimension as their subject (relevant: estimate by strata with blind coding; sum of the 95\% Wilson intervals of each stratum), by level (OpenAlex, October 30, 2026). Per thousand: relevant articles per thousand journal articles of the base corpus (26,546). Terms: journal articles that contain the terms of the dimension, including technical uses. All dimensions stopped expanding, four of them by the four-round cap rather than by the 5 \% rule.}\label{tab:dimensiones}
 \begin{tabular}{p{5.6cm}rrrr}
 \toprule
 Level and dimension & Relevant & 95\% CI & Per thousand & Terms\\\midrule
 \multicolumn{5}{l}{\emph{1. The discipline discusses its foundations}}\\
-Vacuum selection & $\sim$880 & 642--1,113 & 33.2 & 1,757\\
-Ontological: conceptual problems & $\sim$208 & 143--281 & 7.8 & 517\\
-Methodological & $\sim$190 & 87--364 & 7.2 & 1,940\\\midrule
+Vacuum selection & $\sim$880 & 642--1,113 & 33.20 & 1,757\\
+Ontological: conceptual problems & $\sim$208 & 143--281 & 7.80 & 517\\
+Methodological & $\sim$190 & 87--364 & 7.20 & 1,940\\\midrule
 \multicolumn{5}{l}{\emph{2. The philosophical discussion is a minority}}\\
-Ontological: philosophical discussion & $\sim$140 & 84--212 & 5.3 & 517\\
-Epistemological & $\sim$47 & 28--66 & 1.8 & 92\\
-Metaphysical (Kantian) & $\sim$40 & 22--70 & 1.5 & 224\\
-Formative and institutional & $\sim$36 & 17--65 & 1.4 & 212\\\midrule
+Ontological: philosophical discussion & $\sim$140 & 84--212 & 5.30 & 517\\
+Epistemological & $\sim$47 & 28--66 & 1.80 & 92\\
+Metaphysical (Kantian) & $\sim$40 & 22--70 & 1.50 & 224\\
+Formative and institutional & $\sim$36 & 17--65 & 1.40 & 212\\\midrule
 \multicolumn{5}{l}{\emph{3. Mathematics as representation hardly appears}}\\
-\textbf{Representational} & $\mathbf{\sim}$\textbf{17} & 5--53 & 0.6 & 368\\
+\textbf{Representational} & $\mathbf{\sim}$\textbf{17} & 5--53 & 0.60 & 368\\
 Representation and unification ($S\wedge U\wedge R$) & $\sim$4 & 1--11 & 0.15 & 38\\
-Toy models as an object of study ($S\wedge T$)$^{a}$ & $\sim$5 & 1--26 & 0.2 & 247\\
-Critical realism & 0 & --- & 0 & 1\\
-Theory of representation (humanities) & 0 & --- & 0 & 1\\
+Toy models as an object of study ($S\wedge T$)$^{a}$ & $\sim$5 & 1--26 & 0.20 & 247\\
+Critical realism & 0 & --- & 0.00 & 1\\
+Theory of representation (humanities) & 0 & --- & 0.00 & 1\\
 \bottomrule
 \end{tabular}
 
