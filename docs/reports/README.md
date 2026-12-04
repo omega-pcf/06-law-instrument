@@ -110,3 +110,4 @@ evidence and the method.>
 | `HAND-002` | What is open, for the principal author | open — awaiting the principal author | 2026-12-03 | [20261203_HAND-002_author_handout.md](20261203_HAND-002_author_handout.md) |
 | `QRY-001` | The eight precision samples without a journal filter | report — executed, nothing changed | 2026-12-03 | [20261203_QRY-001_sample_filter_recheck.md](20261203_QRY-001_sample_filter_recheck.md) |
 | `PRF-001` | Proofread of the manuscript prose | report — findings only, nothing edited | 2026-12-03 | [20261203_PRF-001_proofread.md](20261203_PRF-001_proofread.md) |
+| `RND-001` | Removal of the received round from the repository | applied | 2026-12-03 | [20261203_RND-001_rounds_removal.md](20261203_RND-001_rounds_removal.md) |
