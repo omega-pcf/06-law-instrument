@@ -153,12 +153,12 @@ def test_no_loaded_module_belongs_to_the_round_or_a_script():
 def test_the_figure_writers_live_under_scripts_figures():
     """scripts/figures/ is the registry of the figure writers.
 
-    The four writers of the round may appear outside the frozen round
-    only under scripts/figures/ (today they are still in rounds/, which
-    is the port's to move), no other file of the tool tree writes a
+    The four writers that came with the round were dropped with it
+    (RND-001), so a copy of any of them in the tree may appear only
+    under scripts/figures/; no other file of the tool tree writes a
     figure, and the registry directory itself exists and carries a
-    writer — scripts/figures/ is empty of generators until the port
-    lands, so the directory and its entry point are what can be pinned.
+    writer — scripts/figures/ is empty of generators until a figure
+    arrives, so the directory and its entry point are what can be pinned.
     """
     assert FIGURES_DIR.is_dir(), "scripts/figures/ is the figure-writer registry"
     assert any(
