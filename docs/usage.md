@@ -18,10 +18,10 @@ versions only afterwards. A failed build therefore leaves the committed PDF
 byte-identical instead of deleting it; `scripts/tests/atomic-pdf-swap.test.ts`
 pins that property (`pnpm run test:build`).
 
-The date printed on page 1 derives from the content epoch, not the wall clock:
-the build writes `build/builddate.tex` from the same epoch that stamps the PDF,
-so the printed date and `/CreationDate` follow the source tree together
-(`scripts/tests/build-date.test.ts`).
+The date printed on page 1 derives from the commit epoch of the last change to
+the sources, not the wall clock: the build writes `build/builddate.tex` from the
+same epoch that stamps the PDF, so the printed date and `/CreationDate` follow
+the last source change together (`scripts/tests/build-date.test.ts`).
 
 ## Counts
 
@@ -186,9 +186,10 @@ from these subjects at each release.
 - **Two printed forms (SPEC-004, amended 2026-12-02).** The page-1 line prints
   the *release* identifier `vX.Y.Z` on the release path and a *development*
   identifier `vX.Y.Z-dev@<id>` (`…-dirty` while the working-tree source digest
-  differs from HEAD's) on every other build. The id is the leading hex of the
-  same source digest that yields the build epoch (`scripts/utils/git.ts`), so
-  it follows the content, not the commit, and is display-only —
+  differs from HEAD's) on every other build. The id is the leading hex of a
+  SHA-256 digest over the enumerated sources (the epoch is the last commit
+  touching that same set; `scripts/utils/git.ts`), so it follows the content,
+  not the commit, and is display-only —
   it never enters `package.json`, `CITATION.cff`, `.zenodo.json`, the
   changelog, any tag, **nor `main.tex` in git**: `scripts/build.ts` injects it
   for the render and restores the original bytes, so the committed token is
