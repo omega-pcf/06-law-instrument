@@ -30,8 +30,8 @@ figure as main.tex prints it     pairs (fixture)             anchor
 ``\alpha=0.61``, n = 500        L2 first pass ↔ blind       §3.5 ``… $\alpha=0.61$ in Line~2``
 ``\alpha=1``, n = 18            2nd coder, relevance        §5 ``reviewed 18 records``
 ``\alpha=0.15``, n = 9          2nd coder, use, both-R      §5 ``… on 9 records``
-9 of 10 (toy agreement)         ``toy_codif_c{1,2}``        §5 ``agreed on 9 of 10 records``
-8 of 13 (toy, title-only T)     ``toy_codif_c1``            §5 ``8 of the 13 technical records``
+9 of 10 (toy agreement)         ``toy_codif_c{1,2}``        §5 ``re-coded 10 records and agreed on 9 of them``
+8 of 13 (toy, title-only T)     ``toy_codif_c1``            §5 ``8 of the 13 technical records of the 50-record sample``
 ===============================  ==========================  =====================================
 
 Honest note (TST-001 §4/§6): ``main.tex`` prints the sample size only
@@ -288,12 +288,12 @@ def test_linea2_codificador2_uso_alpha_015():
 
 
 def test_toy_acuerdo_segundo_codificador_9_de_10():
-    """§5: in the toy-model cross-query the second coder agreed on 9 of 10 records."""
+    """§5: the second coder re-coded 10 records of the toy cross-query and agreed on 9."""
     primera, segunda = _toy()
     por_id = {r["id"]: r for r in primera}
     computed = (sum(por_id[r["id"]]["clase"] == r["clase"] for r in segunda), len(segunda))
-    match = _anchor(r"second coder agreed on (\d+) of (\d+) records")
-    assert computed == (int(match.group(1)), int(match.group(2)))
+    match = _anchor(r"second coder re-coded (\d+) records and agreed on (\d+) of them")
+    assert computed == (int(match.group(2)), int(match.group(1)))
 
 
 def test_toy_tecnicos_clasificados_solo_titulo_8_de_13():
@@ -304,7 +304,7 @@ def test_toy_tecnicos_clasificados_solo_titulo_8_de_13():
         sum(1 for r in primera if r["clase"] == "T"),
     )
     match = _anchor(
-        r"(\d+) of the (\d+) technical records in the sample were classified"
+        r"(\d+) of the (\d+) technical records of the 50-record sample were classified"
         r" from the title alone"
     )
     assert computed == (int(match.group(1)), int(match.group(2)))
