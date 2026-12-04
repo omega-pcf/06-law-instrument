@@ -9,7 +9,11 @@ it never executes a round script and never consults OpenAlex.
 
 What exists today is the harness batch: the shared foundation below plus
 the contract test. The claim modules of batch 1 are listed with what each
-will back.
+will back. The TypeScript harness (`pnpm run test:build`) carries the
+non-manuscript property tests, including `scripts/tests/preprint-notes.test.ts`:
+it runs the release hook against synthetic fixtures (the concept DOI decides,
+the key list is the fallback only without one, a second pass is byte-identical),
+so the guard is covered without depending on this repository's own entry.
 
 ## Layout
 
