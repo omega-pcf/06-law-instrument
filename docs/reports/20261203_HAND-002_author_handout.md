@@ -60,27 +60,23 @@ round's own log shows eight term-precision samples with no journal filter
 falsifiability, landscape, metaphysics, ontology), and the appendix dates
 the whole table to one day while two of its rows carry later dates.
 
-This is agreed rather than pending: **every query gets its own date, and
-the eight samples are re-run with the filter.** The re-run is done, and
-two sentences of the manuscript have to say what it found — the proposals
-below are the operator's, for the author to take or reword.
-
-*§3.5, the samples sentence.* Replace *“…and seed 7, always from journal
-articles”* with:
+This is agreed and applied (ruled by Victor on 2026-12-04): **every query
+gets its own date, and the eight samples are re-run with the filter.**
+The re-run is done and the manuscript says so:
 
 > The samples were drawn with the random sampling function of OpenAlex
-> and seed 7. Every sample behind an estimate is from journal articles;
-> eight of the nineteen precision samples were first run without that
-> filter, and are re-run with it.
+> and seed 7, always from journal articles — the eight precision samples
+> of Line 1 that were first run without that filter are re-run with it.
 
-*Criterion 4, the exclusion rule.* Its wording is true once the eight are
-re-run, so it needs no change unless the re-run is not adopted.
+Criterion 4 needed no change: it is true once the eight are re-run.
 
-*§3.5, the falsifiability term.* Do **not** exclude it: the criterion is
-per term, and the term the group's stratum actually carries (`testability`)
-has its own coded evidence — 70 journal records, 6 relevant — which the
-round already used; the 20-record sample of the group string is evidence
-about the string, not about the term. QRY-001 holds the numbers.
+**The falsifiability term stays in the vocabulary** (same ruling). The
+criterion is per term, and the term the group's stratum actually carries
+(`testability`) has its own coded evidence — 70 journal records, 6
+relevant — which the round already used; the 20-record sample of the group
+string is evidence about the string, not about the term. Excluding it
+would have taken the *Terms* of the Methodological row from 1,940 to about
+107. QRY-001 holds the numbers.
 
 The re-run is done. It
 changes almost nothing: seven of the eight terms keep their status, so no

@@ -55,7 +55,7 @@ author:
 |---|---|---|---|
 | 4 | 90 | the report read one figure twice: the `17` of L90 is the **census** of Table 2's row, the `about 17` of L88 is the **strata estimate** of Table 1 (CI 5–53) — different quantities | closed by verification; the only thing worth doing is optional clarity, marking the census as counted rather than estimated |
 | 47, 61 | 242, 319 | converting two `Section~\ref` to `§` would break the manuscript's own convention: all eight top-level section references are spelled out and `§` is reserved for subsections | closed — the report's premise failed |
-| 149 | 661 | naming the ten-record sample would invent data the manuscript does not document | **open — the author's word** |
+| 149 | 661 | naming the ten-record sample would invent data the manuscript does not document | **applied 2026-12-04** (ruling: clarity) — the sentence now names both referents: the second coder re-coded 10 records and agreed on 9, and the 8 title-only records are 13 technical of the 50-record sample |
 | 165 | 944 | verified against the cited source: the round's definition file says *“clases de tres caracteres”* and the class component (11M, 18B) is three characters; the five-character codes of the appendix are subclasses | closed — correct as written |
 
 ## Findings that touch a figure or a count (13 claim-level findings)
