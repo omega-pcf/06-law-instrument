@@ -2673,10 +2673,11 @@ references:
       - family-names: Sesma
         given-names: J.
     isbn: 978-84-92774-04-3
-    journal: Julio Abad, in Memoriam
+    journal: "Mathematical Physics and Field Theory: Julio Abad, in Memoriam"
     notes: arXiv:1012.4264; the volume year 2009 is stated by its ISBN
-      978-84-92774-04-3 (INSPIRE-HEP, Documat), while the preprint's running
-      header reads 2008.
+      978-84-92774-04-3 (publisher, INSPIRE-HEP, Documat), while the preprint's
+      running header reads 2008 - the draft pagination of the manuscript, as the
+      other contributions of the volume show.
     type: generic
   - authors:
       - family-names: Sjölin Wirling
