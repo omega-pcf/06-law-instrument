@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.1](https://github.com/omega-pcf/06-law-instrument/compare/v0.2.0...v0.2.1) (2026-12-05)
+
+### Bug Fixes
+
+* **paper:** date the page from the first Zenodo deposit ([3ed8f18](https://github.com/omega-pcf/06-law-instrument/commit/3ed8f181bbd2652eb549108e343674d135afd545))
+* **release:** adopt the family release flow — non-interactive, guarded, loadable ([5ef5892](https://github.com/omega-pcf/06-law-instrument/commit/5ef5892939c677e57a8b17284520e480c03967dc))
+* **release:** adopt the Zenodo all-versions DOI ([eca2d61](https://github.com/omega-pcf/06-law-instrument/commit/eca2d61174ced0805ea03c1cbad031cc9d7b249d))
+
 ## 0.2.0 (2026-12-05)
 
 ### Features
