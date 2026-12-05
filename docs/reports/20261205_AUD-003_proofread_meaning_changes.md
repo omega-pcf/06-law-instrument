@@ -26,12 +26,13 @@ Nothing has been edited: the 13 rows are decisions for the principal author.
 |---|---|---|
 | 88, 148, 224, 225, 447, 546, 547, 559, 567, 582 | **restored to the provenance**, each checked against the Spanish original where a twin exists | `fb93e0a fix(paper): restore the claims the proofread altered` |
 | 477 | **kept as the proofread left it**: the caption defines the dash as an empty estimate, the neighbouring row already reads `census`, and the row counts all of OpenAlex — restoring `---` would contradict the table's own legend | — |
-| 414, 562 | **open — decision of the principal author** (context and options in the handoff) | — |
+| 414 | **applied as option C**: the disputed appositive is dropped — the Spanish and the provenance say "second position" while `tab:dimensiones` lists the dimension first, so the sentence keeps only what both agree on | `bb1ff86` |
+| 562 | **applied as option A**: the toy model returns to the agent the Spanish grammar gives it (`…space, which functions as a toy model`) and the count keeps its singular object | `bb1ff86` |
 
 Ten rows are no longer open: this report found them and `fb93e0a` fixed them.
-What remains open are the two rows where the provenance and the table, or the
-sentence's own grammar, disagree with each other — those need a ruling, not an
-edit.
+The last two rows were then ruled on by the principal author and applied in
+`bb1ff86`: 414 as option C (drop the appositive) and 562 as option A (restore
+the provenance). Nothing in this report is open.
 
 ## 0.1 Independent verification of the only factual row
 
