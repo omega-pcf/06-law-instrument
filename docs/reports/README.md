@@ -112,3 +112,4 @@ evidence and the method.>
 | `PRF-001` | Proofread of the manuscript prose | report — findings only, nothing edited | 2026-12-03 | [20261203_PRF-001_proofread.md](20261203_PRF-001_proofread.md) |
 | `RND-001` | Removal of the received round from the repository | applied | 2026-12-03 | [20261203_RND-001_rounds_removal.md](20261203_RND-001_rounds_removal.md) |
 | `AUD-002` | Coverage of the provenance diff and confinement of the proofread | open — the claim-affecting pairs await review | 2026-12-05 | [20261205_AUD-002_provenance_diff_and_proofread_coverage.md](20261205_AUD-002_provenance_diff_and_proofread_coverage.md) |
+| `AUD-003` | Meaning changes the proofread introduced | open — awaiting the principal author | 2026-12-05 | [20261205_AUD-003_proofread_meaning_changes.md](20261205_AUD-003_proofread_meaning_changes.md) |
