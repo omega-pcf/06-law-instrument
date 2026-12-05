@@ -1,6 +1,7 @@
 # The Law of the Instrument in Theoretical Physics: Outline of a research program on the problems of quantum gravity
 
 <!-- selfcite:begin id="badge" -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24850819.svg)](https://doi.org/10.5281/zenodo.24850819)
 <!-- selfcite:end id="badge" -->
 
 ## Authors
@@ -21,7 +22,7 @@ Could the resolution of the problems of quantum gravity be hindered by the man-w
 <!-- selfcite:begin id="citation" -->
 ## Citation
 
-González García, J. A., González García, V. M., Dressler Pérez, I. M., & García Ordóñez, L. M. (2026). *The Law of the Instrument in Theoretical Physics: Outline of a research program on the problems of quantum gravity*. Preprint. Repository: [omega-pcf/06-law-instrument](https://github.com/omega-pcf/06-law-instrument).
+González García, J. A., González García, V. M., Dressler Pérez, I. M., & García Ordóñez, L. M. (2026). *The Law of the Instrument in Theoretical Physics: Outline of a research program on the problems of quantum gravity*. Preprint. DOI: [10.5281/zenodo.24850819](https://doi.org/10.5281/zenodo.24850819).
 
 ```bibtex
 @article{Gonzalez2026LawInstrument,
@@ -29,7 +30,8 @@ González García, J. A., González García, V. M., Dressler Pérez, I. M., & Ga
   title   = {The Law of the Instrument in Theoretical Physics: Outline of a research program on the problems of quantum gravity},
   journal = {Preprint},
   year    = {2026},
-  url     = {https://github.com/omega-pcf/06-law-instrument}
+  doi     = {10.5281/zenodo.24850819},
+  url     = {https://doi.org/10.5281/zenodo.24850819}
 }
 ```
 <!-- selfcite:end id="citation" -->
