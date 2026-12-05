@@ -42,6 +42,20 @@ export default {
       'pnpm run generate:figures',
       'pnpm exec tsx scripts/build.ts ${version}',
     ],
+    // The asset upload reads build/document-v*.pdf from the WORKING TREE, so a
+    // rebuild landing while the GitHub step runs ships a post-render PDF
+    // (04-mersenne-cr v0.5.0 published `v0.5.0-dev@<id>-dirty` this way while
+    // the tag carried the clean version). Both guards below compare the
+    // on-disk artifact against the tag's own checksums.txt — locally, no
+    // network — and fail with the re-upload recipe on divergence. Commands
+    // stay SINGLE-QUOTED: release-it substitutes ${version} itself, and a
+    // backtick template would evaluate it at config load (ReferenceError),
+    // which c12 swallows as "Invalid configuration file".
+    // Preventive form of the same check: it runs after the git plugin's
+    // commit/tag/push (so the tag exists locally) and aborts BEFORE the
+    // GitHub release is created and its assets uploaded.
+    'before:github:release': ['pnpm exec tsx scripts/tasks/verify-release.ts ${version}'],
+    'after:release': ['pnpm exec tsx scripts/tasks/verify-release.ts ${version}'],
   },
   plugins: {
     '@release-it/bumper': {
