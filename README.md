@@ -56,7 +56,7 @@ González García, J. A., González García, V. M., Dressler Pérez, I. M., & Ga
 
 ```bash
 pnpm run validate     # selfcitations:check + parity + counts:check + inventory:check + manifest:check + verify
-pnpm run verify       # = type-check
+pnpm run verify       # = type-check + test:build + verify:py
 ```
 
 ## Build and Compilation
