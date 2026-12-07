@@ -88,8 +88,9 @@ together with the change; a file that legitimately stops being shared moves to
 the manifest's `excluded` table with its reason, again in all five
 repositories, so the manifest itself stays byte-identical family-wide.
 
-The `excluded` table is part of the contract, not a footnote: `package.json`
-and `CITATION.cff` are per-repository identity roots (asserted by `parity`),
+The `excluded` table is part of the contract, not a footnote: `package.json` is the per-repository identity root (asserted by `parity`),
+and `CITATION.cff` is excluded for the same per-repository reason while having
+become a wholly derived artifact (SPEC-006 D-4, gated by `identity-parity`),
 `pyproject.toml` and `uv.lock` are the per-repository dependency sets,
 `scripts/tasks/counts.ts` is a per-repository counter table by design, and
 the manifest never lists itself. Each exclusion names its measured reason

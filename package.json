@@ -6,7 +6,34 @@
     "citationKey": "Gonzalez2026LawInstrument",
     "abstract": "Could the resolution of the problems of quantum gravity be hindered by the man-with-a-hammer syndrome? That is, could it be the representational limitations of the mathematical tools the discipline uses that make its problems hard to solve? In this article we review the relevant literature qualitatively and quantitatively, and we outline a research program supported by preliminary evidence. The procedure and the data are published so that the analysis can be reproduced.",
     "doi": "10.5281/zenodo.24850819",
-    "keywordsPrinted": "quantum gravity; string theory; representation; critical realism; epistemic fallacy; law of the instrument; Kant; digital humanities"
+    "keywordsPrinted": "quantum gravity; string theory; representation; critical realism; epistemic fallacy; law of the instrument; Kant; digital humanities",
+    "language": "eng",
+    "resourceType": "preprint",
+    "accessRight": "open",
+    "authors": [
+      {
+        "family-names": "González García",
+        "given-names": "Jorge Armando",
+        "orcid": "https://orcid.org/0009-0000-2845-5486",
+        "affiliation": "TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research & Development Division, Naucalpan de Juárez, State of Mexico, Mexico"
+      },
+      {
+        "family-names": "González García",
+        "given-names": "Víctor Manuel",
+        "orcid": "https://orcid.org/0009-0009-0935-2954",
+        "affiliation": "TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research & Development Division, Naucalpan de Juárez, State of Mexico, Mexico"
+      },
+      {
+        "family-names": "Dressler Pérez",
+        "given-names": "Itzel Marion",
+        "affiliation": "Independent Researcher"
+      },
+      {
+        "family-names": "García Ordóñez",
+        "given-names": "Luz María",
+        "affiliation": "TTAMAYO PUNTO COM, S.A.P.I. de C.V., Research & Development Division, Naucalpan de Juárez, State of Mexico, Mexico"
+      }
+    ]
   },
   "type": "module",
   "scripts": {
@@ -17,7 +44,7 @@
     "generate:types": "pnpm exec tsx scripts/generate_types.ts",
     "verify:py": "uv run pytest tests/ -q -m 'not slow'",
     "verify": "pnpm run type-check && pnpm run test:build && pnpm run verify:py",
-    "test:build": "pnpm exec tsx --test scripts/tests/dev-identifier.test.ts scripts/tests/build-date.test.ts scripts/tests/atomic-pdf-swap.test.ts scripts/tests/preprint-notes.test.ts scripts/tests/keywords-parity.test.ts scripts/tests/release-config.test.ts",
+    "test:build": "pnpm exec tsx --test scripts/tests/dev-identifier.test.ts scripts/tests/build-date.test.ts scripts/tests/atomic-pdf-swap.test.ts scripts/tests/preprint-notes.test.ts scripts/tests/keywords-parity.test.ts scripts/tests/identity-parity.test.ts scripts/tests/release-config.test.ts",
     "selfcitations": "pnpm exec tsx scripts/tasks/selfcitations.ts",
     "selfcitations:check": "pnpm exec tsx scripts/tasks/selfcitations.ts --check",
     "counts": "pnpm exec tsx scripts/tasks/counts.ts",
@@ -27,6 +54,7 @@
     "manifest": "pnpm exec tsx scripts/tasks/manifest.ts",
     "manifest:check": "pnpm exec tsx scripts/tasks/manifest.ts --check",
     "csl:check": "pnpm exec tsx scripts/tasks/csl-validate.ts --strict",
+    "metadata": "pnpm exec tsx scripts/metadata.ts",
     "preprint-notes": "pnpm exec tsx scripts/tasks/preprint-notes.ts",
     "preprint-notes:check": "pnpm exec tsx scripts/tasks/preprint-notes.ts --check",
     "validate": "pnpm run selfcitations:check && pnpm exec tsx scripts/tasks/parity.ts && pnpm run counts:check && pnpm run inventory:check && pnpm run manifest:check && pnpm run csl:check && pnpm run verify",
