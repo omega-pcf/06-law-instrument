@@ -53,7 +53,7 @@ pnpm run build
 Order of operations (`scripts/build.ts`):
 
 1. `cleanupOldVersions` — clears `build/`.
-2. `syncCitationMetadata` — reads `citation.csl.json`, writes
+2. `syncCitationMetadata` — reads `package.json` and `citation.csl.json`, writes
    `src/bibliography.bib` (BibLaTeX, keys renamed to the CSL `id`s), updates
    `CITATION.cff` and `.zenodo.json`.
 3. `compilePDF` — `latexmk -pdf` inside Docker (the pinned image and every
@@ -158,7 +158,7 @@ fails the build otherwise.
 
 - URL duplication with DOI in the rendered bibliography: **suppressed** via
   the `\AtEveryBibitem` hook (see §5); stored metadata keeps both. Applied
-  identically to all five repositories.
+  identically to all seven repositories.
 - Reference ordering: **alphabetical** (`sorting=nyt`) per AMS convention;
   rendered author names: **initials** (`giveninits=true`) — the stored-data
   side (full given names in CSL) is §5.
