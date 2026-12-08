@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.3.0](https://github.com/omega-pcf/06-law-instrument/compare/v0.2.1...v0.3.0) (2026-12-08)
+
+### Features
+
+* **dataplane:** adopt the one-way data model (SPEC-006 phase 0) ([6e289ce](https://github.com/omega-pcf/06-law-instrument/commit/6e289cec12048947c28615c99355877934b1f870))
+
+### Bug Fixes
+
+* **citation:** settle the two DOI conflicts with the register ([4069a63](https://github.com/omega-pcf/06-law-instrument/commit/4069a63e55ce2f0e390be960fc7802fddaff591e))
+* **manifest:** validate the exclusion registry and name the whole family ([691d7d1](https://github.com/omega-pcf/06-law-instrument/commit/691d7d11b6ffec74cf0260e51cbd5c83f32aacfb))
+* **paper:** drop the disputed appositive and restore the toy-model agent ([bb1ff86](https://github.com/omega-pcf/06-law-instrument/commit/bb1ff868e3f5a80d2dff56db9c649c623402cf01))
+* **paper:** restore the claims the proofread altered ([fb93e0a](https://github.com/omega-pcf/06-law-instrument/commit/fb93e0ad3dd1e61e35e99e8edc79c7e9dd9ae1f2))
+* **title:** break the subtitle at phrase boundaries ([3490d62](https://github.com/omega-pcf/06-law-instrument/commit/3490d629783e67c2c1292c7ef7a794e4b6b562d6))
+
 ## [0.2.1](https://github.com/omega-pcf/06-law-instrument/compare/v0.2.0...v0.2.1) (2026-12-05)
 
 ### Bug Fixes

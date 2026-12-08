@@ -3,7 +3,7 @@ message: If you use this software, please cite it using these metadata.
 title: "The Law of the Instrument in Theoretical Physics: Outline of a research
   program on the problems of quantum gravity"
 type: software
-version: 0.2.1
+version: 0.3.0
 date-released: 2026-12-07
 authors:
   - family-names: González García
