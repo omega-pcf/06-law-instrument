@@ -10,6 +10,7 @@
     "language": "eng",
     "resourceType": "preprint",
     "accessRight": "open",
+    "contactEmail": "victor@ttamayo.com",
     "authors": [
       {
         "family-names": "González García",
@@ -55,6 +56,7 @@
     "manifest:check": "pnpm exec tsx scripts/tasks/manifest.ts --check",
     "csl:check": "pnpm exec tsx scripts/tasks/csl-validate.ts --strict",
     "metadata": "pnpm exec tsx scripts/metadata.ts",
+    "deposit": "pnpm exec tsx scripts/deposit/index.ts",
     "preprint-notes": "pnpm exec tsx scripts/tasks/preprint-notes.ts",
     "preprint-notes:check": "pnpm exec tsx scripts/tasks/preprint-notes.ts --check",
     "validate": "pnpm run selfcitations:check && pnpm exec tsx scripts/tasks/parity.ts && pnpm run counts:check && pnpm run inventory:check && pnpm run manifest:check && pnpm run csl:check && pnpm run verify",
