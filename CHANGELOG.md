@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.4.0](https://github.com/omega-pcf/06-law-instrument/compare/v0.3.0...v0.4.0) (2026-12-10)
+
+### Features
+
+* **deposit:** add the Figshare mirror dataplane (SPEC-006 phase 2) ([bfc16a3](https://github.com/omega-pcf/06-law-instrument/commit/bfc16a3b204772f5afd28a7bbe4b6a188514f543))
+* **deposit:** source the Dataverse contact email from package.json ([a84faa6](https://github.com/omega-pcf/06-law-instrument/commit/a84faa65e262382b56bddfb4d104423aee6cf921))
+
+### Bug Fixes
+
+* **deposit:** pin the live catalog hosts in the test ([4672b2f](https://github.com/omega-pcf/06-law-instrument/commit/4672b2f770af3068f2ab0e2f69ab333f0f156c20))
+* **deposit:** point Harvard at omega-pcf and Recherche at its entrepot host ([5e8a401](https://github.com/omega-pcf/06-law-instrument/commit/5e8a4016e08d41e5782c3c4c14ed9a7047a96131))
+* **deposit:** read the Dataverse upload response in its real shape ([19d08ae](https://github.com/omega-pcf/06-law-instrument/commit/19d08aef9524148d7a3234c6fcc65811489bfe5f))
+* **deposit:** tolerate gated Dataverse endpoints instead of failing ([ac65dda](https://github.com/omega-pcf/06-law-instrument/commit/ac65dda8d260d398ecc6ec5c78c3960f54374076))
+* **release:** guard the pyproject bump and relock uv.lock ([1729ac4](https://github.com/omega-pcf/06-law-instrument/commit/1729ac49392cedef34d56eb9e9390d215adf00bd))
+
 ## [0.3.0](https://github.com/omega-pcf/06-law-instrument/compare/v0.2.1...v0.3.0) (2026-12-08)
 
 ### Features
