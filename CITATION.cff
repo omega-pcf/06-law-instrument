@@ -71,6 +71,8 @@ references:
       - family-names: Greenwood
         given-names: M.
     journal: The Routledge Companion to Philosophy in Organization Studies
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Routledge
     start: "15"
@@ -91,6 +93,7 @@ references:
     year: 1997
     issue: "2"
     journal: Physical Review B
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "1142"
     end: "1161"
     type: article
@@ -101,6 +104,8 @@ references:
     title: "Culture and Agency: The Place of Culture in Social Theory"
     date-published: 1988-01-01
     year: 1988
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Cambridge University Press
     type: book
@@ -118,6 +123,8 @@ references:
     title: "Critical Realism: Essential Readings"
     date-published: 1998-01-01
     year: 1998
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Routledge
     type: book
@@ -131,8 +138,9 @@ references:
     title: Théorie des topos et cohomologie étale des schémas (SGA 4)
     date-published: 1972-01-01
     year: 1972
-    notes: Lecture Notes in Mathematics 269, 270, 305; the three volumes appeared
-      1972-1973.
+    notes: "Lecture Notes in Mathematics 269, 270, 305; the three volumes appeared
+      1972-1973. Registry check: Crossref and DataCite, 2026-12-20; no DOI
+      record (negative title search)."
     publisher:
       name: Springer
     type: book
@@ -141,6 +149,8 @@ references:
     title: "MSC2020: Mathematics Subject Classification System"
     date-published: 2020-01-01
     year: 2020
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: American Mathematical Society and FIZ Karlsruhe
     type: generic
@@ -156,6 +166,7 @@ references:
     year: 2002
     issue: "2"
     journal: Bulletin of the AMS
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "145"
     end: "205"
     type: article
@@ -178,6 +189,7 @@ references:
     year: 1997
     issue: "8"
     journal: Physical Review D
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "5112"
     end: "5128"
     type: article
@@ -200,6 +212,7 @@ references:
     year: 2019
     issue: "11"
     journal: JHEP
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "069"
     type: article
     volume: "2019"
@@ -225,6 +238,7 @@ references:
       - family-names: Harper
         given-names: C. L.
     journal: "Kurt Gödel and the Foundations of Mathematics: Horizons of Truth"
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     publisher:
       name: Cambridge University Press
     start: "255"
@@ -236,6 +250,8 @@ references:
     title: Le degré zéro de l'écriture
     date-published: 1953-01-01
     year: 1953
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Seuil
     type: book
@@ -253,6 +269,7 @@ references:
     year: 2014
     issue: "3"
     journal: Philosophy of Science
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "349"
     end: "376"
     type: article
@@ -263,6 +280,8 @@ references:
     title: The Pope's Elephant
     date-published: 1997-01-01
     year: 1997
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Carcanet
     type: book
@@ -278,6 +297,7 @@ references:
     year: 1965
     issue: "1"
     journal: The Philosophical Review
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "47"
     end: "73"
     type: article
@@ -299,6 +319,7 @@ references:
     date-published: 2021-01-01
     year: 2021
     journal: Proceedings of FAccT '21
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "610"
     end: "623"
     type: conference-paper
@@ -315,7 +336,8 @@ references:
     year: 1976
     issue: "5"
     journal: Journal of Mathematical Physics
-    notes: Two separate papers in one issue; part II has DOI 10.1063/1.522954.
+    notes: "Two separate papers in one issue; part II has DOI 10.1063/1.522954.
+      Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "618"
     end: 628 and 629
     type: article
@@ -339,7 +361,9 @@ references:
       - family-names: Norrie
         given-names: A.
     journal: "Critical Realism: Essential Readings"
-    notes: First published in Radical Philosophy 27 (1981); reprinted in this volume.
+    notes: "First published in Radical Philosophy 27 (1981); reprinted in this
+      volume. Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Routledge
     start: "297"
@@ -363,7 +387,8 @@ references:
       page: “Edition 1st Edition, First Published 2008, eBook Published 27
       January 2013”); Crossref issued 2013-01-28 is that e-book's publication
       date, not a later edition. No DOI exists for the 2008 print edition
-      (Crossref ISBN filter 9780415454940 → 0 results)."
+      (Crossref ISBN filter 9780415454940 → 0 results). Registry check:
+      Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     publisher:
       name: Routledge
     type: book
@@ -381,7 +406,8 @@ references:
       (deposit created 2020-11-01; parent volume 10.3792/chmm/1424377199), and
       DataCite holds only other witnesses (10.11588/diglit.28456,
       10.11588/diglit.19722, 10.7891/e-manuscripta-193194,
-      10.7916/d8-zv47-tj16)."
+      10.7916/d8-zv47-tj16). Registry check: Crossref and DataCite, 2026-12-20;
+      no DOI record (negative title search)."
     publisher:
       name: Teubner
     type: book
@@ -399,6 +425,7 @@ references:
     year: 1999
     issue: "2"
     journal: SIAM Review
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "236"
     end: "266"
     type: article
@@ -415,6 +442,7 @@ references:
     year: 1988
     issue: "5"
     journal: Computer
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "61"
     end: "72"
     type: article
@@ -433,7 +461,8 @@ references:
     date-published: 2009-01-01
     year: 2009
     journal: arXiv
-    notes: arXiv:0906.3146
+    notes: "arXiv:0906.3146. Registry check: DataCite, 2026-12-20; discrepancy
+      reported (CIT-002)."
     type: article
   - authors:
       - family-names: Bott
@@ -449,6 +478,7 @@ references:
     year: 1958
     issue: "3"
     journal: Bull. AMS
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "87"
     end: "89"
     type: article
@@ -466,8 +496,9 @@ references:
     date-published: 2012-01-01
     year: 2012
     journal: Phys. Rev. D
-    notes: Cite key says 2011; Physical Review D published the article on 6 February
-      2012.
+    notes: "Cite key says 2011; Physical Review D published the article on 6
+      February 2012. Registry check: Crossref, 2026-12-20; discrepancy reported
+      (CIT-002)."
     start: "045007"
     type: article
     volume: "85"
@@ -483,6 +514,7 @@ references:
     year: 1895
     issue: "4"
     journal: Mathematische Annalen
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "481"
     end: "512"
     type: article
@@ -505,6 +537,7 @@ references:
       - family-names: Saatsi
         given-names: J.
     journal: The Structural Foundations of Quantum Gravity
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     publisher:
       name: Oxford University Press
     start: "40"
@@ -517,8 +550,9 @@ references:
       through Topos-Theoretic “Bridges”"
     date-published: 2018-01-01
     year: 2018
-    notes: Cite key says 2017; Oxford University Press published the book on 21
-      February 2018.
+    notes: "Cite key says 2017; Oxford University Press published the book on 21
+      February 2018. Registry check: Crossref and DataCite, 2026-12-20; no DOI
+      record (negative title search)."
     publisher:
       name: Oxford University Press
     type: book
@@ -532,6 +566,8 @@ references:
     title: The Millennium Prize Problems
     date-published: 2006-01-01
     year: 2006
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Clay Mathematics Institute and American Mathematical Society
     type: book
@@ -541,6 +577,8 @@ references:
     title: Substanzbegriff und Funktionsbegriff
     date-published: 1910-01-01
     year: 1910
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Bruno Cassirer
     type: book
@@ -556,6 +594,7 @@ references:
     year: 1989
     issue: "6"
     journal: Annales. Histoire, Sciences Sociales
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "1505"
     end: "1520"
     type: article
@@ -574,6 +613,7 @@ references:
     year: 1967
     issue: "5"
     journal: Physical Review
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "1251"
     end: "1256"
     type: article
@@ -596,6 +636,8 @@ references:
       - family-names: Norrie
         given-names: A.
     journal: "Critical Realism: Essential Readings"
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Routledge
     type: generic
@@ -612,6 +654,7 @@ references:
     year: 1999
     issue: "1"
     journal: Selecta Mathematica
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "29"
     end: "106"
     type: article
@@ -630,6 +673,7 @@ references:
     year: 2010
     issue: "6"
     journal: Compositio Mathematica
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "1383"
     end: "1415"
     type: article
@@ -650,6 +694,7 @@ references:
     year: 1998
     issue: "02"
     journal: JHEP
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "003"
     type: article
     volume: "1998"
@@ -681,6 +726,7 @@ references:
     year: 2017
     issue: "5"
     journal: JHEP
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "118"
     type: article
     volume: "2017"
@@ -691,6 +737,8 @@ references:
     date-published: 2014-01-01
     year: 2014
     thesis-type: PhD thesis
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     institution:
       name: University of Sydney
     type: thesis
@@ -710,6 +758,7 @@ references:
     year: 2015
     issue: "7581"
     journal: Nature
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "207"
     end: "211"
     type: article
@@ -728,6 +777,7 @@ references:
     title: Why Trust a Theory?
     date-published: 2019-01-01
     year: 2019
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     publisher:
       name: Cambridge University Press
     type: book
@@ -748,6 +798,7 @@ references:
     date-published: 2019-01-01
     year: 2019
     journal: Studies in History and Philosophy of Modern Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "1"
     end: "11"
     type: article
@@ -769,6 +820,7 @@ references:
     year: 2017
     issue: "1"
     journal: The British Journal for the Philosophy of Science
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "55"
     end: "89"
     type: article
@@ -783,6 +835,7 @@ references:
     title: String Theory and the Scientific Method
     date-published: 2013-01-01
     year: 2013
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     publisher:
       name: Cambridge University Press
     type: book
@@ -802,7 +855,8 @@ references:
     date-published: 2025-01-01
     year: 2025
     journal: arXiv
-    notes: arXiv:2507.08788
+    notes: "arXiv:2507.08788. Registry check: Crossref and DataCite, 2026-12-20;
+      discrepancy reported (CIT-002)."
     type: article
   - authors:
       - family-names: De Haro
@@ -815,8 +869,9 @@ references:
     date-published: 2017-01-01
     year: 2017
     journal: Studies in History and Philosophy of Modern Physics
-    notes: Cite key deharo2015 embeds 2015 (Crossref online-first date); journal
-      publication year is 2017.
+    notes: "Cite key deharo2015 embeds 2015 (Crossref online-first date); journal
+      publication year is 2017. Registry check: Crossref, 2026-12-20; fields
+      match."
     start: "109"
     end: "125"
     type: article
@@ -837,6 +892,7 @@ references:
       - family-names: Kouneiher
         given-names: J.
     journal: Foundations of Mathematics and Physics One Century After Hilbert
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     publisher:
       name: Springer
     start: "305"
@@ -855,6 +911,7 @@ references:
     date-published: 1969-01-01
     year: 1969
     journal: Publications Mathématiques de l'IHÉS
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "75"
     end: "109"
     type: article
@@ -870,6 +927,7 @@ references:
     date-published: 1974-01-01
     year: 1974
     journal: Publications Mathématiques de l'IHÉS
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "273"
     end: "307"
     type: article
@@ -881,6 +939,8 @@ references:
       vérité dans les sciences
     date-published: 1637-01-01
     year: 1637
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Ian Maire
     type: book
@@ -898,6 +958,7 @@ references:
     year: 1988
     issue: "4"
     journal: Reviews of Modern Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "917"
     end: "1065"
     type: article
@@ -914,6 +975,7 @@ references:
     year: 2011
     issue: "1"
     journal: Journal of Critical Realism
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "5"
     end: "35"
     type: article
@@ -926,6 +988,8 @@ references:
     title: Data Feminism
     date-published: 2020-01-01
     year: 2020
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: MIT Press
     type: book
@@ -941,6 +1005,7 @@ references:
     year: 1931
     issue: "821"
     journal: Proceedings of the Royal Society of London A
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "60"
     end: "72"
     type: article
@@ -960,6 +1025,7 @@ references:
     year: 2008
     issue: "5"
     journal: Journal of Mathematical Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "053515"
     type: article
     volume: "49"
@@ -975,6 +1041,7 @@ references:
     year: 2011
     issue: "1"
     journal: Digital Humanities Quarterly
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     type: article
     volume: "5"
   - authors:
@@ -983,6 +1050,8 @@ references:
     title: Rhinocerus [woodcut]
     date-published: 1515-01-01
     year: 1515
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     type: generic
   - authors:
       - family-names: Dürer
@@ -990,6 +1059,8 @@ references:
     title: Underweysung der Messung mit dem Zirckel und Richtscheyt
     date-published: 1525-01-01
     year: 1525
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Nuremberg
     type: book
@@ -999,6 +1070,8 @@ references:
     title: Vier Bücher von menschlicher Proportion
     date-published: 1528-01-01
     year: 1528
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Nuremberg
     type: book
@@ -1014,6 +1087,7 @@ references:
     date-published: 1962-01-01
     year: 1962
     journal: Journal of Mathematical Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "1199"
     end: "1215"
     type: article
@@ -1031,6 +1105,7 @@ references:
     date-published: 2014-01-01
     year: 2014
     journal: Nature
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "321"
     end: "323"
     type: article
@@ -1050,7 +1125,8 @@ references:
     date-published: 2026-01-01
     year: 2026
     journal: arXiv
-    notes: arXiv:2601.11705
+    notes: "arXiv:2601.11705. Registry check: Crossref and DataCite, 2026-12-20;
+      discrepancy reported (CIT-002)."
     type: article
   - authors:
       - name: Encyclopaedia Britannica
@@ -1062,7 +1138,9 @@ references:
     date-published: 2026-01-01
     year: 2026
     journal: Encyclopaedia Britannica
-    notes: No publication date stated on the page; accessed November 29, 2026.
+    notes: "No publication date stated on the page; accessed November 29, 2026.
+      Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative
+      title search)."
     type: website
   - authors:
       - family-names: Fleck
@@ -1070,6 +1148,8 @@ references:
     title: Entstehung und Entwicklung einer wissenschaftlichen Tatsache
     date-published: 1935-01-01
     year: 1935
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Schwabe
     type: book
@@ -1089,6 +1169,7 @@ references:
       - family-names: Mik-Meyer
         given-names: N.
     journal: "Qualitative Analysis: Eight Approaches for the Social Sciences"
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     publisher:
       name: SAGE
     start: "173"
@@ -1100,6 +1181,8 @@ references:
     title: Les mots et les choses
     date-published: 1966-01-01
     year: 1966
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Gallimard
     type: book
@@ -1109,6 +1192,8 @@ references:
     title: L'archéologie du savoir
     date-published: 1969-01-01
     year: 1969
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Gallimard
     type: book
@@ -1118,6 +1203,8 @@ references:
     title: Surveiller et punir. Naissance de la prison
     date-published: 1975-01-01
     year: 1975
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Gallimard
     type: book
@@ -1131,6 +1218,8 @@ references:
       - family-names: Rabinow
         given-names: P.
     journal: The Foucault Reader
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Pantheon
     start: "32"
@@ -1142,6 +1231,8 @@ references:
     title: Die Grundlagen der Arithmetik
     date-published: 1884-01-01
     year: 1884
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Koebner
     type: book
@@ -1160,6 +1251,7 @@ references:
     year: 2006
     issue: "5"
     journal: Philosophy of Science
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "548"
     end: "559"
     type: article
@@ -1178,6 +1270,7 @@ references:
     year: 1987
     issue: "2"
     journal: Physics Letters B
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "191"
     end: "194"
     type: article
@@ -1188,6 +1281,8 @@ references:
     title: Dynamics of Reason
     date-published: 2001-01-01
     year: 2001
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: CSLI
     type: book
@@ -1203,6 +1298,7 @@ references:
     year: 2002
     issue: "2"
     journal: Philosophy of Science
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "171"
     end: "190"
     type: article
@@ -1223,8 +1319,10 @@ references:
       - family-names: Zalta
         given-names: E. N.
     journal: The Stanford Encyclopedia of Philosophy
-    notes: Summer 2018 edition; substantive revision of June 25, 2012 (cite key
-      frigghartmann2012); section §4.2; accessed November 3, 2026.
+    notes: "Summer 2018 edition; substantive revision of June 25, 2012 (cite key
+      frigghartmann2012); section §4.2; accessed November 3, 2026. Registry
+      check: Crossref and DataCite, 2026-12-20; no DOI record (negative title
+      search)."
     type: website
   - authors:
       - family-names: Frigg
@@ -1244,7 +1342,9 @@ references:
       - family-names: Nodelman
         given-names: U.
     journal: The Stanford Encyclopedia of Philosophy
-    notes: Substantive revision of April 2, 2025; accessed November 3, 2026.
+    notes: "Substantive revision of April 2, 2025; accessed November 3, 2026.
+      Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative
+      title search)."
     type: website
   - authors:
       - family-names: Frigg
@@ -1259,6 +1359,7 @@ references:
       Representation"
     date-published: 2020-01-01
     year: 2020
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     publisher:
       name: Springer
     type: book
@@ -1273,6 +1374,7 @@ references:
     date-published: 1878-01-01
     year: 1878
     journal: Journal für die reine und angewandte Mathematik
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "1"
     end: "63"
     type: article
@@ -1289,7 +1391,8 @@ references:
     title: "Representation Theory: A First Course"
     date-published: 1991-01-01
     year: 1991
-    notes: Graduate Texts in Mathematics 129
+    notes: "Graduate Texts in Mathematics 129. Registry check: Crossref, 2026-12-20;
+      discrepancy reported (CIT-002)."
     publisher:
       name: Springer
     type: book
@@ -1305,6 +1408,7 @@ references:
     year: 2016
     issue: "3"
     journal: Erkenntnis
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "433"
     end: "455"
     type: article
@@ -1319,6 +1423,7 @@ references:
     title: How to Do Science with Models
     date-published: 2016-01-01
     year: 2016
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     publisher:
       name: Springer
     type: book
@@ -1333,7 +1438,8 @@ references:
     date-published: 2019-01-01
     year: 2019
     journal: Model-Based Reasoning in Science and Technology
-    notes: "Series: Studies in Applied Philosophy, Epistemology and Rational Ethics."
+    notes: "Series: Studies in Applied Philosophy, Epistemology and Rational Ethics.
+      Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     publisher:
       name: Springer
     start: "3"
@@ -1353,6 +1459,7 @@ references:
     year: 1978
     issue: "11"
     journal: The Journal of Philosophy
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "664"
     end: "677"
     type: article
@@ -1369,6 +1476,7 @@ references:
     year: 1993
     issue: "1"
     journal: Critical Inquiry
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "10"
     end: "35"
     type: article
@@ -1385,6 +1493,7 @@ references:
     date-published: 1931-01-01
     year: 1931
     journal: Monatsh. Math. Phys.
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "173"
     end: "198"
     type: article
@@ -1392,7 +1501,9 @@ references:
   - authors:
       - name: González, J. et al.
     title: Articles of the program (OZ, HPPS, CR, CW6, Fun)
-    notes: In preparation; no date stated and no external record found.
+    notes: "In preparation; no date stated and no external record found. Registry
+      check: Crossref and DataCite, 2026-12-20; no DOI record (negative title
+      search)."
     type: historical-work
   - authors:
       - family-names: Grüne-Yanoff
@@ -1406,6 +1517,7 @@ references:
     year: 2009
     issue: "1"
     journal: Erkenntnis
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "81"
     end: "99"
     type: article
@@ -1419,6 +1531,8 @@ references:
     date-published: 1995-01-01
     year: 1995
     journal: IJCAI Workshop on Basic Ontological Issues in Knowledge Sharing
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     type: conference-paper
   - authors:
       - family-names: Gubser
@@ -1440,6 +1554,7 @@ references:
     year: 2017
     issue: "3"
     journal: Communications in Mathematical Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "1019"
     end: "1059"
     type: article
@@ -1460,6 +1575,7 @@ references:
     year: 1975
     issue: "2"
     journal: Nuclear Physics B
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "257"
     end: "274"
     type: article
@@ -1474,6 +1590,7 @@ references:
     title: Representing and Intervening
     date-published: 1983-01-01
     year: 1983
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     publisher:
       name: Cambridge University Press
     type: book
@@ -1490,6 +1607,7 @@ references:
     year: 1988
     issue: "3"
     journal: Feminist Studies
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "575"
     end: "599"
     type: article
@@ -1504,6 +1622,8 @@ references:
       - family-names: Harding
         given-names: S.
     journal: Feminism and Methodology
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Indiana University Press
     start: "1"
@@ -1520,8 +1640,9 @@ references:
     editors:
       - name: Archer et al.
     journal: "Critical Realism: Essential Readings"
-    notes: Cite key embeds 1975, the original publication year given in the bibitem;
-      the Routledge reprint is dated 1998.
+    notes: "Cite key embeds 1975, the original publication year given in the
+      bibitem; the Routledge reprint is dated 1998. Registry check: Crossref and
+      DataCite, 2026-12-20; no DOI record (negative title search)."
     publisher:
       name: Routledge
     start: "104"
@@ -1541,6 +1662,7 @@ references:
     editors:
       - name: W. E. Herfel et al.
     journal: Theories and Models in Scientific Processes
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     publisher:
       name: Rodopi
     start: "49"
@@ -1560,6 +1682,7 @@ references:
     year: 2025
     issue: "07"
     journal: JHEP
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "281"
     type: article
     volume: "2025"
@@ -1574,7 +1697,9 @@ references:
     date-accessed: 2026-11-29
     date-published: 2002-01-01
     year: 2002
-    notes: Lecture at the Dirac Centennial Celebration, DAMTP, Cambridge.
+    notes: "Lecture at the Dirac Centennial Celebration, DAMTP, Cambridge. Registry
+      check: Crossref and DataCite, 2026-12-20; no DOI record (negative title
+      search)."
     type: website
   - authors:
       - family-names: Heemskerk
@@ -1594,6 +1719,7 @@ references:
     year: 2009
     issue: "10"
     journal: JHEP
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "079"
     type: article
     volume: "2009"
@@ -1610,6 +1736,7 @@ references:
     year: 2007
     issue: "1"
     journal: Perspectives on Science
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "26"
     end: "48"
     type: article
@@ -1621,6 +1748,8 @@ references:
     date-published: 1858-01-01
     year: 1858
     journal: Comptes rendus de l'Académie des sciences
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     start: "508"
     end: "515"
     type: article
@@ -1633,7 +1762,8 @@ references:
       - family-names: Besteiro
         given-names: J.
     title: Teoría del conocimiento
-    notes: Colección Sepan cuantos…, no. 351; undated edition.
+    notes: "Colección Sepan cuantos…, no. 351; undated edition. Registry check:
+      Crossref and DataCite, 2026-12-20; no DOI record (negative title search)."
     publisher:
       name: Porrúa
     type: book
@@ -1656,6 +1786,7 @@ references:
     year: 2018
     issue: "1"
     journal: Advances in Theoretical and Mathematical Physics
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "93"
     end: "176"
     type: article
@@ -1681,6 +1812,7 @@ references:
       - family-names: Prabhu
         given-names: P.
     journal: Handbook of Human-Computer Interaction
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     publisher:
       name: Elsevier
     start: "367"
@@ -1700,6 +1832,7 @@ references:
     year: 2018
     issue: "12"
     journal: Lett. Math. Phys.
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "2695"
     end: "2727"
     type: article
@@ -1716,6 +1849,7 @@ references:
     title: "Out of Nowhere: The Emergence of Spacetime in Theories of Quantum Gravity"
     date-published: 2025-01-01
     year: 2025
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     publisher:
       name: Oxford University Press
     type: book
@@ -1726,6 +1860,8 @@ references:
     date-published: 1898-01-01
     year: 1898
     journal: Nachr. Ges. Wiss. Göttingen
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     start: "309"
     end: "316"
     type: article
@@ -1744,6 +1880,7 @@ references:
     year: 1993
     issue: "1"
     journal: Bulletin of the AMS
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "1"
     end: "13"
     type: article
@@ -1760,6 +1897,7 @@ references:
     year: 2014
     issue: "50"
     journal: Estudios de Filosofía
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "171"
     end: "193"
     type: article
@@ -1776,6 +1914,7 @@ references:
     year: 2024
     issue: "1"
     journal: International Journal of Digital Humanities
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "23"
     end: "43"
     type: article
@@ -1791,7 +1930,8 @@ references:
     date-published: 1990-01-01
     year: 1990
     journal: Number Theory and Physics
-    notes: "Series: Springer Proceedings in Physics."
+    notes: "Series: Springer Proceedings in Physics. Registry check: Crossref,
+      2026-12-20; discrepancy reported (CIT-002)."
     publisher:
       name: Springer
     start: "276"
@@ -1815,6 +1955,7 @@ references:
     year: 2003
     issue: "4"
     journal: Physical Review D
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "046005"
     type: article
     volume: "68"
@@ -1825,8 +1966,9 @@ references:
     date-published: 1787-01-01
     year: 1787
     edition: 2nd
-    notes: Published in Riga; cited by the pagination of the first (A, 1781) and
-      second (B, 1787) editions.
+    notes: "Published in Riga; cited by the pagination of the first (A, 1781) and
+      second (B, 1787) editions. Registry check: Crossref and DataCite,
+      2026-12-20; no DOI record (negative title search)."
     publisher:
       name: Johann Friedrich Hartknoch
     type: book
@@ -1836,6 +1978,8 @@ references:
     title: Kritik der Urteilskraft
     date-published: 1790-01-01
     year: 1790
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Lagarde und Friederich
     type: book
@@ -1845,6 +1989,8 @@ references:
     title: "The Conduct of Inquiry: Methodology for Behavioral Science"
     date-published: 1964-01-01
     year: 1964
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Chandler
     type: book
@@ -1862,6 +2008,7 @@ references:
     year: 2007
     issue: "1"
     journal: Communications in Number Theory and Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "1"
     end: "236"
     type: article
@@ -1872,6 +2019,8 @@ references:
     title: Vergangene Zukunft
     date-published: 1979-01-01
     year: 1979
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Suhrkamp
     type: book
@@ -1887,6 +2036,8 @@ references:
     title: Foundations of Measurement
     date-published: 1971-01-01
     year: 1971
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Academic Press
     type: book
@@ -1898,6 +2049,8 @@ references:
     date-published: 2004-01-01
     year: 2004
     edition: 2nd
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Sage
     type: book
@@ -1913,6 +2066,7 @@ references:
     year: 1998
     issue: "3"
     journal: Stud. Hist. Phil. Sci.
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "409"
     end: "424"
     type: article
@@ -1931,6 +2085,7 @@ references:
     year: 1996
     issue: 1-4
     journal: Phys. Lett. B
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "283"
     end: "291"
     type: article
@@ -1944,9 +2099,10 @@ references:
     editors:
       - name: Archer et al.
     journal: "Critical Realism: Essential Readings"
-    notes: Cite key embeds 1997, the chapter's original publication year (first
+    notes: "Cite key embeds 1997, the chapter's original publication year (first
       published in Economics and Reality, Routledge, 1997); reprinted as ch. 6
-      of the 1998 collection.
+      of the 1998 collection. Registry check: Crossref and DataCite, 2026-12-20;
+      no DOI record (negative title search)."
     publisher:
       name: Routledge
     type: generic
@@ -1956,6 +2112,8 @@ references:
     title: Reorienting Economics
     date-published: 2003-01-01
     year: 2003
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Routledge
     type: book
@@ -1971,6 +2129,7 @@ references:
     year: 1963
     issue: "5"
     journal: Proceedings of the National Academy of Sciences
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "869"
     end: "872"
     type: article
@@ -1986,7 +2145,8 @@ references:
     date-published: 1969-01-01
     year: 1969
     journal: Lecture Notes in Mathematics
-    notes: "Volume 92: Category Theory, Homology Theory and their Applications II."
+    notes: "Volume 92: Category Theory, Homology Theory and their Applications II.
+      Registry check: Crossref, 2026-12-20; fields match."
     publisher:
       name: Springer Berlin Heidelberg
     start: "134"
@@ -2005,6 +2165,7 @@ references:
     year: 1996
     issue: 2-3
     journal: Applied Categorical Structures
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "167"
     end: "174"
     type: article
@@ -2026,6 +2187,7 @@ references:
     year: 2008
     issue: "2"
     journal: ACM Transactions on Computer-Human Interaction
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "1"
     end: "27"
     type: article
@@ -2042,6 +2204,7 @@ references:
     year: 1969
     issue: "1"
     journal: Theoria
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "1"
     end: "11"
     type: article
@@ -2057,8 +2220,8 @@ references:
     date-published: 2017-01-01
     year: 2017
     journal: Studies in History and Philosophy of Modern Physics
-    notes: Cite key year 2016 is the online-first date; the volume was published in
-      2017.
+    notes: "Cite key year 2016 is the online-first date; the volume was published in
+      2017. Registry check: Crossref, 2026-12-20; fields match."
     start: "1"
     end: "7"
     type: article
@@ -2074,6 +2237,7 @@ references:
     date-published: 1998-01-01
     year: 1998
     journal: Advances in Theoretical and Mathematical Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "231"
     end: "252"
     type: article
@@ -2094,6 +2258,7 @@ references:
       - family-names: Georgescu
         given-names: V.
     journal: Conformal Invariance and String Theory
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     publisher:
       name: Academic Press
     start: "293"
@@ -2106,7 +2271,9 @@ references:
     date-published: 1995-01-01
     year: 1995
     journal: Astérisque
-    notes: Columbia University Number Theory Seminar, New York, 1992.
+    notes: "Columbia University Number Theory Seminar, New York, 1992. Registry
+      check: Crossref and DataCite, 2026-12-20; no DOI record (negative title
+      search)."
     start: "121"
     end: "163"
     type: article
@@ -2122,6 +2289,7 @@ references:
     date-published: 2004-01-01
     year: 2004
     journal: The Legacy of Niels Henrik Abel
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     publisher:
       name: Springer
     start: "685"
@@ -2141,7 +2309,8 @@ references:
     date-published: 2008-01-01
     year: 2008
     journal: arXiv
-    notes: Preprint; arXiv:0809.1564.
+    notes: "Preprint; arXiv:0809.1564. Registry check: DataCite, 2026-12-20;
+      discrepancy reported (CIT-002)."
     type: article
   - authors:
       - family-names: Marin
@@ -2149,7 +2318,8 @@ references:
     title: Des pouvoirs de l'image
     date-published: 1993-01-01
     year: 1993
-    notes: Collection L'ordre philosophique.
+    notes: "Collection L'ordre philosophique. Registry check: Crossref and DataCite,
+      2026-12-20; no DOI record (negative title search)."
     publisher:
       name: Seuil
     type: book
@@ -2168,6 +2338,7 @@ references:
     year: 2020
     issue: "8"
     journal: JHEP
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "44"
     type: article
     volume: "2020"
@@ -2177,6 +2348,8 @@ references:
     title: "The Psychology of Science: A Reconnaissance"
     date-published: 1966-01-01
     year: 1966
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Harper & Row
     type: book
@@ -2192,6 +2365,7 @@ references:
     year: 2015
     issue: "2"
     journal: Journal of Critical Realism
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "137"
     end: "163"
     type: article
@@ -2208,6 +2382,7 @@ references:
     year: 2018
     issue: "3"
     journal: Philosophy of Science
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "335"
     end: "359"
     type: article
@@ -2224,6 +2399,7 @@ references:
     year: 2019
     issue: "5"
     journal: Philosophy of Science
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "869"
     end: "881"
     type: article
@@ -2240,6 +2416,7 @@ references:
     year: 2013
     issue: "3"
     journal: Synthese
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "471"
     end: "489"
     type: article
@@ -2255,7 +2432,8 @@ references:
     date-published: 1973-01-01
     year: 1973
     journal: Proceedings of Symposia in Pure Mathematics
-    notes: "Volume 24: Analytic Number Theory."
+    notes: "Volume 24: Analytic Number Theory. Registry check: Crossref, 2026-12-20;
+      fields match."
     publisher:
       name: American Mathematical Society
     start: "181"
@@ -2268,6 +2446,8 @@ references:
     title: Distant Reading
     date-published: 2013-01-01
     year: 2013
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Verso
     type: book
@@ -2282,7 +2462,8 @@ references:
     date-published: 2015-01-01
     year: 2015
     journal: Romanian Studies in Philosophy of Science
-    notes: Boston Studies in the Philosophy and History of Science.
+    notes: "Boston Studies in the Philosophy and History of Science. Registry check:
+      Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     publisher:
       name: Springer
     start: "199"
@@ -2300,8 +2481,8 @@ references:
     year: 2020
     issue: "3"
     journal: The British Journal for the Philosophy of Science
-    notes: Cite key year 2019 is the online-first date; the volume was published in
-      2020.
+    notes: "Cite key year 2019 is the online-first date; the volume was published in
+      2020. Registry check: Crossref, 2026-12-20; fields match."
     start: "1013"
     end: "1041"
     type: article
@@ -2323,7 +2504,9 @@ references:
         given-names: E. N.
       - family-names: Nodelman
         given-names: U. N.
-    notes: Substantive revision of May 20, 2026; accessed November 3, 2026.
+    notes: "Substantive revision of May 20, 2026; accessed November 3, 2026.
+      Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative
+      title search)."
     type: website
   - authors:
       - family-names: Odlyzko
@@ -2336,6 +2519,7 @@ references:
     date-published: 1987-01-01
     year: 1987
     journal: Mathematics of Computation
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "273"
     end: "308"
     type: article
@@ -2352,6 +2536,7 @@ references:
     year: 2007
     issue: "2"
     journal: Journal of Symbolic Logic
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "625"
     end: "648"
     type: article
@@ -2375,6 +2560,7 @@ references:
     year: 2015
     issue: "6"
     journal: JHEP
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "149"
     type: article
     volume: "2015"
@@ -2387,7 +2573,8 @@ references:
     url: https://philpapers.org/browse/philosophy-of-physics
     date-published: 2026-01-01
     year: 2026
-    notes: Accessed October 29, 2026.
+    notes: "Accessed October 29, 2026. Registry check: Crossref and DataCite,
+      2026-12-20; no DOI record (negative title search)."
     type: website
   - authors:
       - family-names: Pickering
@@ -2395,6 +2582,8 @@ references:
     title: Constructing Quarks
     date-published: 1984-01-01
     year: 1984
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: University of Chicago Press
     type: book
@@ -2408,6 +2597,7 @@ references:
     title: Mathematics and Scientific Representation
     date-published: 2012-01-01
     year: 2012
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     publisher:
       name: Oxford University Press
     type: book
@@ -2426,6 +2616,7 @@ references:
     year: 2015
     issue: "10"
     journal: Foundations of Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "1269"
     end: "1300"
     type: article
@@ -2441,8 +2632,8 @@ references:
     date-published: 2017-01-01
     year: 2017
     journal: Studies in History and Philosophy of Modern Physics
-    notes: Cite key year 2015 is the online-first date; the volume was published in
-      2017.
+    notes: "Cite key year 2015 is the online-first date; the volume was published in
+      2017. Registry check: Crossref, 2026-12-20; fields match."
     start: "6"
     end: "20"
     type: article
@@ -2459,6 +2650,7 @@ references:
     year: 1981
     issue: "3"
     journal: Physics Letters B
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "207"
     end: "210"
     type: article
@@ -2482,7 +2674,8 @@ references:
     date-published: 2022-01-01
     year: 2022
     journal: arXiv
-    notes: Preprint; arXiv:2205.01833.
+    notes: "Preprint; arXiv:2205.01833. Registry check: DataCite, 2026-12-20; fields
+      match."
     type: article
   - authors:
       - family-names: Rattazzi
@@ -2502,6 +2695,7 @@ references:
     year: 2008
     issue: "12"
     journal: JHEP
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "031"
     type: article
     volume: "2008"
@@ -2518,8 +2712,8 @@ references:
     date-published: 2020-01-01
     year: 2020
     journal: Synthese
-    notes: Cite key year 2018 is the online-first date; the volume was published in
-      2020.
+    notes: "Cite key year 2018 is the online-first date; the volume was published in
+      2020. Registry check: Crossref, 2026-12-20; fields match."
     start: "263"
     end: "291"
     type: article
@@ -2529,7 +2723,8 @@ references:
     title: Gaming in Nevada
     date-published: 2016-01-01
     year: 2016
-    notes: Policy and Program Report, April 2016.
+    notes: "Policy and Program Report, April 2016. Registry check: Crossref and
+      DataCite, 2026-12-20; no DOI record (negative title search)."
     publisher:
       name: Nevada Legislature
     type: report
@@ -2549,6 +2744,7 @@ references:
     year: 2018
     issue: "4"
     journal: The British Journal for the Philosophy of Science
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "1069"
     end: "1099"
     type: article
@@ -2564,8 +2760,8 @@ references:
     date-published: 2017-01-01
     year: 2017
     journal: Studies in History and Philosophy of Modern Physics
-    notes: Cite key year 2015 is the online-first date; the volume was published in
-      2017.
+    notes: "Cite key year 2015 is the online-first date; the volume was published in
+      2017. Registry check: Crossref, 2026-12-20; fields match."
     start: "62"
     end: "67"
     type: article
@@ -2581,6 +2777,7 @@ references:
     date-published: 1857-01-01
     year: 1857
     journal: Journal für die reine und angewandte Mathematik
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "115"
     end: "155"
     type: article
@@ -2599,6 +2796,7 @@ references:
     year: 1973
     issue: "2"
     journal: Policy Sciences
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "155"
     end: "169"
     type: article
@@ -2619,6 +2817,7 @@ references:
     year: 1996
     issue: "1"
     journal: interactions
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "76"
     end: "85"
     type: article
@@ -2629,6 +2828,8 @@ references:
     title: The Principles of Mathematics
     date-published: 1903-01-01
     year: 1903
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Cambridge University Press
     type: book
@@ -2650,7 +2851,7 @@ references:
     date-published: 2019-01-01
     year: 2019
     journal: arXiv
-    notes: arXiv:1903.11115
+    notes: "arXiv:1903.11115. Registry check: DataCite, 2026-12-20; fields match."
     type: article
   - authors:
       - family-names: Sandberg
@@ -2667,6 +2868,7 @@ references:
     year: 2011
     issue: "1"
     journal: Organization
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "23"
     end: "44"
     type: article
@@ -2694,10 +2896,11 @@ references:
         given-names: J.
     isbn: 978-84-92774-04-3
     journal: "Mathematical Physics and Field Theory: Julio Abad, in Memoriam"
-    notes: arXiv:1012.4264; the volume year 2009 is stated by its ISBN
+    notes: "arXiv:1012.4264; the volume year 2009 is stated by its ISBN
       978-84-92774-04-3 (publisher, INSPIRE-HEP, Documat), while the preprint's
       running header reads 2008 - the draft pagination of the manuscript, as the
-      other contributions of the volume show.
+      other contributions of the volume show. Registry check: Crossref and
+      DataCite, 2026-12-20; no DOI record (negative title search)."
     type: generic
   - authors:
       - family-names: Sjölin Wirling
@@ -2712,6 +2915,7 @@ references:
     year: 2021
     issue: "3"
     journal: Analysis
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "470"
     end: "478"
     type: article
@@ -2730,6 +2934,7 @@ references:
     year: 2021
     issue: "10"
     journal: Philosophy Compass
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: e12775
     type: article
     volume: "16"
@@ -2748,6 +2953,7 @@ references:
     year: 2024
     issue: "12"
     journal: Axioms
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "862"
     type: article
     volume: "13"
@@ -2761,7 +2967,9 @@ references:
     date-accessed: 2026-10-29
     date-published: 2024-01-01
     year: 2024
-    notes: First published 2005; last substantive revision 26 February 2024.
+    notes: "First published 2005; last substantive revision 26 February 2024.
+      Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative
+      title search)."
     type: website
   - authors:
       - family-names: Steiner
@@ -2769,6 +2977,8 @@ references:
     title: The Applicability of Mathematics as a Philosophical Problem
     date-published: 1998-01-01
     year: 1998
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported
+      (CIT-002)."
     publisher:
       name: Harvard University Press
     type: book
@@ -2784,6 +2994,7 @@ references:
     year: 1946
     issue: "2684"
     journal: Science
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "677"
     end: "680"
     type: article
@@ -2800,6 +3011,7 @@ references:
     year: 2000
     issue: "1"
     journal: Journal of Economic Methodology
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "1"
     end: "31"
     type: article
@@ -2816,6 +3028,7 @@ references:
     year: 1995
     issue: "11"
     journal: Journal of Mathematical Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "6377"
     end: "6396"
     type: article
@@ -2836,6 +3049,7 @@ references:
       - family-names: van Fraassen
         given-names: B. C.
     journal: Current Issues in Quantum Logic
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     publisher:
       name: Plenum
     start: "303"
@@ -2855,7 +3069,8 @@ references:
     date-published: 1993-01-01
     year: 1993
     journal: arXiv
-    notes: arXiv:gr-qc/9310026
+    notes: "arXiv:gr-qc/9310026. Registry check: DataCite, 2026-12-20; discrepancy
+      reported (CIT-002)."
     type: article
   - authors:
       - family-names: Tamayo y Tamayo
@@ -2866,7 +3081,8 @@ references:
     edition: 5th
     notes: "Fifth edition. Year not confirmed by the publisher: Limusa's catalogue
       lists the edition without a year; citations give 2009, Google Books dates
-      the fifth edition 2014."
+      the fifth edition 2014. Registry check: Crossref and DataCite, 2026-12-20;
+      no DOI record (negative title search)."
     publisher:
       name: Limusa
     type: book
@@ -2877,8 +3093,9 @@ references:
     date-published: 1935-01-01
     year: 1935
     journal: Studia Philosophica
-    notes: No DOI exists for the original. Commonly dated 1935; some sources date
-      the volume 1936 (reprint dated 1935).
+    notes: "No DOI exists for the original. Commonly dated 1935; some sources date
+      the volume 1936 (reprint dated 1935). Registry check: Crossref and
+      DataCite, 2026-12-20; no DOI record (negative title search)."
     start: "261"
     end: "405"
     type: article
@@ -2890,6 +3107,8 @@ references:
     date-published: 1951-01-01
     year: 1951
     edition: 2nd
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: University of California Press
     type: book
@@ -2899,6 +3118,8 @@ references:
     title: Beamtimes and Lifetimes
     date-published: 1988-01-01
     year: 1988
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Harvard University Press
     type: book
@@ -2908,6 +3129,8 @@ references:
     title: Exploratory Data Analysis
     date-published: 1977-01-01
     year: 1977
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: Addison-Wesley
     type: book
@@ -2922,6 +3145,8 @@ references:
     date-published: 2003-01-01
     year: 2003
     journal: "NOVA: The Elegant Universe"
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     publisher:
       name: PBS
     type: website
@@ -2939,7 +3164,7 @@ references:
     date-published: 2005-01-01
     year: 2005
     journal: arXiv
-    notes: arXiv:hep-th/0509212
+    notes: "arXiv:hep-th/0509212. Registry check: DataCite, 2026-12-20; fields match."
     type: article
   - authors:
       - family-names: van Fraassen
@@ -2953,6 +3178,7 @@ references:
     year: 2006
     issue: "5"
     journal: Philosophy of Science
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "536"
     end: "547"
     type: article
@@ -2968,8 +3194,8 @@ references:
     date-published: 2019-01-01
     year: 2019
     journal: Studies in History and Philosophy of Science
-    notes: Cite key year 2018; the venue published the article in 2019 (online June
-      2018).
+    notes: "Cite key year 2018; the venue published the article in 2019 (online June
+      2018). Registry check: Crossref, 2026-12-20; fields match."
     start: "22"
     end: "33"
     type: article
@@ -2985,6 +3211,7 @@ references:
     date-published: 2023-01-01
     year: 2023
     journal: Synthese
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "171"
     type: article
     volume: "201"
@@ -2996,6 +3223,8 @@ references:
     year: 1923
     issue: "4"
     journal: Acta Scientiarum Mathematicarum (Szeged)
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; no DOI record
+      (negative title search)."
     start: "199"
     end: "208"
     type: article
@@ -3006,6 +3235,8 @@ references:
     title: "Geopolitics and Geoculture: Essays on the Changing World-System"
     date-published: 1991-01-01
     year: 1991
+    notes: "Registry check: Crossref and DataCite, 2026-12-20; discrepancy reported
+      (CIT-002)."
     publisher:
       name: Cambridge University Press
     type: book
@@ -3015,7 +3246,9 @@ references:
     title: Sur les courbes algébriques et les variétés qui s'en déduisent
     date-published: 1948-01-01
     year: 1948
-    notes: Actualités scientifiques et industrielles, no. 1041; Paris, 85 p.
+    notes: "Actualités scientifiques et industrielles, no. 1041; Paris, 85 p.
+      Registry check: Crossref and DataCite, 2026-12-20; no DOI record (negative
+      title search)."
     publisher:
       name: Hermann
     type: book
@@ -3030,8 +3263,8 @@ references:
     date-published: 1979-01-01
     year: 1979
     journal: Œuvres scientifiques / Collected Papers
-    notes: Cite key year 1940 (date of the letter); the collected-papers volume was
-      published in 1979.
+    notes: "Cite key year 1940 (date of the letter); the collected-papers volume was
+      published in 1979. Registry check: Crossref, 2026-12-20; fields match."
     publisher:
       name: Springer
     start: "244"
@@ -3050,6 +3283,7 @@ references:
     year: 2007
     issue: "12"
     journal: The Journal of Philosophy
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "639"
     end: "659"
     type: article
@@ -3064,6 +3298,7 @@ references:
     title: "Simulation and Similarity: Using Models to Understand the World"
     date-published: 2013-01-01
     year: 2013
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     publisher:
       name: Oxford University Press
     type: book
@@ -3079,6 +3314,7 @@ references:
     year: 1939
     issue: "1"
     journal: Annals of Mathematics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "149"
     end: "204"
     type: article
@@ -3095,6 +3331,7 @@ references:
     year: 1960
     issue: "1"
     journal: Communications on Pure and Applied Mathematics
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "1"
     end: "14"
     type: article
@@ -3111,6 +3348,7 @@ references:
     year: 1927
     issue: "158"
     journal: Journal of the American Statistical Association
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "209"
     end: "212"
     type: article
@@ -3126,6 +3364,7 @@ references:
     date-published: 1995-01-01
     year: 1995
     journal: Nuclear Physics B
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "85"
     end: "126"
     type: article
@@ -3142,6 +3381,7 @@ references:
     year: 1998
     issue: "2"
     journal: Advances in Theoretical and Mathematical Physics
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "253"
     end: "291"
     type: article
@@ -3157,6 +3397,7 @@ references:
     date-published: 1989-01-01
     year: 1989
     journal: Dialectica
+    notes: "Registry check: Crossref, 2026-12-20; fields match."
     start: "99"
     end: "124"
     type: article
@@ -3174,6 +3415,7 @@ references:
     year: 2003
     issue: "3"
     journal: Bull. Symbolic Logic
+    notes: "Registry check: Crossref, 2026-12-20; discrepancy reported (CIT-002)."
     start: "362"
     end: "386"
     type: article
