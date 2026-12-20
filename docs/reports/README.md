@@ -113,3 +113,4 @@ evidence and the method.>
 | `RND-001` | Removal of the received round from the repository | applied | 2026-12-03 | [20261203_RND-001_rounds_removal.md](20261203_RND-001_rounds_removal.md) |
 | `AUD-002` | Coverage of the provenance diff and confinement of the proofread | open — the claim-affecting pairs await review | 2026-12-05 | [20261205_AUD-002_provenance_diff_and_proofread_coverage.md](20261205_AUD-002_provenance_diff_and_proofread_coverage.md) |
 | `AUD-003` | Meaning changes the proofread introduced | open — awaiting the principal author | 2026-12-05 | [20261205_AUD-003_proofread_meaning_changes.md](20261205_AUD-003_proofread_meaning_changes.md) |
+| `CIT-002` | Registry verification of the 199 records: the propagation wave's live pass and its 44 findings | applied | 2026-12-20 | [20261220_CIT-002_registry_verification_propagation.md](20261220_CIT-002_registry_verification_propagation.md) |
