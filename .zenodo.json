@@ -150,7 +150,7 @@
     "Jaffe, A.; Quinn, F. (1993). “Theoretical mathematics”: Toward a cultural synthesis of mathematics and theoretical physics. Bulletin of the AMS. 29(1), 1–13. https://doi.org/10.1090/s0273-0979-1993-00413-0",
     "Jaramillo Uribe, J. M. (2014). Realismo estructural y estructuralismo metateórico. Estudios de Filosofía.(50), 171–193. https://doi.org/10.17533/udea.ef.21144",
     "Joyeux-Prunel, B. (2024). Digital humanities in the era of digital reproducibility: Towards a fairest and post-computational framework. International Journal of Digital Humanities. 6(1), 23–43. https://doi.org/10.1007/s42803-023-00079-6",
-    "Julia, B. (1990). Statistical theory of numbers. Number Theory and Physics., 276–293. https://doi.org/10.1007/978-3-642-75405-0_3",
+    "Julia, B. (1990). Statistical theory of numbers. Number Theory and Physics., 276–293. https://doi.org/10.1007/978-3-642-75405-0_30",
     "Kachru, S.; Kallosh, R.; Linde, A.; Trivedi, S. P. (2003). De Sitter vacua in string theory. Physical Review D. 68(4), 046005. https://doi.org/10.1103/physrevd.68.046005",
     "Kant, I. (1787). Kritik der reinen Vernunft. Johann Friedrich Hartknoch.",
     "Kant, I. (1790). Kritik der Urteilskraft. Lagarde und Friederich.",
@@ -592,7 +592,7 @@
       "resource_type": "publication-article"
     },
     {
-      "identifier": "10.1007/978-3-642-75405-0_3",
+      "identifier": "10.1007/978-3-642-75405-0_30",
       "relation": "cites",
       "resource_type": "publication"
     },
