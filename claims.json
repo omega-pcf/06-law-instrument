@@ -1,0 +1,30 @@
+{
+ "counts": {
+  "equations": 0,
+  "imported": 0,
+  "nodes": 0,
+  "own": 0,
+  "per_state": {
+   "abierto": 0,
+   "lean": 0,
+   "literatura": 0,
+   "numerico": 0,
+   "sin_declarar": 0
+  },
+  "sin_declarar": 0,
+  "sin_etiqueta": 0,
+  "statements": 0
+ },
+ "header": {
+  "generated_by": "scripts/generate/claims.py@1.0.0",
+  "inputs": {
+   "main.tex": "889d43bb6fa494fcfa17bcca066ab3d712001431d158aafab7e9c77c9aeee5b0",
+   "package.json": "b29d2aced7246f6edb78e46041698a4b6eb539d83f097ff9e0c83abf1f7d7689"
+  },
+  "schema": "omega-pcf/claims@1"
+ },
+ "nodes": [],
+ "repository": "06-law-instrument",
+ "root": "main.tex",
+ "sin_etiqueta": []
+}
