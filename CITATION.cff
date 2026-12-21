@@ -1922,10 +1922,10 @@ references:
   - authors:
       - family-names: Julia
         given-names: B.
-    doi: 10.1007/978-3-642-75405-0_3
+    doi: 10.1007/978-3-642-75405-0_30
     identifiers:
       - type: doi
-        value: 10.1007/978-3-642-75405-0_3
+        value: 10.1007/978-3-642-75405-0_30
     title: Statistical theory of numbers
     date-published: 1990-01-01
     year: 1990

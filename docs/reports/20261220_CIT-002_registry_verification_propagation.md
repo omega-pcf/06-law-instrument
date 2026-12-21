@@ -119,3 +119,29 @@ author rules on one — is a separate, explicit act.
   family-wide.
 - `08-sp-clock` `docs/reports/20261220_CIT-002_61_record_registry_verification.md`
   — the first application of the process.
+
+
+---
+
+## Addendum (2026-12-21) — MATERIAL fixes applied
+
+Applied on branch `wave/cit-material` under the operator's ruling on the
+triage `CIT_TRIAGE_20261221`: every MATERIAL row of that triage is applied,
+the `type` rows included at the triage's medium confidence, one rejection
+noted below. The rows of this report stay untouched as the snapshot of the
+pass; this section records the settlement.
+
+| key | field | before | after | authority |
+|---|---|---|---|---|
+| `julia1990` | DOI | `10.1007/978-3-642-75405-0_3` | `10.1007/978-3-642-75405-0_30` | Crossref, 2026-12-21 (`_3` is Ooguri's chapter, pp 33-43; `_30` is Julia, *Statistical Theory of Numbers*, pp 276-293 — the record's own title, author and pages) |
+
+The clause stays `Registry check: Crossref, …; discrepancy reported (CIT-002).`
+
+Derived artifacts were regenerated with `pnpm run metadata`
+(`src/bibliography.bib` and `CITATION.cff` follow the records; `.zenodo.json`
+moves only in the reference and related-identifier lines these records drive
+and is byte-identical across regeneration runs). Gates after the edit:
+`csl:check`, `csl:verify`, `selfcitations:check`, `preprint-notes:check`
+(where the repository carries it), `type-check`, `test:build` and the full
+`validate`. Nothing was pushed; the work is a local `--no-ff` merge of
+`wave/cit-material`.
